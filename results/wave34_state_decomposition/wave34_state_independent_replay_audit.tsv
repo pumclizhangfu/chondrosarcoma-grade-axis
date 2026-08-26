@@ -1,0 +1,126 @@
+check	max_abs_error	status	observed	expected
+model30 all score replay	1.1615330919312328e-10	PASS	[-0.42828066 -0.33311527 -0.61593424 -0.53361085  0.60374863  1.30719238]	"patient_id
+Low_L07    -0.428281
+Low_L28    -0.333115
+Low_L81    -0.615934
+Med_L63    -0.533611
+High_L31    0.603749
+High_L44    1.307192
+Name: score, dtype: float64"
+model30 non-high score replay	4.7851833606671335e-11	PASS	[-0.42828066 -0.71004301 -0.7578682  -0.54965679 -0.36456615 -0.54445734]	"patient_id
+Low_L07    -0.428281
+Low_L28    -0.710043
+Low_L81    -0.757868
+Med_L63    -0.549657
+High_L31   -0.364566
+High_L44   -0.544457
+Name: score, dtype: float64"
+model30 all effect replay	3.0860958233347446e-10	PASS	1.4145805616913905	1.414580562
+model30 all P replay	0.0	PASS	0.1	0.1
+model30 non-high effect replay	4.398634234625831e-11	PASS	0.17755221194398635	0.1775522119
+model30 non-high P replay	0.0	PASS	0.3	0.3
+core12_post_external all score replay	4.261373476310837e-10	PASS	[-0.82944649 -0.16126102 -0.68123203 -0.83892812  0.7617037   1.74916396]	"patient_id
+Low_L07    -0.829446
+Low_L28    -0.161261
+Low_L81    -0.681232
+Med_L63    -0.838928
+High_L31    0.761704
+High_L44    1.749164
+Name: score, dtype: float64"
+core12_post_external non-high score replay	4.996569824555763e-11	PASS	[-0.82944649 -0.71821047 -0.85765148 -0.88314201 -0.55085503 -0.91291197]	"patient_id
+Low_L07    -0.829446
+Low_L28    -0.718210
+Low_L81    -0.857651
+Med_L63    -0.883142
+High_L31   -0.550855
+High_L44   -0.912912
+Name: score, dtype: float64"
+core12_post_external all effect replay	4.167051148584733e-10	PASS	1.8127470135832948	1.812747014
+core12_post_external all P replay	0.0	PASS	0.1	0.1
+core12_post_external non-high effect replay	3.769401457631716e-12	PASS	0.0698859842262306	0.06988598423
+core12_post_external non-high P replay	0.0	PASS	0.7	0.7
+P7-high cell counts replay	0.0	PASS	[  0  26   6   2 126 313]	"patient_id
+Low_L07       0
+Low_L28      26
+Low_L81       6
+Med_L63       2
+High_L31    126
+High_L44    313
+Name: n_p7_high, dtype: int64"
+P7-high abundance effect replay	2.470020021849706e-11	PASS	0.1241525690752998	0.1241525691
+P7-high abundance P replay	0.0	PASS	0.1	0.1
+200-draw all effects replay	4.981726142716525e-10	PASS	"0      1.738085
+1      1.347044
+2      1.894231
+3      1.480998
+4      1.691548
+         ...   
+395    1.349989
+396    1.621854
+397    1.308880
+398    1.774618
+399    1.405261
+Name: all, Length: 400, dtype: float64"	"0      1.738085
+1      1.347044
+2      1.894231
+3      1.480998
+4      1.691548
+         ...   
+395    1.349989
+396    1.621854
+397    1.308880
+398    1.774618
+399    1.405261
+Name: all_malignant_high_minus_low, Length: 400, dtype: float64"
+200-draw non-high effects replay	4.979829049123197e-11	PASS	"0      0.051409
+1      0.142309
+2      0.071596
+3      0.193802
+4      0.063898
+         ...   
+395    0.152342
+396    0.119945
+397    0.233750
+398    0.065276
+399    0.173208
+Name: non, Length: 400, dtype: float64"	"0      0.051409
+1      0.142309
+2      0.071596
+3      0.193802
+4      0.063898
+         ...   
+395    0.152342
+396    0.119945
+397    0.233750
+398    0.065276
+399    0.173208
+Name: p7_non_high_high_minus_low, Length: 400, dtype: float64"
+200-draw attenuation replay	4.659688190855604e-10	PASS	"0      0.970422
+1      0.894355
+2      0.962203
+3      0.869141
+4      0.962225
+         ...   
+395    0.887153
+396    0.926045
+397    0.821412
+398    0.963217
+399    0.876743
+Name: attenuation, Length: 400, dtype: float64"	"0      0.970422
+1      0.894355
+2      0.962203
+3      0.869141
+4      0.962225
+         ...   
+395    0.887153
+396    0.926045
+397    0.821412
+398    0.963217
+399    0.876743
+Name: attenuation_after_p7_high_removal, Length: 400, dtype: float64"
+model30 median attenuation decision replay	4.84928763810899e-11	PASS	0.8772616370484929	0.877261637
+model30 smaller fraction decision replay	0.0	PASS	1.0	1
+model30 positive fraction decision replay	0.0	PASS	1.0	1.0
+core12_post_external median attenuation decision replay	2.6176061318494703e-11	PASS	0.962758324426176	0.9627583244
+core12_post_external smaller fraction decision replay	0.0	PASS	1.0	1
+core12_post_external positive fraction decision replay	0.0	PASS	0.945	0.945

@@ -1,0 +1,17 @@
+{
+  "status": "CANDIDATE_NOT_ACTIVATED",
+  "release_protection": "Wave52 active release not overwritten",
+  "figure_pdf": "figures/jtm_main_figure6_wave60/Figure_6_170x225mm_JTM_wave60_narrative_layout_v1.pdf",
+  "figure_png": "figures/jtm_main_figure6_wave60/Figure_6_170x225mm_JTM_wave60_narrative_layout_v1.png",
+  "figure_tiff": "figures/jtm_main_figure6_wave60/Figure_6_170x225mm_JTM_wave60_narrative_layout_v1.tiff",
+  "grayscale_qc": "results/wave60_figure6_narrative/Figure_6_wave60_grayscale_qc.png",
+  "page_mm": [
+    170,
+    225
+  ],
+  "statistics_refit": false,
+  "layout_strategy": "narrative hierarchy with bottom E/F two-column module",
+  "sequential_luminance_monotonic": true,
+  "out_of_bounds_text_count": 0,
+  "minimum_text_size_pt": 4.599999904632568
+}

@@ -1,0 +1,11 @@
+check	observed	expected	status
+selected K	7	7	PASS
+primary malignant cells projected	10108	10108	PASS
+broader SCEVAN-tumor cells projected	10988	10988	PASS
+projected usage finite	True	True	PASS
+projected usage rows sum to one	True	True	PASS
+minimum discovery reprojection correlation	True	True	PASS
+density sensitivity minimum cosine	True	True	PASS
+program summary complete	7	7	PASS
+recurrence rows complete	42	42	PASS
+final program usage matrix shape	(43467, 7)	(43467, 7)	PASS

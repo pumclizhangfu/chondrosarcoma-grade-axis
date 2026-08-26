@@ -1,0 +1,38 @@
+check_id	category	status	observed	expected	evidence_source
+R01	references	PASS	55	sequential 1-55	main_manuscript_v1.md
+R02	references	PASS	55	55	main_manuscript_v1.md
+R03	references	PASS	71	71	main_manuscript_v1.md
+X01	cross_reference	PASS	[1, 2, 3, 4, 5, 6]	1-6	main manuscript
+X02	cross_reference	PASS	S1-S24	S1-S24	all manuscript sources
+X03	cross_reference	PASS	S1-S18	S1-S18	all manuscript sources
+X04	legend_inventory	PASS	['1', '2', '3', '4', '5', '6']	Figures 1-6	figure_legends_v1.md
+X05	legend_inventory	PASS	24	24	supplementary_figure_legends_v2.md
+X06	legend_inventory	PASS	legacy range absent	legacy S1-S23 absent	supplementary_figure_legends_v2.md
+N01	internal_model	PASS	0.7783	0.7783	gate5_selected_vs_pca_bootstrap_summary.tsv
+N02	internal_model	PASS	0.7557	0.7557	gate5_selected_vs_pca_bootstrap_summary.tsv
+N03	internal_model	PASS	0.0226 (-0.0362, 0.0875)	0.0226; interval crosses zero	gate5_selected_vs_pca_bootstrap_summary.tsv
+N04	internal_model	PASS	False	False	gate5_selected_vs_pca_bootstrap_summary.tsv
+N05	permutation	PASS	0/200; P=0.005	0/200; P=0.005	gate5_permutation_null_summary.tsv
+N06	external_model	PASS	0.6954	0.6954	gate6_external_metrics_with_bootstrap_ci.tsv
+N07	external_model	PASS	0.2778	0.2778	gate6_external_metrics_with_bootstrap_ci.tsv
+N08	external_model	PASS	0.8966	0.8966	gate6_external_metrics_with_bootstrap_ci.tsv
+N09	external_model	PASS	[[26, 3], [13, 5]]	[[26,3],[13,5]]	gate6_external_confusion_matrix.tsv
+B01	claim_boundary	PASS	present	external analysis labelled transductive and cohort-level	main_manuscript_v1.md
+B02	claim_boundary	PASS	present	frozen sensitivity visible in abstract and Figure 3 legend	bilingual abstract; legends
+N10	single_cell	PASS	2	2	gse184118_cnmf_program_summary.tsv
+B03	claim_boundary	PASS	present	P7 occurrence and non-universal boundary explicit	manuscript sources
+B04	claim_boundary	PASS	present	formal grade contrast n=5 and patient-level inference	Figure 4 legend
+N11	single_cell	PASS	12	12	Figure_1E_complete_source.tsv
+N12	decomposition	PASS	87.4/96.1	87.4/96.1	Figure_4D_source.tsv
+N13	cross_omic	PASS	rho=0.325; P=0.033	rho=0.325; P=0.033	wave64_crossomic_correlations.tsv
+B05	claim_boundary	PASS	present	CHROME same-patient/no-new-patient boundary	Figure 3 legend
+N14	survival	PASS	P7 low=0.44; grade high=3.03	0.44; 3.03	wave64_univariable_dfs_cox_models.tsv
+N15	module_preservation	PASS	6.821-10.288	6.821-10.288	gate23_wgcna_module_preservation.tsv
+N16	specificity	PASS	2196	2196	wave80_gene_universe_audit.tsv
+N17	specificity	PASS	23	23	wave80_gene_universe_audit.tsv
+N18	specificity	PASS	n=242; BH=0.016	n=242; BH=0.016	wave78_effect_concordance_metrics.tsv
+F01	figure_readability	PASS	12 families/113 workflows	12/113	Wave82 Figure 2A sources
+F02	figure_readability	PASS	113 rows retained	complete details retained in S5/Table S4	Figure 2 legend
+F03	figure_readability	PASS	4.81492805480957	>=4.8 pt	wave82_figure_readability_qc.tsv
+H01	submission_hygiene	PASS	{'provisional': 0, 'Targeted spatial audit': 0, 'No demonstrated gain over PCA5+Ridge': 0, 'Selected 113-workflow process:': 0}	all zero	all manuscript sources
+H02	submission_hygiene	PASS	present	Core12 labelled post-external	manuscript sources

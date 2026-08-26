@@ -1,0 +1,10 @@
+check	pass
+package_has_six_active_figure_pdfs	True
+package_has_no_figure7_current	True
+package_excludes_stale_figure_assignment	True
+main_review_pdf_has_6_pages	True
+supplementary_review_pdf_has_58_pages	True
+task_explicitly_targets_JTM	True
+task_requires_published_visual_prototypes	True
+task_requests_analysis_prioritization	True
+package_contains_two_reference_articles	True

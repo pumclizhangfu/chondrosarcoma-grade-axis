@@ -1,0 +1,28 @@
+{
+  "originality": {
+    "eligible_paragraphs": 78,
+    "sampled_paragraphs": 39,
+    "sample_fraction": 0.5,
+    "close_or_verbatim_matches": 0,
+    "limitation": "Heuristic web-index screen; iThenticate and author self-overlap review remain required before upload."
+  },
+  "claims": {
+    "claims": 21,
+    "verified": 21,
+    "source_files_present": 21,
+    "manuscript_anchor_sets_present": 21
+  },
+  "failure_modes": {
+    "modes": 7,
+    "hard_failures": 0
+  },
+  "compliance": {
+    "principles": 5,
+    "failures": 0
+  },
+  "submission_files": {
+    "files": 11,
+    "present": 11
+  },
+  "artifact_gate_pass": true
+}

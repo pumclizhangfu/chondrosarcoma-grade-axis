@@ -1,0 +1,4 @@
+figure_id	source_table	published_visual_prototype	palette_rule	review_action
+G5_F10	results/gate5_review/G5_F10_source.tsv	Xu et al. 2026 Fig.5A compact 113-workflow performance overview; Gate 5 sorted-dot grammar	Gate 5 neutral gray roles only; no winner color	Main-text compact replacement for G5_F01/G5_F02; all 113 estimates retained
+G5_F11	results/gate5_review/G5_F11_source.tsv	Published standard ROC convention used in original G5_F04	Nested #B2182B; PCA #2166AC; post-hoc #737373 thin dashed	Post-hoc glmBoost visually subordinated and explicitly labeled
+G5_F12	results/gate5_review/G5_F12_source.tsv	Published forest-plot convention used in original G5_F09	Nested #B2182B; PCA #2166AC; neutral reference #737373	Main retains primary, NY006-excluded and pooled LOCO rows; center-specific rows remain supplementary

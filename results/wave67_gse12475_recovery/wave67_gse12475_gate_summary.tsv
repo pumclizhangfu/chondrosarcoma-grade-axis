@@ -1,0 +1,7 @@
+analysis_stratum	n_total	grade_counts	g3_n	gate_decision	reason
+all_expression_cases	17	G1=1; G2=12; G3=4	4	CONTEXT_ONLY	mixed conventional, dedifferentiated, clear-cell, central, peripheral, uncertain-origin, primary and recurrent tumors
+all_conventional_any_origin_or_source	12	G1=1; G2=10; G3=1	1	NOT_VALIDATION_ELIGIBLE	only one G3 and the stratum mixes central, peripheral, uncertain-origin, primary and recurrent tumors
+strict_primary_conventional_central_g2g3	6	G2=5; G3=1	1	CLOSED_G3_N1_NOT_ANALYZABLE	one G3 makes within-class variance undefined and strict exact rank inference cannot support validation
+strict_plus_central_recurrence	7	G2=6; G3=1	1	CLOSED_G3_N1_NOT_ANALYZABLE	adding case 34 changes only G2 and violates the primary-tumor endpoint
+strict_plus_recurrence_plus_probable_central	8	G2=7; G3=1	1	CLOSED_G3_N1_NOT_ANALYZABLE	adding case 38 changes only G2 and requires assuming C? means central
+frozen_model_projection	0	not run	not run	STOPPED_BEFORE_EXPRESSION_ACCESS	outcome-balance gate failed before model scores were calculated; no post hoc single-sample positive result was inspected

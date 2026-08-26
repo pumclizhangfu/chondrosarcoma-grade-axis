@@ -1,0 +1,7 @@
+check	pass
+normal_and_cvd_transforms_complete	TRUE
+diverging_luminance_increases_to_zero	TRUE
+diverging_luminance_decreases_from_zero	TRUE
+effect_signs_separable_under_deuteranopia	TRUE
+effect_signs_separable_under_protanopia	TRUE
+published_palette_contract_complete	TRUE

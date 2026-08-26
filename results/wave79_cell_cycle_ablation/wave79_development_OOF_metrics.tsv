@@ -1,0 +1,5 @@
+model	selected_C	n	patient_mean_OOF_AUROC	patient_mean_OOF_AUPRC	patient_mean_OOF_Brier	analysis_role
+CycleOnly_PCA5_Ridge	0.01	56	0.7963800904977376	0.724484842436862	0.15200220045601048	development_selected_C_descriptive
+E2F_G2M_2score_Ridge	0.1	56	0.7993966817496229	0.7385994414542186	0.14795925501073523	development_selected_C_descriptive
+NonCycle_PCA5_Ridge	0.01	56	0.7752639517345399	0.6827845122723419	0.15142378383087857	development_selected_C_descriptive
+Original_Model30	0.01	56	0.7767722473604827	0.7047073845054397	0.14946653006502394	development_selected_C_descriptive

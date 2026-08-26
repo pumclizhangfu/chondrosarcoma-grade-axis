@@ -1,0 +1,15 @@
+record_type	item	value	sha256	expected	pass
+file	data/processed/GSE184118/GSE184118_gate3_programs_final.h5ad	624374256	8930b8169022bcfc2b90e3ec816a21a1fb258e6454e4492aab10ec341cd99993	locked input	True
+file	data/processed/GSE184118/GSE184118_gate8_virtualko_counts_2000xall_primary.mtx	148839639	a19e6fefb5a3ce2c9feef9f42abd61684e3ffa52fc77015f1a0cad00c8de8e2f	locked input	True
+file	data/processed/GSE184118/GSE184118_gate8_virtualko_genes_2000.tsv	21351	b777922e9988cf5dab2013de393d07458fdee776c54da05f2e381ea903e6af83	locked input	True
+file	data/processed/GSE184118/GSE184118_gate8_virtualko_cells.tsv	498263	0d71337dd6501d41f2f7d1f968ee694f2944aa3ad5ea8e3e31f294d68238a6e7	locked input	True
+file	data/reference/celloracle/promoter_base_GRN/hg38_TFinfo_dataframe_gimmemotifsv5_fpr2_threshold_10_20210630.parquet	5778093	652ce6921f811125b4e8a4bed77567d60201aa1664fcb70626af4cf56bcadb74	locked input	True
+file	data/reference/celloracle/promoter_base_GRN/hg38_gimmemotifsv5_fpr2_gate10_2000gene_intersection.parquet	151187	049f9918c0d3c02d768b0fe4f6fd469edb9058b7657240cef1ca63073d8069a0	locked input	True
+check	gene_universe_n	2000		2000	True
+check	selected_cell_n	5624		5624	True
+check	patient_n	6		6	True
+check	base_grn_rows	39315		39315	True
+check	base_grn_columns	1096		1096	True
+check	intersected_target_n	1941		>=1	True
+check	FOXM1_promoter_target_n	167		>=1	True
+check	MYC_promoter_target_n	1466		>=1	True

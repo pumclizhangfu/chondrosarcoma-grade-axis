@@ -1,0 +1,3 @@
+population	n	recurrence	metastasis	disease_related_death	unique_dfs_events	minimum_time_months	median_time_months	maximum_time_months
+GSE280135_all_discovery	69	11	7	3	13	NA	NA	NA
+paired_G2_G3	44	10	7	2	12	0.788501026694045	49.6098562628337	174.554414784394

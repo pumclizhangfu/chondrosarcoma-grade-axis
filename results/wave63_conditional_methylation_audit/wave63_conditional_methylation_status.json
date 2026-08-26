@@ -1,0 +1,15 @@
+{
+  "status": "PASS_IDENTITY_AUDIT",
+  "gse280135_independent": false,
+  "gse280135_gse299759_strict_overlap": 44,
+  "gse280135_gse320217_exact_basename_overlap": 68,
+  "gse320217_nonchrome_g2_g3": {
+    "G2": 13,
+    "G3": 23
+  },
+  "gse320217_conservative_nonchrome_nonSWE_g2_g3": {
+    "G2": 6,
+    "G3": 7
+  },
+  "analysis_run": false
+}

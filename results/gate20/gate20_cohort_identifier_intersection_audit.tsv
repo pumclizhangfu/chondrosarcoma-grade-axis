@@ -1,0 +1,5 @@
+comparison	development_count	external_count	exact_intersection_count	assessment
+exact_sample_id	56	47	0	NO_EXACT_OVERLAP
+exact_patient_token	65	47	0	NO_EXACT_OVERLAP
+public_accession	1	1	0	DISTINCT_ACCESSIONS
+named_author_full_name	20	16	0	NO_NAMED_AUTHOR_OVERLAP

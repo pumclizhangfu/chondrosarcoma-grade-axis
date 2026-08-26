@@ -1,0 +1,18 @@
+accession	gsm	case_number	source_material	grade	tumor_origin	histology	anatomical_site	strict_primary_conventional_central_g2g3	sensitivity_tier	adjudication_reason
+GSE12475	GSM313325	2	P	G3	C	dedifferentiated	femur	FALSE	excluded_histology	dedifferentiated histology is outside the frozen conventional-central endpoint
+GSE12475	GSM313326	4	P	G2	C	conventional	pelvis	TRUE	strict	primary conventional central G2/G3 case
+GSE12475	GSM313327	11	P	G2	C	conventional	sacrum	TRUE	strict	primary conventional central G2/G3 case; prior radiotherapy and surgery noted in source table
+GSE12475	GSM313328	14	P	G2	C	conventional	rib	TRUE	strict	primary conventional central G2/G3 case
+GSE12475	GSM313329	15	P	G3	C	conventional	pelvis	TRUE	strict	primary conventional central G2/G3 case; only strict G3 expression case
+GSE12475	GSM313330	20	R	G2	C	clear-cell	humerus	FALSE	excluded_histology_and_source	clear-cell histology and recurrent source are outside the frozen endpoint
+GSE12475	GSM313331	21	P	G2	C	conventional	rib	TRUE	strict	primary conventional central G2/G3 case
+GSE12475	GSM313332	26	P	G2	C	conventional	foot	TRUE	strict	primary conventional central G2/G3 case
+GSE12475	GSM313333	28	P	G2	C	clear-cell	humerus	FALSE	excluded_histology	clear-cell histology is outside the frozen conventional endpoint
+GSE12475	GSM313334	29	P	G3	C	dedifferentiated	rib	FALSE	excluded_histology	dedifferentiated histology is outside the frozen conventional endpoint
+GSE12475	GSM313335	34	R	G2	C	conventional	femur	FALSE	add_recurrence_only	conventional central but expression material is a local recurrence rather than the primary tumor
+GSE12475	GSM313336	37	P	G3	C?	dedifferentiated	femur	FALSE	excluded_histology_and_origin	dedifferentiated histology and uncertain central origin are outside the frozen endpoint
+GSE12475	GSM313337	38	P	G2	C?	conventional	vertebra	FALSE	add_probable_central_only	conventional primary tumor but central origin is uncertain in the source table
+GSE12475	GSM313338	50	P	G1	P	conventional	sacrum	FALSE	excluded_grade_and_origin	G1 peripheral conventional tumor is outside the frozen G2/G3 central endpoint
+GSE12475	GSM313339	55	P	G2	P	conventional	humerus	FALSE	excluded_origin	peripheral origin is outside the frozen central endpoint
+GSE12475	GSM313340	62	P	G2	NOS	conventional	scapula	FALSE	excluded_origin	unclassifiable origin cannot be assumed to be central
+GSE12475	GSM313341	63	P	G2	NOS	conventional	femur	FALSE	excluded_origin	unclassifiable origin cannot be assumed to be central

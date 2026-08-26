@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "figure": 2,
+  "change": "Removed the canvas-level two-line narrative strip and enlarged the five locked scientific panels.",
+  "statistics_changed": false,
+  "palette_changed": false,
+  "panel_grammar_changed": false,
+  "legend_changed": false,
+  "published_prototype_lock": "config/wave73_figure2_clean_annotation_lock.tsv",
+  "outputs": {
+    "pdf": "figures/jtm_main_figure2_wave73_clean_candidate/Figure_2_170x225mm_wave73_clean_v1.pdf",
+    "png": "figures/jtm_main_figure2_wave73_clean_candidate/Figure_2_170x225mm_wave73_clean_v1.png",
+    "tiff": "figures/jtm_main_figure2_wave73_clean_candidate/Figure_2_170x225mm_wave73_clean_v1.tiff",
+    "grayscale": "figures/jtm_main_figure2_wave73_clean_candidate/Figure_2_wave73_clean_v1_grayscale_check.png"
+  },
+  "output_sha256": {
+    "pdf": "d7ff1a490d64bec7a8fea2b0c43e1110975dbe636af91d7859a8cbdc16ef8888",
+    "png": "06c86e69eaeac369b54c51ac65cebd4f3aa8c51eff650b36be1feac0cf6da50c",
+    "tiff": "56edb722e49f9d1f876f747dd1a2692a24a96f35ae766659344e33cf16377d11",
+    "grayscale": "e4895122c042ccea869f9620b92f85820071be432f74db9f7867811a97cafd21"
+  },
+  "qc": {
+    "single_page": true,
+    "width_mm": 170.00000237358938,
+    "height_mm": 225.00000440809458,
+    "dimension_pass": true,
+    "panel_letters_present": true,
+    "out_of_bounds_text_count": 0,
+    "unembedded_fonts": "",
+    "minimum_text_pt": 2.6500000953674316,
+    "complete_registry_exception_pass": true,
+    "removed_narrative_token_count": 0,
+    "forbidden_marker_count": 0,
+    "pdf_sha256": "d7ff1a490d64bec7a8fea2b0c43e1110975dbe636af91d7859a8cbdc16ef8888"
+  }
+}

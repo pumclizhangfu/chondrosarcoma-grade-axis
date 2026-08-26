@@ -1,0 +1,8 @@
+check	observed	expected	status
+LOPO folds	6	6	PASS
+nonempty NMF spectra files complete in every fold	True	True	PASS
+alignment rows	42	42	PASS
+one-to-one matches per fold	7	7	PASS
+program stability rows	7	7	PASS
+all similarity metrics finite	True	True	PASS
+grade labels used for alignment	False	False	PASS

@@ -1,0 +1,10 @@
+field	value
+provider	Ensembl BioMart
+ensembl_release	116
+dataset	hsapiens_gene_ensembl
+attributes	ensembl_gene_id;hgnc_symbol
+endpoint	https://mart.ensembl.org/biomart/martservice
+retrieval_date	2026-08-19
+completion_stamp_required	[success]
+ambiguous_ensembl_rule	drop Ensembl IDs mapping to more than one nonblank HGNC symbol
+duplicate_hgnc_rule	sum counts for distinct unambiguous Ensembl IDs mapping to the same HGNC symbol

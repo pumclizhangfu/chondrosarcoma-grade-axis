@@ -1,0 +1,4 @@
+figure_id	plot_type	published_source	palette	content	review_boundary
+G11_F01C	annotated heatmap	Xu et al. 2026 Fig.5A	Exact frozen AU2026 heat palette	Original four-case GeoMx heatmap with in-panel 4/12 core coverage statement	Do not call full-core spatial validation
+G19_F02B	annotated heatmap	Nicolle et al. 2019 Fig.4b	Exact frozen Gate 19 heat palette	All seven populations by grade/core12 consensus direction, method-cohort BH-hit count and both-cohort FDR status	No significance inferred from direction alone
+G19_F03B	ligand-receptor dot plot	Dimitrov et al. 2022 LIANA consensus figures	Exact frozen LIANA blue-white-red endpoints	Top 15 by existing frozen absolute-effect/n-patient/interaction ranking	Biological unit is patient; complete 287 recurrent contrasts remain in supplement/table

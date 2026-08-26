@@ -1,0 +1,12 @@
+{
+  "status": "DEVELOPMENTAL_REFERENCE_SUMMARY_COMPLETE",
+  "adult_reference_status": "TECHNICALLY_UNRESOLVED_COUNT_VERSION",
+  "developmental_reference_status": "FROZEN_SCORES_COMPLETE",
+  "n_cells": 108539,
+  "n_samples": 25,
+  "n_hpsc_preparations": 23,
+  "n_fetal_compartments_one_fetus": 2,
+  "bootstrap_seed": 31267139,
+  "bootstrap_replicates": 10000,
+  "figures_rendered": 0
+}

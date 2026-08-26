@@ -1,0 +1,3 @@
+component	source_genes	model30_overlap_removed	deoverlapped_source_genes	cta_observed_genes	coverage_fraction	minimum_genes	minimum_fraction	coverage_pass
+HALLMARK_E2F_TARGETS	200	7	193	57	0.2953367876	10	0.05	True
+HALLMARK_G2M_CHECKPOINT	200	9	191	63	0.3298429319	10	0.05	True

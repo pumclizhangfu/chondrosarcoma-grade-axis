@@ -1,0 +1,11 @@
+check	pass	detail
+frozen_four_comparisons	TRUE	4
+complete_three_by_four_grid	TRUE	12
+summary_values_unchanged	TRUE	6.821, 8.076, 7.471, 10.288
+density_values_unchanged	TRUE	13.524, 13.141, 14.814, 17.808
+connectivity_values_unchanged	TRUE	0.119, 3.011, 0.129, 2.767
+published_palette_only	TRUE	gate23_published_palette_v7.tsv
+standard_summary_classification	TRUE	3 moderate / 1 strong
+pdf_created	TRUE	G23_F03_WGCNA_preservation_dotmatrix_v10.pdf
+png_created	TRUE	G23_F03_WGCNA_preservation_dotmatrix_v10.png
+tiff_created	TRUE	G23_F03_WGCNA_preservation_dotmatrix_v10.tiff

@@ -1,0 +1,2 @@
+figure_id	pdf	png	exact_prototype	score	palette	display_limit	cell_source_sha256	summary_source_sha256
+F1D	figures/gate7/published_template_wave2/G7_F23_localization_Heming2025_Fig3b.pdf	figures/gate7/published_template_wave2/G7_F23_localization_Heming2025_Fig3b.png	Heming et al. 2025 Nature Communications Figure 3B	frozen weighted 30-gene localization score	#2166AC|#FFFFFF|#B2182B; CIE Lab interpolation; zero midpoint	1.1879528575387632	de7fa9cd3ebf8a445766ed252edc452ca5a50323a16c0dab82f5261f9f85989b	5bcec559e5df823fc5b3459755930c8e1b0cd17ed849ceea770525c79a770d5d

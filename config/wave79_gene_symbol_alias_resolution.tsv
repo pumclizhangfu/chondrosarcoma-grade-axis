@@ -1,0 +1,2 @@
+development_symbol	external_symbol	HGNC_ID	NCBI_Gene_ID	Ensembl_Gene_ID	mapping_status	source_url	resolution_reason
+SACK1D	FAM83D	HGNC:16122	81610	ENSG00000101447	one_to_one_same_gene	https://www.ncbi.nlm.nih.gov/gene/81610	The development microarray uses the current approved symbol SACK1D, whereas the locked external RNA-seq matrix retains the previous symbol FAM83D.

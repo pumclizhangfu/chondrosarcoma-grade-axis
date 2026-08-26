@@ -1,0 +1,16 @@
+{
+  "wave": 48,
+  "panels_changed": [
+    "D"
+  ],
+  "panels_unchanged_from_wave47": [
+    "A",
+    "B",
+    "C",
+    "E"
+  ],
+  "D_display": "absolute effect decomposed into adjusted residual and removed component",
+  "bulk_and_scrna_axes_separate": true,
+  "normalization_to_100_percent": false,
+  "analysis_values_changed": false
+}

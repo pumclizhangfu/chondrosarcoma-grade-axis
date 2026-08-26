@@ -1,0 +1,4 @@
+asset	source_class	source_url	verified_claim	status	checked_on
+GSE12439	primary repository	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE12439	67 patient tumor aCGH profiles; 62 BAC and 5 Agilent profiles; normalized sample values publicly available	PASS	2026-08-25
+GSE12439	primary article	https://aacrjournals.org/clincancerres/article/15/8/2685/74768/Genomic-Profiling-of-Chondrosarcoma-Chromosomal	aCGH preprocessing, segmentation floor, virtual-probe harmonization, cohort-wide CNA landscape and original interpretation boundaries	PASS	2026-08-25
+GSE12439	official supplementary repository	https://aacr.figshare.com/articles/journal_contribution/Supplementary_Data_from_Genomic_Profiling_of_Chondrosarcoma_Chromosomal_Patterns_in_Central_and_Peripheral_Tumors/22440024	case-level grade, material source, tumor origin, histology and case-specific adaptive thresholds	PASS	2026-08-25

@@ -1,0 +1,11 @@
+{
+  "analysis": "Gate 8 final output integrity",
+  "contracted_figure_n": 9,
+  "verified_file_n": 18,
+  "missing_or_empty": [],
+  "unregistered_hex_literals_in_gate8_python_scripts": [],
+  "gate8_decision": "CROSS_PATIENT_SUPPORT_NOT_MET",
+  "rank1_candidate": "FOXM1",
+  "rank2_candidate": "MYC",
+  "strict_supportive_gate_pass": false
+}

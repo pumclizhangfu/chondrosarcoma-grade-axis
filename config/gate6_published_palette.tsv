@@ -1,0 +1,15 @@
+palette_id	role	hex	published_source	figure_panel	recovery_method	locked_use
+XU2026_ROC_PRIMARY	roc_curve	#B07AA1	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.5D	Exact dominant solid RGB recovered from official PDF raster	Frozen external ROC curve
+XU2026_ROC_REFERENCE	roc_reference	#BDBDBD	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.5D	Exact neutral role recovered from official PDF raster	Chance diagonal only
+RILEY2024_CURVE	calibration_curve	#6A58A5	Riley et al. BMJ 2024;384:e074820 doi:10.1136/bmj-2023-074820	Fig.4	Exact dominant solid RGB recovered from official PDF raster	Flexible calibration curve
+RILEY2024_GROUP	calibration_group	#D20E8C	Riley et al. BMJ 2024;384:e074820 doi:10.1136/bmj-2023-074820	Fig.4	Exact dominant solid RGB recovered from official PDF raster	Grouped observed-risk points and intervals
+RILEY2024_BAND	calibration_band	#B3ADD4	Riley et al. BMJ 2024;384:e074820 doi:10.1136/bmj-2023-074820	Fig.4	Exact dominant solid RGB recovered from official PDF raster	Calibration confidence band and G3 histogram
+RILEY2024_NONEVENT	calibration_nonevent_hist	#E3BD8E	Riley et al. BMJ 2024;384:e074820 doi:10.1136/bmj-2023-074820	Fig.4	Exact dominant solid RGB recovered from official PDF raster	G2 histogram
+RILEY2024_IDEAL	calibration_ideal	#000000	Riley et al. BMJ 2024;384:e074820 doi:10.1136/bmj-2023-074820	Fig.4	Exact line role from official PDF	Ideal calibration diagonal only
+NATMED2025_ROC_CURVE	roc_curve	#1F77B4	Campanella et al. Nature Medicine 2025 doi:10.1038/s41591-025-03780-x	Fig.2b	Exact dominant solid RGB recovered from publisher figure	Frozen external ROC curve
+NATMED2025_ROC_BAND	roc_confidence_band	#8FBBD9	Campanella et al. Nature Medicine 2025 doi:10.1038/s41591-025-03780-x	Fig.2b	Exact dominant confidence-band RGB recovered from publisher figure	Pointwise stratified-bootstrap ROC band
+NATMED2025_ROC_REFERENCE	roc_reference	#8A8A8A	Campanella et al. Nature Medicine 2025 doi:10.1038/s41591-025-03780-x	Fig.2b	Exact neutral dashed role recovered from publisher figure	Chance diagonal only
+RILEY2025_CURVE	calibration_curve	#0070B9	Riley et al. BMJ 2025;388:e080749 doi:10.1136/bmj-2024-080749	Fig.5	Exact dominant RGB recovered from author-archived publisher PDF	Flexible calibration curve
+RILEY2025_BAND	calibration_band	#B7C6E6	Riley et al. BMJ 2025;388:e080749 doi:10.1136/bmj-2024-080749	Fig.5	Exact dominant RGB recovered from author-archived publisher PDF	Calibration 95% confidence band
+RILEY2025_EVENT	event_histogram	#FCAF17	Riley et al. BMJ 2025;388:e080749 doi:10.1136/bmj-2024-080749	Fig.5	Exact dominant RGB recovered from author-archived publisher PDF	G3 histogram above baseline
+RILEY2025_NONEVENT	nonevent_histogram	#D30F8C	Riley et al. BMJ 2025;388:e080749 doi:10.1136/bmj-2024-080749	Fig.5	Exact dominant RGB recovered from author-archived publisher PDF	G2 histogram below baseline

@@ -1,0 +1,24 @@
+{
+  "panels_locked": 123,
+  "priority_panels_reexported": 32,
+  "unchanged_panels": 91,
+  "continuation_sheets_before": 54,
+  "continuation_sheets_after": 57,
+  "all_reexports_fonts_embedded": true,
+  "all_reexports_no_text_overflow": true,
+  "all_reexports_min_text_at_least_4.5pt": true,
+  "minimum_reexport_source_text_pt": 4.699999809265137,
+  "scientific_checks": {
+    "gate4_core_samples_102": true,
+    "gate4_development_G2_39": true,
+    "gate4_development_G3_17": true,
+    "gate5_registry_113": true,
+    "gate5_performance_rows_113": true,
+    "gate16_boxplot_source_nonempty": true,
+    "gate19_regional_panels_20": true,
+    "gate19_regional_order_matches_frozen_summary": true,
+    "gate19_regional_overlap_counts_match": true
+  },
+  "all_scientific_checks_pass": true,
+  "source_lock_pass": true
+}

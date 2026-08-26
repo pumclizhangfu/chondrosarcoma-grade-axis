@@ -1,0 +1,19 @@
+{
+  "wave": 45,
+  "panels_changed": [
+    "B",
+    "D",
+    "E"
+  ],
+  "panels_unchanged": [
+    "A",
+    "C"
+  ],
+  "analysis_values_changed": false,
+  "forbidden_raw_point_clouds": true,
+  "display_grammars": {
+    "B": "annotated patient burden heatmap",
+    "D": "normalized effect-removed composition bars",
+    "E": "point-free half-violin with compact box summary"
+  }
+}

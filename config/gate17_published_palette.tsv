@@ -1,0 +1,10 @@
+role	hex	published_source	panel	provenance
+study_square	#333399	Cochrane Review Manager forest convention	standard forest plot	locked blue square convention
+study_ci	#231F20	Cochrane Review Manager forest convention	standard forest plot	black confidence interval convention
+pooled_diamond	#333399	Cochrane Review Manager forest convention	standard forest plot	locked blue diamond convention
+null_line	#808080	Cochrane Review Manager forest convention	standard forest plot	gray no-effect line convention
+heat_low	#1F78B4	Nicolle et al. Nature Communications 2019	Fig.4b	sampled from official open-access panel
+heat_mid	#FFFFFF	Nicolle et al. Nature Communications 2019	Fig.4b	sampled from official open-access panel
+heat_high	#E31A1C	Nicolle et al. Nature Communications 2019	Fig.4b	sampled from official open-access panel
+paper	#FFFFFF	Nicolle et al. Nature Communications 2019	Fig.4b	panel background
+ink	#231F20	Nicolle et al. Nature Communications 2019	Fig.4b	panel text

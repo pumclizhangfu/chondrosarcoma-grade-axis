@@ -1,0 +1,198 @@
+{
+  "calibration": {
+    "ExtendedCycleExcluded_PCA5_Ridge": {
+      "intercept": 0.471020482749677,
+      "slope": 1.5186904774262873,
+      "selected_C": 0.01
+    },
+    "ExtendedCycleOnly_PCA5_Ridge": {
+      "intercept": 3.5028488316917628,
+      "slope": 5.338683722340406,
+      "selected_C": 0.001
+    }
+  },
+  "new_models": {
+    "ExtendedCycleOnly_PCA5_Ridge": {
+      "model": "ExtendedCycleOnly_PCA5_Ridge",
+      "C": 0.001,
+      "genes": [
+        "KIF18A",
+        "KIF20A",
+        "ASPM",
+        "LMNB1",
+        "NCAPG",
+        "POLQ",
+        "KIF15",
+        "TUBB",
+        "CENPF",
+        "H2AX",
+        "KIF2C",
+        "SPDL1",
+        "SKA3",
+        "HMMR",
+        "GINS1",
+        "CENPU",
+        "UHRF1",
+        "PLK1",
+        "MCM7",
+        "DLGAP5",
+        "KIF11",
+        "CDC25A",
+        "CENPI",
+        "XRCC2",
+        "KIF20B",
+        "CEP97",
+        "RMI1",
+        "NCAPH",
+        "CCDC15",
+        "DEPDC1"
+      ],
+      "external_symbol_resolution": {},
+      "zero_external_variance_genes": [],
+      "ridge_intercept": -0.8460315298612969,
+      "ridge_pc_coefficients": [
+        0.06111733070373626,
+        0.004027831137061342,
+        0.0013010517090646537,
+        0.002097022600897577,
+        0.0015209674828050722
+      ],
+      "pca_explained_variance_ratio": [
+        0.7672986555397459,
+        0.03837256112968614,
+        0.02621400888089813,
+        0.023310853202983553,
+        0.018623482234266017
+      ]
+    },
+    "ExtendedCycleExcluded_PCA5_Ridge": {
+      "model": "ExtendedCycleExcluded_PCA5_Ridge",
+      "C": 0.01,
+      "genes": [
+        "PARM1",
+        "SHCBP1",
+        "ZNF229",
+        "ATP8A1",
+        "ARHGAP11A",
+        "CD55",
+        "CKAP2L",
+        "FABP4",
+        "TMTC1",
+        "FANCB",
+        "NEIL3",
+        "ARHGAP11B",
+        "SNORD28",
+        "SACK1D",
+        "CLEC2B",
+        "HLTF",
+        "EVA1C",
+        "ZNF714",
+        "CLIC2",
+        "SERPING1",
+        "SNORD94",
+        "ZNF483",
+        "H2AC15",
+        "NLRP1",
+        "SELP",
+        "RNF125",
+        "SEC11C",
+        "CFD",
+        "DNAJA4",
+        "MIR3671"
+      ],
+      "external_symbol_resolution": {
+        "SACK1D": "FAM83D"
+      },
+      "zero_external_variance_genes": [
+        "SNORD28"
+      ],
+      "ridge_intercept": -0.9669553642677513,
+      "ridge_pc_coefficients": [
+        0.2555883685968491,
+        -0.00656331723959037,
+        0.02291312767472021,
+        -0.04777426009555872,
+        0.01805471457860845
+      ],
+      "pca_explained_variance_ratio": [
+        0.43646427791101966,
+        0.12608277043408844,
+        0.06857472079770971,
+        0.05175926065759304,
+        0.04372614277836383
+      ]
+    }
+  },
+  "fixed_models": {
+    "Original_Model30": {
+      "source": "results/gate6/gate6_external_evaluated_predictions.tsv",
+      "genes": [
+        "KIF18A",
+        "KIF20A",
+        "ASPM",
+        "NCAPG",
+        "KIF15",
+        "PARM1",
+        "CENPF",
+        "SKA3",
+        "SHCBP1",
+        "ZNF229",
+        "PLK1",
+        "DLGAP5",
+        "KIF11",
+        "CENPI",
+        "NCAPH",
+        "DEPDC1",
+        "ANLN",
+        "CCNA2",
+        "ARHGAP11A",
+        "TOP2A",
+        "CD55",
+        "CENPE",
+        "CKAP2L",
+        "SGO1",
+        "KNL1",
+        "CDCA8",
+        "TK1",
+        "TICRR",
+        "NUSAP1",
+        "FABP4"
+      ]
+    },
+    "HallmarkExcluded_Wave79": {
+      "source": "results/wave79_cell_cycle_ablation/wave79_external_predictions.tsv",
+      "genes": [
+        "KIF18A",
+        "KIF20A",
+        "ASPM",
+        "NCAPG",
+        "PARM1",
+        "SKA3",
+        "SHCBP1",
+        "ZNF229",
+        "ATP8A1",
+        "CENPI",
+        "NCAPH",
+        "ANLN",
+        "ARHGAP11A",
+        "CD55",
+        "CKAP2L",
+        "SGO1",
+        "TYMS",
+        "TICRR",
+        "FABP4",
+        "CENPK",
+        "TMTC1",
+        "BRIP1",
+        "FANCB",
+        "NEIL3",
+        "ARHGAP11B",
+        "SNORD28",
+        "CCNB1",
+        "SACK1D",
+        "DTL",
+        "CLEC2B"
+      ]
+    }
+  }
+}

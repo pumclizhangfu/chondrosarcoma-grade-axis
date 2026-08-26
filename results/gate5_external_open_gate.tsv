@@ -1,0 +1,9 @@
+check	observed	expected	status
+permutation_gate	"COMPLETE	200/200"	"COMPLETE	200/200"	PASS
+sensitivity_gate	"COMPLETE	NY006_100/100	CENTER_4/4"	"COMPLETE	NY006_100/100	CENTER_4/4"	PASS
+standard_figures_G5_F01_to_F09	9	9	PASS
+final_model_freeze_checks	13	13	PASS
+final_model_reproducibility_checks	17	17	PASS
+final_model_status	FROZEN_READY_FOR_EXTERNAL_OPEN_AWAITING_EXPLICIT_AUTHORIZATION	FROZEN_READY_FOR_EXTERNAL_OPEN_AWAITING_EXPLICIT_AUTHORIZATION	PASS
+external_matrix_opened_by_freeze	False	False	PASS
+external_primary_samples_prelocked	47	47	PASS

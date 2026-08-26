@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "release": "Wave74 six-main-figure clean freeze",
+  "change_scope": "Figure 2 canvas composition only: redundant narrative strip removed; Figures 1 and 3-6 unchanged.",
+  "statistics_changed": false,
+  "palette_changed": false,
+  "scientific_panels_changed": false,
+  "panel_grammar_changed": false,
+  "legend_changed": false,
+  "figures": 6,
+  "panels": 30,
+  "byte_identity_checks": 24,
+  "byte_identity_passed": 24,
+  "figure_qc_passed": 6,
+  "review_pdf": "figures/jtm_main_figures_wave74_clean_candidate/Main_Figures_1_to_6_wave74_clean_v1_review.pdf",
+  "review_pdf_sha256": "43aa1fa659066c9e99de856248035e24442209fe6d437acb085414d806b0b548",
+  "lock": "config/wave74_main_figure_release_lock.tsv"
+}

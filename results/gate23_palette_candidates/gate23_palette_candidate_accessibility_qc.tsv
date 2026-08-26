@@ -1,0 +1,4 @@
+variant	palette	all_transforms_complete	signs_separable_normal	signs_separable_deuteranopia	signs_separable_protanopia	zero_distinct_normal	zero_distinct_grayscale	pass
+brbg	BrBG	TRUE	TRUE	TRUE	TRUE	TRUE	TRUE	TRUE
+puor	PuOr	TRUE	TRUE	TRUE	TRUE	TRUE	TRUE	TRUE
+prgn	PRGn	TRUE	TRUE	TRUE	TRUE	TRUE	TRUE	TRUE

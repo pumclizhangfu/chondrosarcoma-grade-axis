@@ -1,0 +1,9 @@
+check	observed	expected	status
+compressed file byte size	2825200	2825200	PASS
+matrix sample columns	54	54	PASS
+metadata sample rows	54	54	PASS
+matrix labels match frozen metadata	True	True	PASS
+locked primary G2/G3 samples	47	47	PASS
+duplicate feature identifiers	0	0	PASS
+negative count values	0	0	PASS
+non-integer count values	0	0	PASS

@@ -1,0 +1,4 @@
+test_id	test	n_G3	n_G2	effect_type	effect	p_value	direction_positive	adjustment	p_adjusted	passes_adjusted_0.05
+FOXM1_grade	Mann-Whitney-Wilcoxon one-sided G3>G2	18.0	29.0	Cliff_delta_G3_vs_G2	0.27586206896551735	0.058822530099433785	True	Holm across 3 primary tests	0.058822530099433785	False
+core_score_grade	Mann-Whitney-Wilcoxon one-sided G3>G2	18.0	29.0	Cliff_delta_G3_vs_G2	0.4252873563218391	0.00779817608320034	True	Holm across 3 primary tests	0.01559635216640068	True
+FOXM1_core_correlation	Spearman two-sided			Spearman_rho	0.878700277520814	4.731864188870455e-16	True	Holm across 3 primary tests	1.4195592566611366e-15	True

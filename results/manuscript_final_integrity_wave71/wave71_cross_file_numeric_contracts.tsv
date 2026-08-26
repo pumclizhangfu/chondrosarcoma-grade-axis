@@ -1,0 +1,79 @@
+contract	expected_text	target	present
+nested AUROC	0.7783	main_manuscript	True
+nested AUROC	0.7783	main_legends	True
+nested AUROC	0.7783	main_tables	True
+nested AUROC	0.7783	bilingual_abstract	True
+external AUROC	0.6954	main_manuscript	True
+external AUROC	0.6954	main_legends	True
+external AUROC	0.6954	main_tables	True
+external AUROC	0.6954	bilingual_abstract	True
+external sensitivity	0.2778	main_manuscript	True
+external sensitivity	0.2778	main_tables	True
+CHROME rho	0.325	main_manuscript	True
+CHROME rho	0.325	main_legends	True
+CHROME rho	0.325	supplementary_legends	True
+CHROME rho	0.325	supplementary_tables	True
+CHROME rho	0.325	bilingual_abstract	True
+CHROME adjusted P	0.341	main_manuscript	True
+CHROME adjusted P	0.341	supplementary_legends	True
+CHROME adjusted P	0.341	supplementary_tables	True
+paired DFS HR	1.43	main_manuscript	True
+paired DFS HR	1.43	supplementary_legends	True
+paired DFS HR	1.43	supplementary_tables	True
+third cohort tau	−0.0473	main_manuscript	True
+third cohort tau	−0.0473	main_tables	True
+third cohort tau	−0.0473	supplementary_legends	True
+WGCNA forward	6.821	main_manuscript	True
+WGCNA forward	6.821	main_legends	True
+WGCNA forward	6.821	main_tables	True
+WGCNA forward	6.821	supplementary_legends	True
+WGCNA reverse	10.288	main_manuscript	True
+WGCNA reverse	10.288	main_legends	True
+WGCNA reverse	10.288	main_tables	True
+WGCNA reverse	10.288	supplementary_legends	True
+bulk attenuation low	63.0%	main_manuscript	True
+bulk attenuation low	63.0%	main_legends	True
+bulk attenuation low	63.0%	main_tables	True
+bulk attenuation low	63.0%	bilingual_abstract	True
+bulk attenuation high	65.5%	main_manuscript	True
+bulk attenuation high	65.5%	main_tables	True
+bulk attenuation high	65.5%	bilingual_abstract	True
+state attenuation model30	87.4%	main_manuscript	True
+state attenuation model30	87.4%	main_legends	True
+state attenuation model30	87.4%	main_tables	True
+state attenuation model30	87.4%	supplementary_tables	True
+state attenuation model30	87.4%	bilingual_abstract	True
+state attenuation core12	96.1%	main_manuscript	True
+state attenuation core12	96.1%	main_legends	True
+state attenuation core12	96.1%	main_tables	True
+state attenuation core12	96.1%	supplementary_tables	True
+state attenuation core12	96.1%	bilingual_abstract	True
+OS HR	2.08	main_manuscript	True
+OS HR	2.08	main_legends	True
+OS HR	2.08	main_tables	True
+OS HR	2.08	supplementary_legends	True
+OS HR	2.08	bilingual_abstract	True
+OS CI	1.19–3.61	main_manuscript	True
+OS CI	1.19–3.61	main_legends	True
+OS CI	1.19–3.61	main_tables	True
+OS CI	1.19–3.61	supplementary_legends	True
+OS CI	1.19–3.61	bilingual_abstract	True
+SCEVAN retained lower	88.6%	main_manuscript	True
+SCEVAN retained lower	88.6%	main_tables	True
+SCEVAN retained upper	90.5%	main_manuscript	True
+SCEVAN retained upper	90.5%	main_tables	True
+GSE320217 primary CNV difference	+15.57	main_manuscript	True
+GSE320217 primary CNV difference	+15.57	supplementary_methods	True
+GSE320217 primary CNV difference	+15.57	supplementary_tables	True
+GSE320217 primary exact P	0.516	main_manuscript	True
+GSE320217 primary exact P	0.516	supplementary_methods	True
+GSE320217 primary exact P	0.516	supplementary_tables	True
+GSE320217 LOO numeric	10/10	main_manuscript	True
+GSE320217 LOO numeric	10/10	supplementary_tables	True
+GSE320217 LOO prose	All ten leave-one-specimen-out	supplementary_methods	True
+GSE320217 sensitivity 1	+9.61	supplementary_methods	True
+GSE320217 sensitivity 1	+9.61	supplementary_tables	True
+GSE320217 sensitivity 2	+4.06	supplementary_methods	True
+GSE320217 sensitivity 2	+4.06	supplementary_tables	True
+GSE320217 role boundary	not an independent validation	main_manuscript	True
+GSE320217 role boundary	not an independent validation	supplementary_tables	True

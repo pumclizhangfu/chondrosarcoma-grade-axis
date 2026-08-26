@@ -1,0 +1,21 @@
+check	pass	observed
+A_complete_13x12_grid	TRUE	156
+A_all_scores_bounded_0_1	TRUE	0 to 1
+B_complete_14x2_grid	TRUE	28
+B_explicit_CHD1_NA	TRUE	2
+C_complete_17x2_grid	TRUE	34
+D_all_four_CellOracle_directions	TRUE	4
+D_explicit_IN_SILICO_status	TRUE	IN SILICO + gate not passed
+E_complete_four_by_six_grid	TRUE	24
+F_complete_six_real_perturbations	TRUE	6
+F_all_three_by_three	TRUE	3/3 each
+A_values_unchanged	TRUE	unchanged
+B_values_unchanged	TRUE	unchanged
+C_values_unchanged	TRUE	unchanged
+D_values_unchanged	TRUE	unchanged
+E_values_unchanged	TRUE	unchanged
+F_values_unchanged	TRUE	unchanged
+minimum_declared_regular_text_at_least_6pt	TRUE	6.03
+composite_width_170mm	TRUE	170
+composite_height_225mm	TRUE	225
+all_21_outputs_exist	TRUE	21

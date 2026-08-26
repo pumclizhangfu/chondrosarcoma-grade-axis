@@ -1,0 +1,15 @@
+{
+  "status": "WAVE77_COMPLETE_POST_EXTERNAL_BENCHMARK",
+  "specificity_decision": "GENERIC_PROLIFERATION_EQUIVALENCE",
+  "external_median_Core12_baseline_spearman": 0.94981498612,
+  "external_Core12_residual_BH_lt_0_05_count": 0,
+  "external_Core12_paired_CI_all_include_zero": true,
+  "external_Core12_inferior_to_any_baseline": false,
+  "best_external_published_baseline": "MKI67",
+  "best_external_published_baseline_AUROC": 0.70498084291,
+  "external_Model30_prediction_AUROC": 0.69540229885,
+  "external_Model30_minus_best_baseline_delta_AUROC": -0.0095785440613,
+  "external_Model30_minus_best_baseline_CI": [-0.078591954023, 0.053639846743],
+  "model_gain_decision": "NO_DEMONSTRATED_GAIN",
+  "claim_limit": "All comparisons are post-external specificity audits; CINSARC/CIN70 are activity proxies, not clinical classifiers or direct CIN measurements."
+}

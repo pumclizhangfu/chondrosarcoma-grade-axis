@@ -1,0 +1,41 @@
+check	status	observed	expected
+required manuscript files	PASS	7/7 present	7/7 present
+main title	PASS	# A proliferation-dominant grade-associated program in conventional central chondrosarcoma shows limited cross-cohort transportability	# A proliferation-dominant grade-associated program in conventional central chondrosarcoma shows limited cross-cohort transportability
+companion title: supplementary_methods_v1.md	PASS	matched	matched
+companion title: supplementary_tables_v1.md	PASS	matched	matched
+JTM abstract headings	PASS	Background,Methods,Results,Conclusions	Background,Methods,Results,Conclusions
+JTM abstract word count	PASS	281	<=350
+JTM keyword count	PASS	7	3-10
+JTM section structure	PASS	Abstract, Background, Methods, Results, Discussion, Conclusions, Declarations, References	Background, Methods, Results, Discussion, Conclusions, Declarations, References
+JTM declaration headings	PASS	Ethics approval and consent to participate, Consent for publication, Availability of data and materials, Code availability, Authors' contributions, Funding, Competing interests, Acknowledgements, Use of artificial intelligence	Ethics approval and consent to participate, Consent for publication, Availability of data and materials, Competing interests, Funding, Authors' contributions, Acknowledgements
+six main legends	PASS	[1, 2, 3, 4, 5, 6]	[1, 2, 3, 4, 5, 6]
+Figure 1 title length	PASS	6	<=15 words
+Figure 1 legend length	PASS	178	<=300 words
+Figure 2 title length	PASS	6	<=15 words
+Figure 2 legend length	PASS	153	<=300 words
+Figure 3 title length	PASS	6	<=15 words
+Figure 3 legend length	PASS	170	<=300 words
+Figure 4 title length	PASS	7	<=15 words
+Figure 4 legend length	PASS	166	<=300 words
+Figure 5 title length	PASS	8	<=15 words
+Figure 5 legend length	PASS	177	<=300 words
+Figure 6 title length	PASS	4	<=15 words
+Figure 6 legend length	PASS	208	<=300 words
+six-figure technical release	PASS	figures=6; panels=32; pass=6	figures=6; panels=32; pass=6
+no stale Wave32/seven-figure language	PASS	none	none
+contract: external AUROC	PASS	all required files	0.6954
+contract: external sensitivity	PASS	all required files	0.2778
+contract: bulk attenuation lower	PASS	all required files	63.0%
+contract: bulk attenuation upper	PASS	all required files	65.5%
+contract: model30 state attenuation	PASS	all required files	87.4%
+contract: core12 state attenuation	PASS	all required files	96.1%
+contract: model30 draw attenuation	PASS	all required files	87.7%
+contract: core12 draw attenuation	PASS	all required files	96.3%
+contract: GeoMx gene count	PASS	all required files	120-gene
+contract: GeoMx median	PASS	all required files	−0.735
+contract: real perturbation	PASS	all required files	0/7
+contract: activity closure	PASS	all required files	0/4
+Wave34 independent replays	PASS	wave34_geomx_independent_replay_audit.tsv:14/14; wave34_state_independent_replay_audit.tsv:24/24	14/14; 24/24
+supplementary source-table identity	PASS	6/6 identical	6/6 identical
+HRA009334 conditional path	PASS	STOP_HISTOLOGY_MISMATCH	STOP_HISTOLOGY_MISMATCH
+Vancouver order, numbering and citation targets	PASS	references=1-49; citations=59; first-appearance sequential=True	continuous references; sequential first appearance; all citation targets valid

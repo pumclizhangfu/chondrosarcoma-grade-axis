@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived repository release and the associated article."
+title: "Chondrosarcoma grade axis: multi-omic analysis and reproducibility code"
+type: software
+version: 1.0.0
+date-released: 2026-08-27
+repository-code: "https://github.com/pumclizhangfu/chondrosarcoma-grade-axis"
+authors:
+  - given-names: Zhangfu
+    family-names: Li
+  - given-names: Hanzhou
+    family-names: Wang
+  - given-names: Binzhi
+    family-names: Zhao
+  - given-names: Baicheng
+    family-names: Yang
+  - given-names: Libin
+    family-names: Xu
+  - given-names: Shengji
+    family-names: Yu
+keywords:
+  - chondrosarcoma
+  - single-cell RNA sequencing
+  - machine learning
+  - multi-omics
+  - proliferation

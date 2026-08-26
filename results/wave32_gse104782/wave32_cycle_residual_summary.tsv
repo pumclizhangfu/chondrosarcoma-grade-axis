@@ -1,0 +1,3 @@
+target_score	n_evaluable_patients	mean_residual_delta	median_residual_delta
+core12_score	8	-0.027319431250937623	-0.03189018582232438
+p7_top30_score	8	-0.015874390218036175	-0.01921505969391491

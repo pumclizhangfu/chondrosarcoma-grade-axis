@@ -1,0 +1,13 @@
+analysis_group	analysis_name	expected_replicates	observed_replicates	all_files_nonempty	status
+primary_K_grid	GSE184118_balanced_K4_to_K12	900	900	True	PASS
+LOPO	GSE184118_LOPO_without_High_L31	50	50	True	PASS
+LOPO	GSE184118_LOPO_without_High_L44	50	50	True	PASS
+LOPO	GSE184118_LOPO_without_Low_L07	50	50	True	PASS
+LOPO	GSE184118_LOPO_without_Low_L28	50	50	True	PASS
+LOPO	GSE184118_LOPO_without_Low_L81	50	50	True	PASS
+LOPO	GSE184118_LOPO_without_Med_L63	50	50	True	PASS
+alternate_balanced_draw	GSE184118_balanced_seed_20260819	50	50	True	PASS
+alternate_balanced_draw	GSE184118_balanced_seed_20260820	50	50	True	PASS
+alternate_balanced_draw	GSE184118_balanced_seed_20260821	50	50	True	PASS
+alternate_balanced_draw	GSE184118_balanced_seed_20260822	50	50	True	PASS
+alternate_balanced_draw	GSE184118_balanced_seed_20260823	50	50	True	PASS

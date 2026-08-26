@@ -1,0 +1,6 @@
+permutation_id	outer_split_id	selected_workflow_id	selected_label	selected_inner_auc	selected_inner_brier	selected_inner_auprc	selected_inner_feature_count	selected_inner_feature_stability	best_parameter_json	outer_final_feature_count	calibration_intercept	calibration_slope	outer_fit_warning_count	higher_ranked_outer_failures	higher_ranked_outer_failure_messages
+P075	P075_F1	ML024	Lasso+Stepglm (backward)	0.5831265508684864	0.3408532896614608	0.3579169200120617	5.5	0.020833333333333332	{}	7	-0.7959044368768565	0.039627905571341444	42	0	
+P075	P075_F2	ML034	RF+Lasso	0.7119815668202765	0.3316332254173537	0.47717230200845534	9.0	0.05322128851540616	"{""C"":100.0}"	10	-0.5693960352264159	0.05368122965768108	0	0	
+P075	P075_F3	ML024	Lasso+Stepglm (backward)	0.6474654377880186	0.3332680926562205	0.4304305523312343	4.5	0.0625	{}	6	-0.5879125633716158	0.0348215522733992	18	0	
+P075	P075_F4	ML104	Stepglm (both)+Enet (alpha=0.8)	0.7488479262672811	0.2239376951013858	0.6786905071312735	5.0	0.0787037037037037	"{""C"":100.0}"	7	-0.1942887933071908	0.13821213742123228	0	0	
+P075	P075_F5	ML092	Stepglm (backward)+GBM	0.7692307692307692	0.19924901453700283	0.5262293256892585	7.5	0.0900030525030525	"{""learning_rate"":0.1,""max_depth"":1,""min_samples_leaf"":4,""n_estimators"":100}"	5	-0.5995429035150347	0.31904716712929676	0	0	

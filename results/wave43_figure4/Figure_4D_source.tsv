@@ -1,0 +1,4 @@
+signature	signature_label	all_malignant	p7_non_high	attenuation_pct	all_malignant_p	p7_non_high_p
+model30	model30	1.414580562	0.1775522119	87.44841991999999	0.1	0.3
+core12_post_external	"Core12
+post-external"	1.812747014	0.06988598423	96.14474697	0.1	0.7

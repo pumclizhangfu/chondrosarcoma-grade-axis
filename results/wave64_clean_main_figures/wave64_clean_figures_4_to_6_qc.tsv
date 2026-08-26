@@ -1,0 +1,4 @@
+figure	single_page	width_mm	height_mm	dimension_pass	panel_letters_present	out_of_bounds_text_count	unembedded_fonts	minimum_text_pt	minimum_text_pass	removed_annotation_token_count	forbidden_marker_count	pdf_sha256
+4	True	170.00000237358938	225.00000440809458	True	True	0		3.859639883041382	True	0	0	c58e35386429f9fcecb7cfcb8d3d3226412caceb3c0008f6a91828e69f10c0d2
+5	True	170.00000237358938	225.00000440809458	True	True	0		3.9798240661621094	True	0	0	ff3aada64e9482aabd7c8b59c431f2537514739a87691cd5ac4cbafe36f50e40
+6	True	170.00000237358938	225.00000440809458	True	True	0		4.107155799865723	True	0	0	6ce59e2761ca2143f72d0ad37b9987ba75448ecfdb49850510809c765e32d6f6

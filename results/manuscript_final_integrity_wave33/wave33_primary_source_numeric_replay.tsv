@@ -1,0 +1,9 @@
+check	pass
+G6 external AUROC	True
+G6 external sensitivity	True
+G15 core12 HR	True
+G21 core12 tau-b	True
+G23 core12 primary Zsummary	True
+W32 Core12 ProC localization	True
+W32 P7 ProC localization	True
+W32 two-target BH	True

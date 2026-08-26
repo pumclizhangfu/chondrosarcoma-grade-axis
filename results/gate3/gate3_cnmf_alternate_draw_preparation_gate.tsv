@@ -1,0 +1,8 @@
+check	observed	expected	status
+alternate draws	5	5	PASS
+seeds	[20260819, 20260820, 20260821, 20260822, 20260823]	[20260819, 20260820, 20260821, 20260822, 20260823]	PASS
+cells in every draw	[5445]	[5445]	PASS
+patients in every draw	[6]	[6]	PASS
+frozen genes in every draw	[18126]	[18126]	PASS
+all files exist	True	True	PASS
+grade labels used	False	False	PASS

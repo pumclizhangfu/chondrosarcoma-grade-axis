@@ -1,0 +1,2 @@
+estimand	patient_n	auc	brier	auprc	each_patient_prediction_repeats_min	each_patient_prediction_repeats_max
+nested_113_workflow_selection_process	56	0.7782805429864253	0.16042801378502963	0.6554268171915231	20	20

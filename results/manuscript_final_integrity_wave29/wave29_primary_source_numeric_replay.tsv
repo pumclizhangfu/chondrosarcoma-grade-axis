@@ -1,0 +1,6 @@
+check	pass
+G6 external AUROC	True
+G6 external sensitivity	True
+G15 core12 HR	True
+G21 core12 tau-b	True
+G23 core12 primary Zsummary	True

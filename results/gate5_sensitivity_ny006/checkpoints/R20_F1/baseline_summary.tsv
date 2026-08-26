@@ -1,0 +1,3 @@
+outer_split_id	baseline	best_C	best_inner_auc	best_inner_brier	best_inner_auprc	calibration_intercept	calibration_slope	youden_threshold	outer_auc	outer_brier	outer_auprc	status
+R20_F1	PCA5_Ridge	0.01	0.7095238095238096	0.19068816958057389	0.5846499286154457	0.12360294534427049	1.0544948142466082	0.41098493181274787	0.7916666666666666	0.1412688645855203	0.7916666666666666	PASS
+R20_F1	Training_prevalence							0.5	0.5	0.20041322314049587	0.2727272727272727	PASS

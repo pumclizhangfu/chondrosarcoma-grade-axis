@@ -1,0 +1,71 @@
+{
+  "release": "wave81_stage5_journal_neutral_v4",
+  "format_scope": "journal-neutral",
+  "scientific_content_changed": true,
+  "change_scope": [
+    "published-signature benchmark",
+    "transcriptome-wide concordance",
+    "extended cell-cycle ablation",
+    "claim-boundary revision"
+  ],
+  "qc_status": "PASS",
+  "qc_checks": 15,
+  "references": 54,
+  "citation_contexts": 65,
+  "main_figures": 6,
+  "main_figures_changed": false,
+  "supplementary_tables": 18,
+  "docx_outputs": {
+    "Main_Manuscript_Clean.docx": {
+      "paragraphs": 208,
+      "tables": 0
+    },
+    "Main_Manuscript_Blinded.docx": {
+      "paragraphs": 208,
+      "tables": 0
+    },
+    "Title_Page.docx": {
+      "paragraphs": 10,
+      "tables": 0
+    },
+    "Main_Tables.docx": {
+      "paragraphs": 5,
+      "tables": 3
+    },
+    "Figure_Legends.docx": {
+      "paragraphs": 16,
+      "tables": 0
+    },
+    "Supplementary_Material.docx": {
+      "paragraphs": 219,
+      "tables": 25
+    },
+    "Submission_Combined_Clean.docx": {
+      "paragraphs": 231,
+      "tables": 3
+    },
+    "Submission_Combined_Blinded.docx": {
+      "paragraphs": 231,
+      "tables": 3
+    },
+    "Bilingual_Abstract.docx": {
+      "paragraphs": 15,
+      "tables": 0
+    }
+  },
+  "source_main_sha256": "b12ccc66c1276ff805168df74a27f7a158a17cfcf4752ad680dda246380d1d4a",
+  "created_utc": "2026-08-26T05:06:59.773364+00:00",
+  "supersedes_release": "wave75_stage5_journal_neutral_v3",
+  "pending": [
+    "author and affiliation completion",
+    "funding, competing-interest, ethics and consent confirmation",
+    "public repository URL/DOI",
+    "target journal selection and target-specific formatting",
+    "final author and portal-PDF review"
+  ],
+  "release_path": "${PROJECT_ROOT}/release/wave81_stage5_journal_neutral_v4",
+  "zip_path": "${PROJECT_ROOT}/release/wave81_stage5_journal_neutral_v4.zip",
+  "zip_sha256": "c112723ed5f9be8c52d0b599776b8b6c2046c0bb352f96e577bfbcd9165ef221",
+  "zip_bytes": 42465409,
+  "manifest_entries": 50
+}

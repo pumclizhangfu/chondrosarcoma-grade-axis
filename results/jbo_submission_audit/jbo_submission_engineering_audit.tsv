@@ -1,0 +1,96 @@
+check_id	description	status	detail
+FIG1_FILES	Figure 1 production PDF and 600-dpi preview exist	PASS	pdf=True; png=True
+FIG1_SIZE	Figure 1 is exactly 175 x 192 mm	PASS	175.000 x 192.000 mm
+FIG1_TEXT	Figure 1 actual text is at least 6.5 pt	PASS	min=6.500 pt; spans=131
+FIG1_FONTS	Figure 1 uses embedded non-Type3 fonts	PASS	['Type0']
+FIG2_FILES	Figure 2 production PDF and 600-dpi preview exist	PASS	pdf=True; png=True
+FIG2_SIZE	Figure 2 is exactly 175 x 169 mm	PASS	175.000 x 169.000 mm
+FIG2_TEXT	Figure 2 actual text is at least 6.5 pt	PASS	min=6.500 pt; spans=66
+FIG2_FONTS	Figure 2 uses embedded non-Type3 fonts	PASS	['Type0']
+FIG3_FILES	Figure 3 production PDF and 600-dpi preview exist	PASS	pdf=True; png=True
+FIG3_SIZE	Figure 3 is exactly 175 x 190 mm	PASS	175.000 x 190.000 mm
+FIG3_TEXT	Figure 3 actual text is at least 6.5 pt	PASS	min=6.500 pt; spans=82
+FIG3_FONTS	Figure 3 uses embedded non-Type3 fonts	PASS	['Type0']
+FIG4_FILES	Figure 4 production PDF and 600-dpi preview exist	PASS	pdf=True; png=True
+FIG4_SIZE	Figure 4 is exactly 175 x 145 mm	PASS	175.000 x 145.000 mm
+FIG4_TEXT	Figure 4 actual text is at least 6.5 pt	PASS	min=6.500 pt; spans=104
+FIG4_FONTS	Figure 4 uses embedded non-Type3 fonts	PASS	['Type0']
+FIG5_FILES	Figure 5 production PDF and 600-dpi preview exist	PASS	pdf=True; png=True
+FIG5_SIZE	Figure 5 is exactly 175 x 198 mm	PASS	175.000 x 198.000 mm
+FIG5_TEXT	Figure 5 actual text is at least 6.5 pt	PASS	min=6.500 pt; spans=296
+FIG5_FONTS	Figure 5 uses embedded non-Type3 fonts	PASS	['Type0']
+FIG6_FILES	Figure 6 production PDF and 600-dpi preview exist	PASS	pdf=True; png=True
+FIG6_SIZE	Figure 6 is exactly 175 x 141 mm	PASS	175.000 x 141.000 mm
+FIG6_TEXT	Figure 6 actual text is at least 6.5 pt	PASS	min=6.500 pt; spans=123
+FIG6_FONTS	Figure 6 uses embedded non-Type3 fonts	PASS	['Type0']
+FIG7_FILES	Figure 7 production PDF and 600-dpi preview exist	PASS	pdf=True; png=True
+FIG7_SIZE	Figure 7 is exactly 175 x 203 mm	PASS	175.000 x 203.000 mm
+FIG7_TEXT	Figure 7 actual text is at least 6.5 pt	PASS	min=6.500 pt; spans=155
+FIG7_FONTS	Figure 7 uses embedded non-Type3 fonts	PASS	['Type0']
+MANIFEST_33	Assembly manifest contains all 33 production panels	PASS	rows=33; unique=33
+PRODUCTION_SOURCES	All 33 production panel PDFs exist	PASS	33/33
+REGISTERED_SOURCES	All 33 production panels map to existing frozen Gate sources	PASS	33/33
+PANELS_FINAL_SIZE	All production panels are already at their target physical size	PASS	final_size=33/33
+FIG1D_TEXT	Figure 1D identifies the frozen 30-gene localization score	PASS	"0
+5
+10
+15
+UMAP 1
+0
+5
+10
+15
+UMAP 2
+Frozen 30-gene localization score
+−0.4
+−0.2
+0.0
+0.2
+0.4
+Within-patient centered score"
+FIG1F_TEXT	Figure 1F shows 30-gene/P7 overlap before core12 definition	PASS	"0
+4
+8
+12
+30-gene overlap with program top 50
+P7
+P6
+P5
+P4
+P3
+P2
+P1
+cNMF program
+30-gene model overlap;
+P7 intersection defines core12
+0
+5
+10
+15
+20
+−log10(BH FDR)"
+FIG3B_THRESHOLD	Figure 3B shows frozen-threshold sensitivity and specificity	PASS	sensitivity/specifity labels present
+FIG3D_POSTHOC	Figure 3D is explicitly labeled post-hoc rank sensitivity	PASS	"0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+1 − Specificity
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+Sensitivity
+Post-hoc within-sample rank sensitivity
+Score  AUROC
+Rank score  0.684"
+FIG5_NO_PROTOTYPE_FOOTER	Figure 5A/C/E contain no prototype audit footer	PASS	A/C/E clean
+FIG6C_COMPACT_FDR	Figure 6C reports 0/14 centrally without repeated cell footers	PASS	0/14 present; repeated footer absent
+ABSTRACT_LIMIT	English structured abstract is at most 250 words	PASS	246 words
+ABSTRACT_SENSITIVITY	Abstract states frozen-threshold sensitivity 0.278	PASS	main and bilingual versions
+COMPETING_STUDY	The 2026 competing study is cited and novelty is bounded	PASS	Ayhan et al. 2026 plus explicit novelty boundary
+MICROENVIRONMENT_RESTRAINT	Conclusion describes inferred composition rather than change	PASS	restrained conclusion present
+ASSIGNMENT_FIG1	Figure assignment preserves corrected Figure 1D/F provenance	PASS	D=The frozen weighted 30-gene model score localizes to cycling malignant cells; F=The 30-gene model set overlaps only P7; the 12 intersecting genes subsequently define core12

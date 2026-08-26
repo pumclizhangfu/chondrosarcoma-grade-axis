@@ -1,0 +1,11 @@
+{
+  "single_page": true,
+  "width_mm": 170.00000237358938,
+  "height_mm": 225.00000440809458,
+  "minimum_text_pt": 4.009949684143066,
+  "minimum_text_at_least_4pt": true,
+  "panel_letters_present": true,
+  "zero_text_spans_outside": true,
+  "all_fonts_embedded": true,
+  "zero_forbidden_markers": true
+}

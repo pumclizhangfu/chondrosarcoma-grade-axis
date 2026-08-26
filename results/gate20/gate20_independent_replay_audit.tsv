@@ -1,0 +1,14 @@
+check	pass	observed	expected
+label_blind_row_count	TRUE	103	103
+label_blind_has_no_outcome_fields	TRUE		none
+label_blind_hash_replay	TRUE	9de482479f4235d7088121c17c79a10a1072bc42b4214c755352905a03aefdd4	9de482479f4235d7088121c17c79a10a1072bc42b4214c755352905a03aefdd4
+independent_external_rank_score_replay	TRUE	4.163336e-16	<1e-12
+overlap_free_sets_have_zero_forbidden_overlap	TRUE	0	0
+locked_overlap_counts	TRUE	5,6,7,9	5,6,7,9
+gate18_original_score_replay	TRUE	0e+00	<1e-10
+external_AUROC_independent_replay	TRUE	0.683908045977011	0.683908045977011
+four_overlap_free_attenuations_ge_50pct	TRUE	0.6382,0.6302,0.6519,0.6554	all >=0.50
+external_IDH_gwLOH_not_fabricated	TRUE	NOT_EVALUABLE_ONLY_AGGREGATE_SUPPLEMENT;NOT_EVALUABLE_ONLY_AGGREGATE_SUPPLEMENT	two NOT_EVALUABLE records
+cohort_exact_identifier_intersections_zero	TRUE	0,0	0,0
+published_contract_figures_exist	TRUE	G20_F01_overlapfree_residual_forest.png;G20_F01_overlapfree_residual_forest.pdf;G20_F02_single_sample_rank_ROC.png;G20_F02_single_sample_rank_ROC.pdf	four nonempty PNG/PDF files
+gate_status_matches_frozen_rule	TRUE	COMPLETE_OVERLAP_ROBUST_PROLIFERATION_DOMINANT	COMPLETE_OVERLAP_ROBUST_PROLIFERATION_DOMINANT

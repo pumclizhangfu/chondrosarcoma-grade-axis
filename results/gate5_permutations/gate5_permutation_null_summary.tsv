@@ -1,0 +1,2 @@
+permutations	observed_nested_selection_auc	null_auc_mean	null_auc_sd	null_auc_q95	null_auc_q975	null_auc_max	null_auc_ge_observed	empirical_p_one_sided
+200	0.7782805429864253	0.4794343891402715	0.09240373414348305	0.640837104072398	0.6729072398190045	0.7639517345399699	0	0.004975124378109453

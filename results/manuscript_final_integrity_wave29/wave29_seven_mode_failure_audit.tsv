@@ -1,0 +1,8 @@
+mode	failure_mode	status	evidence
+1	Implementation bug passing self-review	CLEAR_WITH_ENGINE_BOUNDARY	Gate 21, 22 and 23 independent replay tables passed 53/53, 117/117 and 118/118 checks; Wave 29 directly replayed five key values. The WGCNA permutation engine was rerun but not reimplemented in a second algorithm and remains disclosed.
+2	Hallucinated citation	CLEAR	48/48 references resolved in Crossref; 40/48 also resolved in PubMed; 57/57 citation-provenance DOI links matched; no retraction flags were detected.
+3	Hallucinated experimental result	CLEAR	20/20 central claims have saved evidence files and manuscript anchors; 39/39 cross-file contracts and 5/5 direct primary-result replays passed.
+4	Shortcut reliance	CLEAR_WITH_LIMITATIONS	All 113 workflows, 200 label permutations, center and NY006 sensitivities, frozen external scoring, overlap-free cell-cycle controls, third cohort, complete perturbation contrasts and family-level corrections are retained. Cohort-level transduction is explicitly labeled.
+5	Bug or anomaly reframed as discovery	CLEAR	The negative third-cohort trend, 0/7 real-perturbation contrasts, 0/5 perturbation axes and 0/4 activity closure are reported as non-transportability or non-closure, not reverse mechanisms.
+6	Methodology fabrication	CLEAR	Methods map to versioned scripts, locked tables and reports. Virtual perturbation is labeled in silico; docking and molecular dynamics are not claimed as performed.
+7	Early frame lock	CLEAR	The conclusion was narrowed after third-cohort and real-perturbation failures; the manuscript rejects a universal signature, transferable upstream driver, validated therapy and deployable clinical test.

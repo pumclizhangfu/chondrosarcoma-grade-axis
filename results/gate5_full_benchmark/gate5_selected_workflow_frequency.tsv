@@ -1,0 +1,37 @@
+selected_workflow_id	selected_label	selected_outer_folds
+ML016	glmBoost	11
+ML088	Stepglm (backward)+glmBoost	10
+ML018	plsRglm	7
+ML049	RF+glmBoost	6
+ML110	Stepglm (both)+RF	6
+ML015	SVM	5
+ML052	RF+GBM	5
+ML020	GBM	4
+ML093	Stepglm (backward)+XGBoost	4
+ML002	Ridge	3
+ML019	RF	3
+ML031	Lasso+GBM	3
+ML091	Stepglm (backward)+RF	3
+ML069	glmBoost+SVM	2
+ML072	glmBoost+RF	2
+ML074	glmBoost+XGBoost	2
+ML075	glmBoost+NaiveBayes	2
+ML087	Stepglm (backward)+SVM	2
+ML106	Stepglm (both)+SVM	2
+ML107	Stepglm (both)+glmBoost	2
+ML012	Stepglm (forward)	1
+ML023	Lasso+Stepglm (forward)	1
+ML026	Lasso+SVM	1
+ML028	Lasso+LDA	1
+ML032	Lasso+XGBoost	1
+ML034	RF+Lasso	1
+ML046	RF+Stepglm (backward)	1
+ML048	RF+SVM	1
+ML051	RF+plsRglm	1
+ML066	glmBoost+Stepglm (forward)	1
+ML070	glmBoost+LDA	1
+ML077	Stepglm (backward)+Ridge	1
+ML089	Stepglm (backward)+LDA	1
+ML092	Stepglm (backward)+GBM	1
+ML108	Stepglm (both)+LDA	1
+ML113	Stepglm (both)+NaiveBayes	1

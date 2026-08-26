@@ -1,0 +1,13 @@
+parameter	primary_value	rationale	sensitivity
+normalization	Library-size 10000 plus log1p	Standard published scRNA-seq workflow; integer counts remain in the counts layer and separate count object	Scran size factors if key annotations are unstable
+highly_variable_genes	3000; seurat_v3_paper; batch_key=sample_id	Select recurrent sample-aware variation without grade labels	2000 and 4000 HVGs
+pca_components	50	Standard dimensionality reduction	30 PCs
+neighbor_components	30	Limit noise in graph construction	20 and 40 PCs
+neighbors	15	Standard local graph size	10 and 30 neighbors
+integration	Harmony on sample_id; theta=2	Atlas alignment only; raw/log expression is not corrected	Unintegrated PCA and Harmony theta=1
+umap_min_dist	0.3	Conventional atlas visualization	0.1 and 0.5 for visual sensitivity only
+leiden_resolutions	0.2,0.4,0.6,0.8	Predeclared granularity series	None
+primary_leiden	0.6	Moderate resolution for broad and intermediate cell states	Annotations must remain stable at 0.4 and 0.8
+random_seed	20260817	Reproducibility	Derived seeds only for stability analyses
+cluster_markers	Wilcoxon; top 50; pct expression reported	Descriptive annotation, not patient-level inference	Pseudobulk markers after broad annotation
+integration_usage	Visualization and annotation assistance only	Preserve patient identity and avoid corrected-expression inference	None

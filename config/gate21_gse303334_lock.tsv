@@ -1,0 +1,22 @@
+section	parameter	frozen_value	rationale	prohibited_change
+scope	role	patient chondrosarcoma tissue contextual replication; not strict conventional-central external validation	Histologic central/conventional status is not individually auditable	No upgrade to clinical external validation
+scope	primary_analysis_set	G1 n=6; G2 n=14; G3 n=2; total n=22	Ordered grade is available for these patient tumors	No DDCS or enchondroma in primary inference
+scope	context_only	Enchondroma n=4; DDCS n=3	Useful biological anchors but not an ordinal extension of G1-G3	No coding DDCS as G4
+genes	core12	ASPM;CCNA2;CDCA8;CENPE;CENPF;CKAP2L;DEPDC1;KIF20A;NUSAP1;PLK1;SGO1;TOP2A	Exact Gate7-Gate20 frozen core	No deletion substitution or reweighting
+genes	p7_top30	Read program=P7 and rank<=30 from results/gate3/gse184118_cnmf_program_top_genes.tsv	Pre-existing single-cell proliferation program	No outcome-guided top-N
+input	priority	Use complete nonnegative integer raw counts with log2(CPM+1); otherwise author FPKM with log2(FPKM+1)	Result-independent technical hierarchy	No selection based on target effects
+input	duplicate_rule	Sum duplicate HGNC symbols for counts; median for FPKM	Scale-appropriate deterministic aggregation	No gene-wise favorable aggregation
+input	coverage_gate	core12 at least 10/12 and P7 at least 24/30; otherwise corresponding score not evaluable	Prevents unstable partial signatures	No replacing missing genes
+score	reference	Gene z parameters estimated only in the 22 G1-G3 primary samples	Keeps ordinal analysis internally defined	No group-specific standardization
+score	context_projection	Enchondroma and DDCS projected using G1-G3 gene means and SDs	Allows descriptive comparison without altering primary scale	No rescaling with context samples
+primary	test	One-sided patient-label permutation Kendall tau-b for core12 versus grade 1/2/3; 100000 permutations	Direct ordered trend with tied grades	No asymptotic-only substitution
+primary	bootstrap	10000 grade-stratified patient bootstraps for 95% CI	Preserves frozen group sizes including G3 n=2	No cell or gene resampling as patient uncertainty
+primary	pass_rule	tau>0 and one-sided empirical P<0.05	Frozen directional hypothesis	No rescue by secondary endpoints
+secondary	p7	Same Kendall/permutation/bootstrap procedure for P7 top30	Orthogonal pre-existing proliferation program	No promotion over failed core12 primary
+secondary	genes	Individual Kendall tests; BH separately within 12 core genes and 30 P7 genes	Complete reporting	No significance-selected display
+confounding	model	standardized score ~ grade_numeric + IDH_mutant with HC3 SE in G1-G3	Finite molecular alternative explanation	No interaction or mutation-subtype scan
+sensitivity	g2_g3	Hedges g; Cliff delta; exact one-sided Mann-Whitney	Reports direction despite G3 n=2	No classifier performance claim
+sensitivity	g1_g2	Hedges g; Cliff delta; exact one-sided Mann-Whitney	Checks lower-grade step	No replacement of ordered primary
+meta	three_study	Exploratory core12 and P7 G3-G2 Hedges-g REML random effects with Hartung-Knapp CI	Adds a low-weight third study to Gate17 context	No overwrite of Gate17 frozen two-study result
+random	seed	210303334	Deterministic resampling	No seed search
+reporting	status	PASS_PRIMARY_ORDINAL_TREND only if frozen primary rule passes; otherwise COMPLETE_PRIMARY_NOT_SUPPORTED	Separates execution from biological support	No positive relabeling

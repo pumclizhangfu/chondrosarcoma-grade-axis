@@ -1,0 +1,3 @@
+figure_id	file	sha256	plot_type	published_source	palette	source_table	status
+G11_F02B	figures/gate11/G11_F02B_case_partial_score_effect_bar.png	8be2e23fe7763dc80a58311c3c14d1faf687c484ca8c6093b6a6783ae5fe09d7	horizontal ranked bar plot	Xu et al. 2026 Fig.5B	Gate11 AU2026_bar/canvas/text; unchanged from G11_F02	results/gate11/gate11_case_partial_score_figure_source.tsv	GENERATED_BY_LOCKED_CORRECTION_CONTRACT
+G11_F02B	figures/gate11/G11_F02B_case_partial_score_effect_bar.pdf	09ee7a56e8f552a6fcc7e8cec9a74615eb2637756e221311eb60443e7b23c4ba	horizontal ranked bar plot	Xu et al. 2026 Fig.5B	Gate11 AU2026_bar/canvas/text; unchanged from G11_F02	results/gate11/gate11_case_partial_score_figure_source.tsv	GENERATED_BY_LOCKED_CORRECTION_CONTRACT

@@ -1,0 +1,10 @@
+check	observed	expected	status
+counts layer retained	True	True	PASS
+highly variable genes	3000	3000	PASS
+PCA dimensions	50	50	PASS
+Harmony dimensions	50	50	PASS
+integrated UMAP dimensions	2	2	PASS
+unintegrated UMAP dimensions	2	2	PASS
+primary cluster key	True	True	PASS
+all predefined marker panels scored	12	12	PASS
+strict central samples represented	6	6	PASS

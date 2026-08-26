@@ -1,0 +1,28 @@
+gene_symbol	frozen_family	frozen_origin	priority	no_substitution_rule
+ASPM	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed
+CCNA2	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed
+CDCA8	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed
+CENPE	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed
+CENPF	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed
+CKAP2L	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed
+DEPDC1	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed
+KIF20A	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed
+NUSAP1	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed
+PLK1	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed
+SGO1	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed
+TOP2A	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed
+BIRC5	YM155_TARGET	Gate 12 GDSC target evidence	SECONDARY	No target expansion after MR results
+EGFR	FORETINIB_TARGET	Gate 12 GDSC target evidence	SECONDARY	No target expansion after MR results
+FGFR1	FORETINIB_TARGET	Gate 12 GDSC target evidence	SECONDARY	No target expansion after MR results
+FLT1	FORETINIB_TARGET	Gate 13 ChEMBL mechanism evidence	SECONDARY	No target expansion after MR results
+FLT3	FORETINIB_TARGET	Gate 13 ChEMBL mechanism evidence	SECONDARY	No target expansion after MR results
+FLT4	FORETINIB_TARGET	Gate 12 GDSC and Gate 13 ChEMBL mechanism evidence	SECONDARY	No target expansion after MR results
+KDR	FORETINIB_TARGET	Gate 12 GDSC and Gate 13 ChEMBL mechanism evidence	SECONDARY	No target expansion after MR results
+KIT	FORETINIB_TARGET	Gate 13 ChEMBL mechanism evidence	SECONDARY	No target expansion after MR results
+MET	FORETINIB_TARGET	Gate 12 GDSC and Gate 13 ChEMBL mechanism evidence	SECONDARY	No target expansion after MR results
+MST1R	FORETINIB_TARGET	Gate 12 GDSC target evidence	SECONDARY	No target expansion after MR results
+PDGFRA	FORETINIB_TARGET	Gate 13 ChEMBL mechanism evidence	SECONDARY	No target expansion after MR results
+PDGFRB	FORETINIB_TARGET	Gate 12 GDSC and Gate 13 ChEMBL mechanism evidence	SECONDARY	No target expansion after MR results
+TEK	FORETINIB_TARGET	Gate 12 GDSC and Gate 13 ChEMBL mechanism evidence	SECONDARY	No target expansion after MR results
+ADK	SANGIVAMYCIN_TARGET	Gate 13 ChEMBL stringent activity evidence	SECONDARY	No target expansion after MR results
+GRK1	SANGIVAMYCIN_TARGET	Gate 13 ChEMBL stringent activity evidence	SECONDARY	No target expansion after MR results

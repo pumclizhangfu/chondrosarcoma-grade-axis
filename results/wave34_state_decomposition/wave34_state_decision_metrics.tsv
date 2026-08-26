@@ -1,0 +1,3 @@
+signature	primary_all_effect	primary_non_high_effect	primary_attenuation	median_draw_attenuation	fraction_draws_non_high_smaller	fraction_draws_non_high_positive	composition_dominant_criterion	within_state_retained_criterion	overall_decision
+model30	1.414580562	0.1775522119	0.8744841992	0.877261637	1	1	True	True	MIXED_COMPOSITION_AND_WITHIN_STATE
+core12_post_external	1.812747014	0.06988598423	0.9614474697	0.9627583244	1	0.945	True	True	MIXED_COMPOSITION_AND_WITHIN_STATE

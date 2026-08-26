@@ -1,0 +1,41 @@
+parameter	locked_value	rationale	applies_to
+gate_name	Gate 5: 113-workflow preregistration and nested-resampling freeze	No model may run before the registry and splits pass audit	all model development
+development_dataset	E-MTAB-7264 G2/G3 development subset	Only cohort authorized for algorithm and feature selection	model development
+development_counts	G2=39; G3=17; total=56	Must be recovered exactly in every input audit	all resampling
+positive_class	G3	Higher histological grade is the clinically relevant positive endpoint	all metrics and probabilities
+biological_unit	One E-MTAB-7264 Source Name / CEL column	No cell, probe, or repeated prediction is an independent patient	all inference
+compound_patient_rule	Full normalized patientid token set is indivisible; overlapping token sets must share a fold	Prevents patient-token leakage	all resampling
+qc_primary_analysis	Retain all 56 development samples	QC flags are not outcome-driven exclusion criteria	primary analysis
+qc_sensitivity_analysis	Repeat the frozen benchmark after excluding NY006 only	NY006 is the only development sample failing at least two prespecified Gate 4 QC metrics	sensitivity analysis
+external_evaluation	GSE299759 remains unavailable to feature selection, workflow ranking, tuning, calibration, and threshold choice	Preserves one-time external evaluation	all Gate 5 work
+workflow_count	113	Matches the requested reference-paper workload structure	benchmark
+workflow_definition	22 standalone classifiers plus 91 selector-classifier combinations across 12 named algorithm families	Makes every claimed workflow explicit and auditable	benchmark
+registry_provenance	Audit reconstruction from the reference framework grammar; not the missing author-supplied methods.xlsx	The cited public repository omits Codes/ML.R and Codes/methods.xlsx	reporting
+input_gene_matrix	26,013 unambiguous HGNC genes from Gate 4 RMA	No grade-aware preselection has been applied before resampling	all workflows
+fold_local_filter_stage_1	Remove nonfinite and zero-variance genes using training data only	Basic numerical eligibility	inner and outer training fits
+fold_local_filter_stage_2	Retain top 2,000 genes by variance using training data only	Reduces computation without outcome labels	inner and outer training fits
+fold_local_filter_stage_3	Retain top 30 genes by absolute standardized mean difference using training labels only	Controls p/n before the named selector or classifier	inner and outer training fits
+named_selector_cap	At most 10 genes; Stepglm selectors receive at most the top 12 common-screen genes	Constrains instability at n=56	selector-classifier workflows
+standalone_feature_count	Use the 30-gene fold-local common screen; Stepglm classifiers receive at most 12	Defines the meaning of a standalone workflow	standalone workflows
+scaling	Median imputation if needed plus z-scoring fitted on the current training partition only; tree learners may receive scaled values because ranking is invariant	Prevents fold leakage	all non-held-out data transformations
+batch_correction	None	No joint or outcome-informed correction is allowed	all workflows
+class_imbalance	No SMOTE, synthetic sampling, or test-set prevalence adjustment in the primary analysis	Avoids synthetic-sample instability and probability distortion	primary analysis
+outer_resampling	Repeated stratified 5-fold cross-validation, 20 repeats, seed 20260818	Estimates internal generalization with 20 OOF predictions per sample	primary performance
+inner_resampling	Stratified 4-fold cross-validation independently regenerated within each outer training fold	Tunes parameters and ranks workflows without outer-test access	tuning and selection
+nested_selection_estimand	Performance of the complete process that selects a workflow by inner-CV AUROC within each outer training fold	Avoids presenting a post-hoc fixed winner as unbiased	primary claim
+per_workflow_estimand	Repeated outer-fold OOF performance of each prespecified workflow	Provides the requested 113-workflow benchmark	secondary comparison
+primary_metric	AUROC	Threshold-free discrimination metric fixed before model fitting	ranking
+tie_breakers	Lower Brier score, then higher AUPRC, then fewer selected genes, then higher feature stability	Prevents arbitrary winner selection	ranking
+calibration	Fit Platt intercept/slope using inner OOF predictions from the outer training set; apply unchanged to the outer test fold	Avoids calibrating on held-out outcomes	outer predictions
+classification_threshold	Determine within outer-training inner OOF predictions by Youden index; final external threshold is frozen from development OOF predictions	Prevents external threshold optimization	classification metrics
+uncertainty	Stratified patient-level bootstrap with 2,000 replicates on one probability per patient; repeated OOF probabilities are averaged per patient	Avoids treating repeated predictions as independent	confidence intervals
+workflow_failure	Record convergence, exception, runtime, selected-feature count, and fold; never silently delete a failed workflow	Makes model attrition auditable	all workflows
+workflow_eligibility	At least 90 of 100 outer folds must return finite probabilities and both-class test folds	Prevents ranking fragile implementations	workflow ranking
+null_baseline	Training-prevalence probability	Checks Brier skill and pipeline integrity	all outer folds
+parsimonious_baseline	Training-fold PCA (5 components) plus ridge logistic regression	Provides a fixed low-complexity comparator independent of the 113 search	primary comparison
+winner_upgrade_rule	The selected process must exceed the parsimonious baseline in patient-level bootstrap AUROC difference and improve Brier score; otherwise the baseline remains primary	Controls winner's curse	final development freeze
+label_permutation	200 complete label permutations of the 113-workflow selection process using a prespecified 5-fold outer run per permutation	Estimates the maximum-search null distribution	selection-bias audit
+center_sensitivity	Report center composition in every fold and perform leave-center-out directional sensitivity where both classes permit the metric	Audits collection-center dependence	sensitivity analysis
+random_seed	20260818	Reproducible splits and stochastic learners	all Gate 5 work
+external_open_rule	Only after registry, code, environment, final workflow, genes, coefficients, transforms, calibration, threshold, and hashes are frozen	One-time external evaluation	Gate 6 or later
+figure_contract	Conventional AUC heatmap, sorted performance dot/bar plot, feature-count bar plot, ROC, PR, calibration, feature-frequency heatmap/bar plot, permutation histogram, and sensitivity forest plot	Matches established article figure types without inventing a new graphic	reporting

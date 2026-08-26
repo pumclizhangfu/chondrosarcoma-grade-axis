@@ -1,0 +1,2 @@
+contrast_id	candidate	dataset	NES_G3_up	P_G3_up	BH_G3_up	NES_G3_down	P_G3_down	BH_G3_down	reversal_score	qc_evaluable	primary_reversal_pass	significant_concordant_conflict
+SANGIVAMYCIN_2_24H	Sangivamycin	GSE13477	-1.76037969262496	4.69629030058668e-05	0.000125234408015645	0.786829659579078	0.767335766423358	0.767335766423358	1.27360467610202	TRUE	FALSE	FALSE

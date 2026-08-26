@@ -1,0 +1,28 @@
+normalized_drug_name	GDSC1_recurrent	GDSC2_recurrent
+AZD2014	True	False
+AZD7762	True	False
+BLEOMYCIN (50 UM)	True	False
+BORTEZOMIB	False	True
+DACTINOMYCIN	False	True
+DINACICLIB	False	True
+DOXORUBICIN	True	False
+ELESCLOMOL	True	False
+EPIRUBICIN	False	True
+FORETINIB	True	True
+FY012	True	False
+FY026	True	False
+GNE317	False	True
+IGFR_3801	True	False
+MG132	False	True
+PLK_6522	True	False
+QLVIII58	True	False
+SABUTOCLAX	False	True
+SEPANTRONIUM BROMIDE	True	True
+SHIKONIN	True	False
+STAUROSPORINE	False	True
+TELOMERASE INHIBITOR IX	False	True
+THZ21021	True	False
+TW 37	True	False
+VINBLASTINE	True	False
+ZG10	True	False
+ZL109	True	False

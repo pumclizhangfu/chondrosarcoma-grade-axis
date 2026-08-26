@@ -1,0 +1,86 @@
+{
+  "release": "wave72_stage5_journal_neutral_v2",
+  "stage": "5",
+  "format_scope": "journal-neutral",
+  "scientific_content_changed": false,
+  "qc_status": "PASS",
+  "qc_checks": 29,
+  "main_figures": 6,
+  "main_panels": 30,
+  "supplementary_figures": 24,
+  "references": 51,
+  "citation_contexts": 62,
+  "docx_outputs": {
+    "Bilingual_Abstract.docx": {
+      "paragraphs": 17,
+      "tables": 1
+    },
+    "Figure_Legends.docx": {
+      "paragraphs": 16,
+      "tables": 0
+    },
+    "Main_Manuscript_Blinded.docx": {
+      "paragraphs": 197,
+      "tables": 0
+    },
+    "Main_Manuscript_Clean.docx": {
+      "paragraphs": 197,
+      "tables": 0
+    },
+    "Main_Tables.docx": {
+      "paragraphs": 5,
+      "tables": 3
+    },
+    "Submission_Combined_Blinded.docx": {
+      "paragraphs": 220,
+      "tables": 3
+    },
+    "Submission_Combined_Clean.docx": {
+      "paragraphs": 220,
+      "tables": 3
+    },
+    "Supplementary_Material.docx": {
+      "paragraphs": 198,
+      "tables": 20
+    },
+    "Title_Page.docx": {
+      "paragraphs": 10,
+      "tables": 0
+    }
+  },
+  "source_main_sha256": "a6b55ebae95eb491478c675686455abcb1ffb98f8a50520a1731b387b5e70564",
+  "clean_main_sha256": "0c1fcd9623d320c28707dc854d36f7108c75dcaa59c9387a5b552e9820e7497e",
+  "manifest_entries": 61,
+  "created_utc": "2026-08-26T01:04:31.564049+00:00",
+  "pending": [
+    "author and affiliation completion",
+    "funding, competing interest, ethics and consent confirmation",
+    "public repository URL/DOI",
+    "target journal selection and target-specific formatting",
+    "author-controlled cover-letter approval",
+    "final portal-generated PDF inspection"
+  ],
+  "source_integrity_stage": "Wave71 Stage 4.5 PASS",
+  "gse320217_specimens": 13,
+  "gse320217_role": "supplementary nonconfirmatory orthogonal context; not independent validation",
+  "zip_path": "${PROJECT_ROOT}/release/wave72_stage5_journal_neutral_v2.zip",
+  "zip_sha256": "e303020b65ed16890f344b8bbfec826f78bad40cc0ecf2c3fff07acff02299db",
+  "zip_bytes": 43207981,
+  "files": 62,
+  "delivery_validation": {
+    "status": "PASS",
+    "qc_checks": 29,
+    "qc_passed": 29,
+    "manifest_entries": 61,
+    "manifest_exact": true,
+    "zip_files": 62,
+    "zip_names_exact": true,
+    "zip_content_exact": true,
+    "zip_sha256": "e303020b65ed16890f344b8bbfec826f78bad40cc0ecf2c3fff07acff02299db",
+    "zip_bytes": 43207981,
+    "source_main_sha256": "a6b55ebae95eb491478c675686455abcb1ffb98f8a50520a1731b387b5e70564",
+    "clean_main_sha256": "0c1fcd9623d320c28707dc854d36f7108c75dcaa59c9387a5b552e9820e7497e",
+    "sealed_utc": "2026-08-26T01:06:23.726565+00:00"
+  },
+  "sealed_utc": "2026-08-26T01:06:23.726565+00:00"
+}

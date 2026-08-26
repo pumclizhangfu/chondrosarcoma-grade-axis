@@ -1,0 +1,16 @@
+component	version_or_value
+Python	3.12.13
+mepylome	0.10.0
+pandas	2.3.3
+numpy	2.2.6
+scipy	1.18.1
+scikit-learn	1.9.0
+linear_segment	1.2.2
+pyranges	0.1.2
+setuptools	80.9.0
+array_manifest	mepylome-data manifest_files_v0 manifest-epic.csv.gz
+preprocessing	illumina
+bin_size_bp	50000
+minimum_probes_per_merged_bin	15
+gain_loss_absolute_threshold	0.10
+segmentation	linear_segment; shuffles=1000; cutoff=0.3 as implemented by mepylome 0.10.0

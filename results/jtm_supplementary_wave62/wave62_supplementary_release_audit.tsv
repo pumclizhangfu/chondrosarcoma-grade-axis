@@ -1,0 +1,13 @@
+check	pass
+source_s1_s22_pdf_exists	True
+source_s23_pdf_exists	True
+release_pdf_has_58_pages	True
+source_lock_has_124_panel_rows	True
+source_lock_has_exactly_s1_to_s23	True
+source_lock_has_23_figures	True
+s23_has_one_registered_panel	True
+s23_panel_is_A	True
+s23_release_width_is_170mm	True
+s23_release_height_is_75mm	True
+all_registered_sources_exist	True
+all_registered_pages_valid	True

@@ -1,0 +1,8 @@
+criterion	observed	threshold_or_requirement	status	consequence
+conventional_central_high_grade_tumor_cases	0	At least 2 grade-eligible high tumors required for frozen high-versus-low projection	FAIL	No grade-validation analysis
+potential_low_grade_tumor_cases	3	Low-grade arm alone cannot evaluate high-versus-low transport	INSUFFICIENT	No one-arm rescue analysis
+central_status_explicitly_reported	No	Strict conventional-central eligibility must be verifiable per case	FAIL	Do not assume central disease from site or grade
+high_grade_histology	2 mesenchymal; 1 dedifferentiated	Rare histologies prohibited by the frozen disease scope	FAIL	Exclude all three high-grade samples
+processed_expression_matrix_openly_available	Not verified	Usable cell-by-gene matrix and patient metadata required	UNRESOLVED_NOT_PURSUED	Access application is not justified after disease-eligibility failure
+overall_hra009334_decision	STOP_HISTOLOGY_MISMATCH	Frozen projection requires disease-matched low and high conventional-central tumors	STOP	Do not request controlled data; do not include HRA009334 as external validation
+

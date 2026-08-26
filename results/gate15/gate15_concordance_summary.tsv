@@ -1,0 +1,2 @@
+n_bootstrap	n_valid	apparent_c	apparent_c_se	mean_optimism	optimism_corrected_c	bootstrap_resample_c_q025	bootstrap_resample_c_q975	interpretation
+1000	1000	0.754010695187166	0.0722913039543182	0.00587469489980716	0.748136000287359	0.60235290085008	0.895937245866088	patient-level bootstrap resample distribution and optimism estimate; not external validation

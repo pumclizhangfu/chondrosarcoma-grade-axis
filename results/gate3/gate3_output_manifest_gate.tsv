@@ -1,0 +1,8 @@
+check	observed	expected	status
+primary NMF replicates	900	900	PASS
+LOPO NMF replicates	300	300	PASS
+alternate-draw NMF replicates	250	250	PASS
+all cNMF run groups pass	True	True	PASS
+final H5AD in manifest	True	True	PASS
+Gate-3 report in manifest	True	True	PASS
+all manifested files nonempty	True	True	PASS

@@ -1,0 +1,30 @@
+reference	section	supplementary	figure	panels	valid
+Figure 1A	Patient-aware single-cell mapping identified a non-universal proliferative malignant-cell state	False	1	A	True
+Figure 1E	Patient-aware single-cell mapping identified a non-universal proliferative malignant-cell state	False	1	E	True
+Figure 1B	Patient-aware single-cell mapping identified a non-universal proliferative malignant-cell state	False	1	B	True
+Figure 1C	Patient-aware single-cell mapping identified a non-universal proliferative malignant-cell state	False	1	C	True
+Figure 2A	The 113-workflow benchmark detected grade signal without outperforming PCA5+Ridge	False	2	A	True
+Figure 2B	The 113-workflow benchmark detected grade signal without outperforming PCA5+Ridge	False	2	B	True
+Figure 2A	The 113-workflow benchmark detected grade signal without outperforming PCA5+Ridge	False	2	A	True
+Figure 2C	The 113-workflow benchmark detected grade signal without outperforming PCA5+Ridge	False	2	C	True
+Figure 2D	The 113-workflow benchmark detected grade signal without outperforming PCA5+Ridge	False	2	D	True
+Figure 3A–C	Locked external evaluation showed moderate discrimination and post-external analysis showed cell-cycle dependence	False	3	A,B,C	True
+Figure 3A	Locked external evaluation showed moderate discrimination and post-external analysis showed cell-cycle dependence	False	3	A	True
+Figure 3E	Locked external evaluation showed moderate discrimination and post-external analysis showed cell-cycle dependence	False	3	E	True
+Figure 4B	Core12 had exploratory survival relevance without promoter-methylation convergence	False	4	B	True
+Figure 4A	Core12 had exploratory survival relevance without promoter-methylation convergence	False	4	A	True
+Figure 4C	Core12 had exploratory survival relevance without promoter-methylation convergence	False	4	C	True
+Figure 4D	Core12 had exploratory survival relevance without promoter-methylation convergence	False	4	D	True
+Figure 3D	Preserved module structure and patient activity did not close under real perturbation	False	3	D	True
+Figure 5B	Preserved module structure and patient activity did not close under real perturbation	False	5	B	True
+Figure 5A	Preserved module structure and patient activity did not close under real perturbation	False	5	A	True
+Figure 5D	Preserved module structure and patient activity did not close under real perturbation	False	5	D	True
+Figure 5E	Preserved module structure and patient activity did not close under real perturbation	False	5	E	True
+Figure 6A	Spatial and microenvironmental analyses revealed context but not uniform validation	False	6	A	True
+Figure 6C	Spatial and microenvironmental analyses revealed context but not uniform validation	False	6	C	True
+Figure 6D	Spatial and microenvironmental analyses revealed context but not uniform validation	False	6	D	True
+Figure 7A	Functional, pharmacologic and genetic analyses did not justify a translational upgrade	False	7	A	True
+Figure 7B	Functional, pharmacologic and genetic analyses did not justify a translational upgrade	False	7	B	True
+Figure 7C	Functional, pharmacologic and genetic analyses did not justify a translational upgrade	False	7	C	True
+Figure 7D	Functional, pharmacologic and genetic analyses did not justify a translational upgrade	False	7	D	True
+Figure 7E	Functional, pharmacologic and genetic analyses did not justify a translational upgrade	False	7	E	True

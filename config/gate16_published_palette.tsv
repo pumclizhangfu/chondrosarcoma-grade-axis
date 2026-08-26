@@ -1,0 +1,12 @@
+role	hex	published_source	panel	pixel_provenance
+grade_g2_salmon	#EB6F68	Shimada et al. British Journal of Cancer 2022	Fig.2a-b methylation/expression boxplots	Exact dominant RGB recovered from official Nature Fig.2 PNG
+grade_g3_cyan	#00B2B6	Shimada et al. British Journal of Cancer 2022	Fig.2a-b methylation/expression boxplots	Exact dominant RGB recovered from official Nature Fig.2 PNG
+outline_charcoal	#36383A	Shimada et al. British Journal of Cancer 2022	Fig.2 boxplot outline and points	Exact dominant RGB recovered from official Nature Fig.2 PNG
+survival_red	#EB282C	Shimada et al. British Journal of Cancer 2022	Fig.2c-d	Exact dominant RGB recovered from official Nature Fig.2 PNG
+survival_blue	#1F4DA1	Shimada et al. British Journal of Cancer 2022	Fig.2c-d	Exact dominant RGB recovered from official Nature Fig.2 PNG
+missing_gray	#C8C7C7	Shimada et al. British Journal of Cancer 2022	Fig.2 neutral gray	Exact dominant RGB recovered from official Nature Fig.2 PNG
+multiomics_low_blue	#1F78B4	Nicolle et al. Nature Communications 2019	Fig.4	Exact dominant RGB recovered from official Nature Fig.4 PNG
+multiomics_high_red	#E31A1C	Nicolle et al. Nature Communications 2019	Fig.4	Exact dominant RGB recovered from official Nature Fig.4 PNG
+idh_green	#238B45	Nicolle et al. Nature Communications 2019	Fig.4b	Exact dominant RGB recovered from official Nature Fig.4 PNG
+paper	#FFFFFF	Both cited figures	background	Exact RGB
+ink	#231F20	Shimada et al. British Journal of Cancer 2022	Fig.2 axes	Exact dominant RGB recovered from official Nature Fig.2 PNG

@@ -1,0 +1,9 @@
+metric	value
+raw_probe_features	2598544
+rma_core_transcript_clusters	53617
+annotation_database_keys	53617
+rma_transcript_clusters_with_database_key	53617
+transcript_clusters_with_nonempty_symbol	30764
+transcript_clusters_with_exactly_one_symbol	28688
+unique_hgnc_symbols	26013
+symbols_represented_by_multiple_transcript_clusters	1383

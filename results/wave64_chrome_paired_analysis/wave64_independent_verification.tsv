@@ -1,0 +1,29 @@
+check	observed	expected	tolerance	status
+paired sample count	44	44	exact	PASS
+one row per patient	44	44	exact	PASS
+strict grades	['G2', 'G3']	['G2', 'G3']	exact	PASS
+paired DFS events	12	12	exact	PASS
+published discovery event definition replay	13	13	exact	PASS
+model30_probability Spearman rho	0.32515856236786467	0.325158562367865	1e-12	PASS
+model30_probability leave-one-out minimum	0.286167321051042	0.286167321051042	1e-12	PASS
+model30_probability leave-one-out maximum	0.386288130474177	0.386288130474177	1e-12	PASS
+model30_probability adjusted standardized beta	0.24396395055483322	0.243963950554834	1e-10	PASS
+model30_probability adjusted HC3 SE	0.25300572898731954	0.253005728987319	1e-10	PASS
+model30_probability adjusted HC3 P	0.3407080183059653	0.340708018305964	1e-10	PASS
+model30_probability Cox beta	0.35571799136616394	0.355717991643399	1e-7	PASS
+core12_post_external Spearman rho	0.3482734319943622	0.348273431994362	1e-12	PASS
+core12_post_external leave-one-out minimum	0.3118393234672305	0.31183932346723	1e-12	PASS
+core12_post_external leave-one-out maximum	0.4101479915433403	0.41014799154334	1e-12	PASS
+core12_post_external adjusted standardized beta	0.1982543894146953	0.198254389414695	1e-10	PASS
+core12_post_external adjusted HC3 SE	0.25031653451905744	0.250316534519057	1e-10	PASS
+core12_post_external adjusted HC3 P	0.433024150760538	0.433024150760538	1e-10	PASS
+core12_post_external Cox beta	0.2560165688001032	0.256016571964656	1e-7	PASS
+P7_top30 Spearman rho	0.0902043692741367	0.0902043692741367	1e-12	PASS
+P7_top30 leave-one-out minimum	0.04953186348535186	0.0495318634853519	1e-12	PASS
+P7_top30 leave-one-out maximum	0.14693446088794926	0.146934460887949	1e-12	PASS
+P7_top30 adjusted standardized beta	-0.08066712556946032	-0.0806671255694602	1e-10	PASS
+P7_top30 adjusted HC3 SE	0.18821251728622895	0.188212517286229	1e-10	PASS
+P7_top30 adjusted HC3 P	0.6705166003413624	0.670516600341363	1e-10	PASS
+P7_top30 Cox beta	-0.2074700971424596	-0.207470078936642	1e-7	PASS
+primary permutation P independent RNG	0.03055969440305597	0.032989670103299	Monte Carlo absolute difference <0.005	PASS
+prelocked main-figure gate	True	True	exact	PASS

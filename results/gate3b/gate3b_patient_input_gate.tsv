@@ -1,0 +1,13 @@
+check	observed	expected	status
+analysis lock exists	True	True	PASS
+eligible recurrent-state malignant cells	9928	9928	PASS
+patient models	6	6	PASS
+patient cell counts	{'High_L31': 2211, 'High_L44': 1562, 'Low_L07': 644, 'Low_L28': 3476, 'Low_L81': 801, 'Med_L63': 1234}	{'High_L31': 2211, 'High_L44': 1562, 'Low_L07': 644, 'Low_L28': 3476, 'Low_L81': 801, 'Med_L63': 1234}	PASS
+frozen genes in every model	[18126]	[18126]	PASS
+frozen HVGs in every model	[3000]	[3000]	PASS
+cell identifiers unique	True	True	PASS
+all count files exist	True	True	PASS
+counts sparse	True	True	PASS
+counts nonnegative integer	True	True	PASS
+zero-sum cells	0	0	PASS
+grade labels used	False	False	PASS

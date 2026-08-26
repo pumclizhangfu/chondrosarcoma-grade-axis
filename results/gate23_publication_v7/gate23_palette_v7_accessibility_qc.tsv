@@ -1,0 +1,9 @@
+check	pass	detail
+all_transforms_complete	TRUE	normal, deuteranopia, protanopia and grayscale generated
+effect_signs_separable_normal	TRUE	endpoint DeltaE >= 20
+effect_signs_separable_deuteranopia	TRUE	endpoint DeltaE >= 20
+effect_signs_separable_protanopia	TRUE	endpoint DeltaE >= 20
+zero_distinct_from_both_endpoints_normal	TRUE	pure-white zero is perceptually distinct from both signed endpoints
+zero_distinct_from_both_endpoints_grayscale	TRUE	white midpoint remains distinct from both endpoints after desaturation
+published_palette_contract_complete	TRUE	every used role is listed in gate23_published_palette_v7.tsv
+annotation_meaning_not_color_only	TRUE	mode and expectation tracks retain text; significance uses open-dot shape

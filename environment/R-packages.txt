@@ -1,0 +1,10 @@
+R 4.6.1
+data.table 1.18.4
+edgeR 4.10.1
+fgsea 1.38.0
+ggplot2 4.0.3
+limma 3.68.4
+survival 3.8.6
+
+Additional stage-specific Bioconductor and CRAN packages are loaded explicitly by the analysis scripts.
+

@@ -1,0 +1,6871 @@
+{
+  "records": [
+    {
+      "number": 1,
+      "raw": "Evans HL, Ayala AG, Romsdahl MM. Prognostic factors in chondrosarcoma of bone: a clinicopathologic analysis with emphasis on histologic grading. Cancer. 1977;40(2):818–831. doi:10.1002/1097-0142(197708)40:2<818::AID-CNCR2820400234>3.0.CO;2-B",
+      "doi": "10.1002/1097-0142(197708)40:2<818::AID-CNCR2820400234>3.0.CO;2-B",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1002/1097-0142(197708)40:2<818::aid-cncr2820400234>3.0.co;2-b",
+        "title": "Prognostic factors in chondrosarcoma of bone.A clinicopathologic analysis with emphasis on histologic grading",
+        "journal": "Cancer",
+        "year": 1977,
+        "volume": "40",
+        "issue": "2",
+        "page": "818-831",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Evans",
+            "given": "Harry L."
+          },
+          {
+            "family": "Ayala",
+            "given": "Alberto G."
+          },
+          {
+            "family": "Romsdahl",
+            "given": "Marvin M."
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 626,
+        "url": "https://doi.org/10.1002/1097-0142(197708)40:2<818::aid-cncr2820400234>3.0.co;2-b"
+      },
+      "pmid": "",
+      "pmcid": "",
+      "pubmed_found": false,
+      "pubmed": {},
+      "retraction_flags": []
+    },
+    {
+      "number": 2,
+      "raw": "Skeletal Lesions Interobserver Correlation among Expert Diagnosticians (SLICED) Study Group. Reliability of histopathologic and radiologic grading of cartilaginous neoplasms in long bones. J Bone Joint Surg Am. 2007;89(10):2113–2123. doi:10.2106/JBJS.F.01530",
+      "doi": "10.2106/JBJS.F.01530",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.2106/jbjs.f.01530",
+        "title": "Reliability of Histopathologic and Radiologic Grading of Cartilaginous Neoplasms in Long Bones",
+        "journal": "The Journal of Bone &amp; Joint Surgery",
+        "year": 2007,
+        "volume": "89",
+        "issue": "10",
+        "page": "2113-2123",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "",
+            "given": ""
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 71,
+        "url": "https://doi.org/10.2106/jbjs.f.01530"
+      },
+      "pmid": "",
+      "pmcid": "",
+      "pubmed_found": false,
+      "pubmed": {},
+      "retraction_flags": []
+    },
+    {
+      "number": 3,
+      "raw": "Gerrand C, Amary F, Anwar HA, Brennan B, Dileo P, Kalkat MS, et al. UK guidelines for the management of bone sarcomas. Br J Cancer. 2025;132(1):32–48. doi:10.1038/s41416-024-02868-4",
+      "doi": "10.1038/s41416-024-02868-4",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1038/s41416-024-02868-4",
+        "title": "UK guidelines for the management of bone sarcomas",
+        "journal": "British Journal of Cancer",
+        "year": 2025,
+        "volume": "132",
+        "issue": "1",
+        "page": "32-48",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Gerrand",
+            "given": "Craig"
+          },
+          {
+            "family": "Amary",
+            "given": "Fernanda"
+          },
+          {
+            "family": "Anwar",
+            "given": "Hanny A."
+          },
+          {
+            "family": "Brennan",
+            "given": "Bernadette"
+          },
+          {
+            "family": "Dileo",
+            "given": "Palma"
+          },
+          {
+            "family": "Kalkat",
+            "given": "Maninder Singh"
+          },
+          {
+            "family": "McCabe",
+            "given": "Martin G."
+          },
+          {
+            "family": "McCullough",
+            "given": "Anna Louise"
+          },
+          {
+            "family": "Parry",
+            "given": "Michael C."
+          },
+          {
+            "family": "Patel",
+            "given": "Anish"
+          },
+          {
+            "family": "Seddon",
+            "given": "Beatrice M."
+          },
+          {
+            "family": "Sherriff",
+            "given": "Jennifer M."
+          },
+          {
+            "family": "Tirabosco",
+            "given": "Roberto"
+          },
+          {
+            "family": "Strauss",
+            "given": "Sandra J."
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 48,
+        "url": "https://doi.org/10.1038/s41416-024-02868-4"
+      },
+      "pmid": "39550489",
+      "pmcid": "PMC11723950",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "39550489",
+        "doi": "10.1038/s41416-024-02868-4",
+        "title": "UK guidelines for the management of bone sarcomas.",
+        "journal_iso": "Br J Cancer",
+        "journal_title": "British journal of cancer",
+        "year": "2025",
+        "volume": "132",
+        "issue": "1",
+        "pages": "32-48",
+        "authors": [
+          {
+            "last": "Gerrand",
+            "initials": "C"
+          },
+          {
+            "last": "Amary",
+            "initials": "F"
+          },
+          {
+            "last": "Anwar",
+            "initials": "HA"
+          },
+          {
+            "last": "Brennan",
+            "initials": "B"
+          },
+          {
+            "last": "Dileo",
+            "initials": "P"
+          },
+          {
+            "last": "Kalkat",
+            "initials": "MS"
+          },
+          {
+            "last": "McCabe",
+            "initials": "MG"
+          },
+          {
+            "last": "McCullough",
+            "initials": "AL"
+          },
+          {
+            "last": "Parry",
+            "initials": "MC"
+          },
+          {
+            "last": "Patel",
+            "initials": "A"
+          },
+          {
+            "last": "Seddon",
+            "initials": "BM"
+          },
+          {
+            "last": "Sherriff",
+            "initials": "JM"
+          },
+          {
+            "last": "Tirabosco",
+            "initials": "R"
+          },
+          {
+            "last": "Strauss",
+            "initials": "SJ"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 4,
+      "raw": "Amary MF, Bacsi K, Maggiani F, Damato S, Halai D, Berisha F, et al. IDH1 and IDH2 mutations are frequent events in central chondrosarcoma and central and periosteal chondromas but not in other mesenchymal tumours. J Pathol. 2011;224(3):334–343. doi:10.1002/path.2913",
+      "doi": "10.1002/path.2913",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1002/path.2913",
+        "title": "<i>IDH1</i> and <i>IDH2</i> mutations are frequent events in central chondrosarcoma and central and periosteal chondromas but not in other mesenchymal tumours",
+        "journal": "The Journal of Pathology",
+        "year": 2011,
+        "volume": "224",
+        "issue": "3",
+        "page": "334-343",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Amary",
+            "given": "M Fernanda"
+          },
+          {
+            "family": "Bacsi",
+            "given": "Krisztian"
+          },
+          {
+            "family": "Maggiani",
+            "given": "Francesca"
+          },
+          {
+            "family": "Damato",
+            "given": "Stephen"
+          },
+          {
+            "family": "Halai",
+            "given": "Dina"
+          },
+          {
+            "family": "Berisha",
+            "given": "Fitim"
+          },
+          {
+            "family": "Pollock",
+            "given": "Robin"
+          },
+          {
+            "family": "O'Donnell",
+            "given": "Paul"
+          },
+          {
+            "family": "Grigoriadis",
+            "given": "Anita"
+          },
+          {
+            "family": "Diss",
+            "given": "Tim"
+          },
+          {
+            "family": "Eskandarpour",
+            "given": "Malihe"
+          },
+          {
+            "family": "Presneau",
+            "given": "Nadège"
+          },
+          {
+            "family": "Hogendoorn",
+            "given": "Pancras CW"
+          },
+          {
+            "family": "Futreal",
+            "given": "Andrew"
+          },
+          {
+            "family": "Tirabosco",
+            "given": "Roberto"
+          },
+          {
+            "family": "Flanagan",
+            "given": "Adrienne M"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 925,
+        "url": "https://doi.org/10.1002/path.2913"
+      },
+      "pmid": "",
+      "pmcid": "",
+      "pubmed_found": false,
+      "pubmed": {},
+      "retraction_flags": []
+    },
+    {
+      "number": 5,
+      "raw": "Tarpey PS, Behjati S, Cooke SL, Van Loo P, Wedge DC, Pillay N, et al. Frequent mutation of the major cartilage collagen gene COL2A1 in chondrosarcoma. Nat Genet. 2013;45(8):923–926. doi:10.1038/ng.2668",
+      "doi": "10.1038/ng.2668",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1038/ng.2668",
+        "title": "Frequent mutation of the major cartilage collagen gene COL2A1 in chondrosarcoma",
+        "journal": "Nature Genetics",
+        "year": 2013,
+        "volume": "45",
+        "issue": "8",
+        "page": "923-926",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Tarpey",
+            "given": "Patrick S"
+          },
+          {
+            "family": "Behjati",
+            "given": "Sam"
+          },
+          {
+            "family": "Cooke",
+            "given": "Susanna L"
+          },
+          {
+            "family": "Van Loo",
+            "given": "Peter"
+          },
+          {
+            "family": "Wedge",
+            "given": "David C"
+          },
+          {
+            "family": "Pillay",
+            "given": "Nischalan"
+          },
+          {
+            "family": "Marshall",
+            "given": "John"
+          },
+          {
+            "family": "O'Meara",
+            "given": "Sarah"
+          },
+          {
+            "family": "Davies",
+            "given": "Helen"
+          },
+          {
+            "family": "Nik-Zainal",
+            "given": "Serena"
+          },
+          {
+            "family": "Beare",
+            "given": "David"
+          },
+          {
+            "family": "Butler",
+            "given": "Adam"
+          },
+          {
+            "family": "Gamble",
+            "given": "John"
+          },
+          {
+            "family": "Hardy",
+            "given": "Claire"
+          },
+          {
+            "family": "Hinton",
+            "given": "Jonathon"
+          },
+          {
+            "family": "Jia",
+            "given": "Ming Ming"
+          },
+          {
+            "family": "Jayakumar",
+            "given": "Alagu"
+          },
+          {
+            "family": "Jones",
+            "given": "David"
+          },
+          {
+            "family": "Latimer",
+            "given": "Calli"
+          },
+          {
+            "family": "Maddison",
+            "given": "Mark"
+          },
+          {
+            "family": "Martin",
+            "given": "Sancha"
+          },
+          {
+            "family": "McLaren",
+            "given": "Stuart"
+          },
+          {
+            "family": "Menzies",
+            "given": "Andrew"
+          },
+          {
+            "family": "Mudie",
+            "given": "Laura"
+          },
+          {
+            "family": "Raine",
+            "given": "Keiran"
+          },
+          {
+            "family": "Teague",
+            "given": "Jon W"
+          },
+          {
+            "family": "Tubio",
+            "given": "Jose M C"
+          },
+          {
+            "family": "Halai",
+            "given": "Dina"
+          },
+          {
+            "family": "Tirabosco",
+            "given": "Roberto"
+          },
+          {
+            "family": "Amary",
+            "given": "Fernanda"
+          },
+          {
+            "family": "Campbell",
+            "given": "Peter J"
+          },
+          {
+            "family": "Stratton",
+            "given": "Michael R"
+          },
+          {
+            "family": "Flanagan",
+            "given": "Adrienne M"
+          },
+          {
+            "family": "Futreal",
+            "given": "P Andrew"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {
+          "has-review": [
+            {
+              "id-type": "doi",
+              "id": "10.3410/f.718064196.793481893",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update_to": [],
+        "is_referenced_by_count": 196,
+        "url": "https://doi.org/10.1038/ng.2668"
+      },
+      "pmid": "23770606",
+      "pmcid": "PMC3743157",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "23770606",
+        "doi": "10.1038/ng.2668",
+        "title": "Frequent mutation of the major cartilage collagen gene COL2A1 in chondrosarcoma.",
+        "journal_iso": "Nat Genet",
+        "journal_title": "Nature genetics",
+        "year": "2013",
+        "volume": "45",
+        "issue": "8",
+        "pages": "923-6",
+        "authors": [
+          {
+            "last": "Tarpey",
+            "initials": "PS"
+          },
+          {
+            "last": "Behjati",
+            "initials": "S"
+          },
+          {
+            "last": "Cooke",
+            "initials": "SL"
+          },
+          {
+            "last": "Van Loo",
+            "initials": "P"
+          },
+          {
+            "last": "Wedge",
+            "initials": "DC"
+          },
+          {
+            "last": "Pillay",
+            "initials": "N"
+          },
+          {
+            "last": "Marshall",
+            "initials": "J"
+          },
+          {
+            "last": "O'Meara",
+            "initials": "S"
+          },
+          {
+            "last": "Davies",
+            "initials": "H"
+          },
+          {
+            "last": "Nik-Zainal",
+            "initials": "S"
+          },
+          {
+            "last": "Beare",
+            "initials": "D"
+          },
+          {
+            "last": "Butler",
+            "initials": "A"
+          },
+          {
+            "last": "Gamble",
+            "initials": "J"
+          },
+          {
+            "last": "Hardy",
+            "initials": "C"
+          },
+          {
+            "last": "Hinton",
+            "initials": "J"
+          },
+          {
+            "last": "Jia",
+            "initials": "MM"
+          },
+          {
+            "last": "Jayakumar",
+            "initials": "A"
+          },
+          {
+            "last": "Jones",
+            "initials": "D"
+          },
+          {
+            "last": "Latimer",
+            "initials": "C"
+          },
+          {
+            "last": "Maddison",
+            "initials": "M"
+          },
+          {
+            "last": "Martin",
+            "initials": "S"
+          },
+          {
+            "last": "McLaren",
+            "initials": "S"
+          },
+          {
+            "last": "Menzies",
+            "initials": "A"
+          },
+          {
+            "last": "Mudie",
+            "initials": "L"
+          },
+          {
+            "last": "Raine",
+            "initials": "K"
+          },
+          {
+            "last": "Teague",
+            "initials": "JW"
+          },
+          {
+            "last": "Tubio",
+            "initials": "JM"
+          },
+          {
+            "last": "Halai",
+            "initials": "D"
+          },
+          {
+            "last": "Tirabosco",
+            "initials": "R"
+          },
+          {
+            "last": "Amary",
+            "initials": "F"
+          },
+          {
+            "last": "Campbell",
+            "initials": "PJ"
+          },
+          {
+            "last": "Stratton",
+            "initials": "MR"
+          },
+          {
+            "last": "Flanagan",
+            "initials": "AM"
+          },
+          {
+            "last": "Futreal",
+            "initials": "PA"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 6,
+      "raw": "Nicolle R, Ayadi M, Gomez-Brouchet A, Armenoult L, Banneau G, Elarouci N, et al. Integrated molecular characterization of chondrosarcoma reveals critical determinants of disease progression. Nat Commun. 2019;10(1):4622. doi:10.1038/s41467-019-12525-7",
+      "doi": "10.1038/s41467-019-12525-7",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1038/s41467-019-12525-7",
+        "title": "Integrated molecular characterization of chondrosarcoma reveals critical determinants of disease progression",
+        "journal": "Nature Communications",
+        "year": 2019,
+        "volume": "10",
+        "issue": "1",
+        "page": "",
+        "article_number": "4622",
+        "authors": [
+          {
+            "family": "Nicolle",
+            "given": "Rémy"
+          },
+          {
+            "family": "Ayadi",
+            "given": "Mira"
+          },
+          {
+            "family": "Gomez-Brouchet",
+            "given": "Anne"
+          },
+          {
+            "family": "Armenoult",
+            "given": "Lucile"
+          },
+          {
+            "family": "Banneau",
+            "given": "Guillaume"
+          },
+          {
+            "family": "Elarouci",
+            "given": "Nabila"
+          },
+          {
+            "family": "Tallegas",
+            "given": "Matthias"
+          },
+          {
+            "family": "Decouvelaere",
+            "given": "Anne-Valérie"
+          },
+          {
+            "family": "Aubert",
+            "given": "Sébastien"
+          },
+          {
+            "family": "Rédini",
+            "given": "Françoise"
+          },
+          {
+            "family": "Marie",
+            "given": "Béatrice"
+          },
+          {
+            "family": "Labit-Bouvier",
+            "given": "Corinne"
+          },
+          {
+            "family": "Reina",
+            "given": "Nicolas"
+          },
+          {
+            "family": "Karanian",
+            "given": "Marie"
+          },
+          {
+            "family": "le Nail",
+            "given": "Louis-Romée"
+          },
+          {
+            "family": "Anract",
+            "given": "Philippe"
+          },
+          {
+            "family": "Gouin",
+            "given": "François"
+          },
+          {
+            "family": "Larousserie",
+            "given": "Frédérique"
+          },
+          {
+            "family": "de Reyniès",
+            "given": "Aurélien"
+          },
+          {
+            "family": "de Pinieux",
+            "given": "Gonzague"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 94,
+        "url": "https://doi.org/10.1038/s41467-019-12525-7"
+      },
+      "pmid": "31604924",
+      "pmcid": "PMC6789144",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "31604924",
+        "doi": "10.1038/s41467-019-12525-7",
+        "title": "Integrated molecular characterization of chondrosarcoma reveals critical determinants of disease progression.",
+        "journal_iso": "Nat Commun",
+        "journal_title": "Nature communications",
+        "year": "2019",
+        "volume": "10",
+        "issue": "1",
+        "pages": "4622",
+        "authors": [
+          {
+            "last": "Nicolle",
+            "initials": "R"
+          },
+          {
+            "last": "Ayadi",
+            "initials": "M"
+          },
+          {
+            "last": "Gomez-Brouchet",
+            "initials": "A"
+          },
+          {
+            "last": "Armenoult",
+            "initials": "L"
+          },
+          {
+            "last": "Banneau",
+            "initials": "G"
+          },
+          {
+            "last": "Elarouci",
+            "initials": "N"
+          },
+          {
+            "last": "Tallegas",
+            "initials": "M"
+          },
+          {
+            "last": "Decouvelaere",
+            "initials": "AV"
+          },
+          {
+            "last": "Aubert",
+            "initials": "S"
+          },
+          {
+            "last": "Rédini",
+            "initials": "F"
+          },
+          {
+            "last": "Marie",
+            "initials": "B"
+          },
+          {
+            "last": "Labit-Bouvier",
+            "initials": "C"
+          },
+          {
+            "last": "Reina",
+            "initials": "N"
+          },
+          {
+            "last": "Karanian",
+            "initials": "M"
+          },
+          {
+            "last": "le Nail",
+            "initials": "LR"
+          },
+          {
+            "last": "Anract",
+            "initials": "P"
+          },
+          {
+            "last": "Gouin",
+            "initials": "F"
+          },
+          {
+            "last": "Larousserie",
+            "initials": "F"
+          },
+          {
+            "last": "de Reyniès",
+            "initials": "A"
+          },
+          {
+            "last": "de Pinieux",
+            "initials": "G"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 7,
+      "raw": "Kim H, Cho Y, Kim HS, Kang D, Cheon D, Kim YJ, et al. A system-level approach identifies HIF-2alpha as a critical regulator of chondrosarcoma progression. Nat Commun. 2020;11(1):5023. doi:10.1038/s41467-020-18817-7",
+      "doi": "10.1038/s41467-020-18817-7",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1038/s41467-020-18817-7",
+        "title": "A system-level approach identifies HIF-2α as a critical regulator of chondrosarcoma progression",
+        "journal": "Nature Communications",
+        "year": 2020,
+        "volume": "11",
+        "issue": "1",
+        "page": "",
+        "article_number": "5023",
+        "authors": [
+          {
+            "family": "Kim",
+            "given": "Hyeonkyeong"
+          },
+          {
+            "family": "Cho",
+            "given": "Yongsik"
+          },
+          {
+            "family": "Kim",
+            "given": "Hyeon-Seop"
+          },
+          {
+            "family": "Kang",
+            "given": "Donghyun"
+          },
+          {
+            "family": "Cheon",
+            "given": "Donghyeon"
+          },
+          {
+            "family": "Kim",
+            "given": "Yi-Jun"
+          },
+          {
+            "family": "Chang",
+            "given": "Moon Jong"
+          },
+          {
+            "family": "Lee",
+            "given": "Kyoung Min"
+          },
+          {
+            "family": "Chang",
+            "given": "Chong Bum"
+          },
+          {
+            "family": "Kang",
+            "given": "Seung-Baik"
+          },
+          {
+            "family": "Kang",
+            "given": "Hyun Guy"
+          },
+          {
+            "family": "Kim",
+            "given": "Jin-Hong"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 26,
+        "url": "https://doi.org/10.1038/s41467-020-18817-7"
+      },
+      "pmid": "33024108",
+      "pmcid": "PMC7538956",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "33024108",
+        "doi": "10.1038/s41467-020-18817-7",
+        "title": "A system-level approach identifies HIF-2α as a critical regulator of chondrosarcoma progression.",
+        "journal_iso": "Nat Commun",
+        "journal_title": "Nature communications",
+        "year": "2020",
+        "volume": "11",
+        "issue": "1",
+        "pages": "5023",
+        "authors": [
+          {
+            "last": "Kim",
+            "initials": "H"
+          },
+          {
+            "last": "Cho",
+            "initials": "Y"
+          },
+          {
+            "last": "Kim",
+            "initials": "HS"
+          },
+          {
+            "last": "Kang",
+            "initials": "D"
+          },
+          {
+            "last": "Cheon",
+            "initials": "D"
+          },
+          {
+            "last": "Kim",
+            "initials": "YJ"
+          },
+          {
+            "last": "Chang",
+            "initials": "MJ"
+          },
+          {
+            "last": "Lee",
+            "initials": "KM"
+          },
+          {
+            "last": "Chang",
+            "initials": "CB"
+          },
+          {
+            "last": "Kang",
+            "initials": "SB"
+          },
+          {
+            "last": "Kang",
+            "initials": "HG"
+          },
+          {
+            "last": "Kim",
+            "initials": "JH"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 8,
+      "raw": "Shimada E, Matsumoto Y, Nakagawa M, Susuki Y, Endo M, Setsu N, et al. Methylation-mediated silencing of protein kinase C zeta induces apoptosis avoidance through ATM/CHK2 inactivation in dedifferentiated chondrosarcoma. Br J Cancer. 2022;126(9):1289–1300. doi:10.1038/s41416-021-01695-1",
+      "doi": "10.1038/s41416-021-01695-1",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1038/s41416-021-01695-1",
+        "title": "Methylation-mediated silencing of protein kinase C zeta induces apoptosis avoidance through ATM/CHK2 inactivation in dedifferentiated chondrosarcoma",
+        "journal": "British Journal of Cancer",
+        "year": 2022,
+        "volume": "126",
+        "issue": "9",
+        "page": "1289-1300",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Shimada",
+            "given": "Eijiro"
+          },
+          {
+            "family": "Matsumoto",
+            "given": "Yoshihiro"
+          },
+          {
+            "family": "Nakagawa",
+            "given": "Makoto"
+          },
+          {
+            "family": "Susuki",
+            "given": "Yosuke"
+          },
+          {
+            "family": "Endo",
+            "given": "Makoto"
+          },
+          {
+            "family": "Setsu",
+            "given": "Nokitaka"
+          },
+          {
+            "family": "Fujiwara",
+            "given": "Toshifumi"
+          },
+          {
+            "family": "Iida",
+            "given": "Keiichiro"
+          },
+          {
+            "family": "Nabeshima",
+            "given": "Akira"
+          },
+          {
+            "family": "Yahiro",
+            "given": "Kenichiro"
+          },
+          {
+            "family": "Kimura",
+            "given": "Atsushi"
+          },
+          {
+            "family": "Hirose",
+            "given": "Takeshi"
+          },
+          {
+            "family": "Kanahori",
+            "given": "Masaya"
+          },
+          {
+            "family": "Oyama",
+            "given": "Ryunosuke"
+          },
+          {
+            "family": "Oda",
+            "given": "Yoshinao"
+          },
+          {
+            "family": "Nakashima",
+            "given": "Yasuharu"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 10,
+        "url": "https://doi.org/10.1038/s41416-021-01695-1"
+      },
+      "pmid": "35017658",
+      "pmcid": "PMC9042856",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "35017658",
+        "doi": "10.1038/s41416-021-01695-1",
+        "title": "Methylation-mediated silencing of protein kinase C zeta induces apoptosis avoidance through ATM/CHK2 inactivation in dedifferentiated chondrosarcoma.",
+        "journal_iso": "Br J Cancer",
+        "journal_title": "British journal of cancer",
+        "year": "2022",
+        "volume": "126",
+        "issue": "9",
+        "pages": "1289-1300",
+        "authors": [
+          {
+            "last": "Shimada",
+            "initials": "E"
+          },
+          {
+            "last": "Matsumoto",
+            "initials": "Y"
+          },
+          {
+            "last": "Nakagawa",
+            "initials": "M"
+          },
+          {
+            "last": "Susuki",
+            "initials": "Y"
+          },
+          {
+            "last": "Endo",
+            "initials": "M"
+          },
+          {
+            "last": "Setsu",
+            "initials": "N"
+          },
+          {
+            "last": "Fujiwara",
+            "initials": "T"
+          },
+          {
+            "last": "Iida",
+            "initials": "K"
+          },
+          {
+            "last": "Nabeshima",
+            "initials": "A"
+          },
+          {
+            "last": "Yahiro",
+            "initials": "K"
+          },
+          {
+            "last": "Kimura",
+            "initials": "A"
+          },
+          {
+            "last": "Hirose",
+            "initials": "T"
+          },
+          {
+            "last": "Kanahori",
+            "initials": "M"
+          },
+          {
+            "last": "Oyama",
+            "initials": "R"
+          },
+          {
+            "last": "Oda",
+            "initials": "Y"
+          },
+          {
+            "last": "Nakashima",
+            "initials": "Y"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 9,
+      "raw": "Su Z, Ho JWK, Yau RCH, Lam YL, Shek TWH, Yeung MCF, et al. A single-cell atlas of conventional central chondrosarcoma reveals the role of endoplasmic reticulum stress in malignant transformation. Commun Biol. 2024;7(1):124. doi:10.1038/s42003-024-05790-w",
+      "doi": "10.1038/s42003-024-05790-w",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1038/s42003-024-05790-w",
+        "title": "A single-cell atlas of conventional central chondrosarcoma reveals the role of endoplasmic reticulum stress in malignant transformation",
+        "journal": "Communications Biology",
+        "year": 2024,
+        "volume": "7",
+        "issue": "1",
+        "page": "",
+        "article_number": "124",
+        "authors": [
+          {
+            "family": "Su",
+            "given": "Zezhuo"
+          },
+          {
+            "family": "Ho",
+            "given": "Joshua Wing Kei"
+          },
+          {
+            "family": "Yau",
+            "given": "Raymond Ching Hing"
+          },
+          {
+            "family": "Lam",
+            "given": "Ying Lee"
+          },
+          {
+            "family": "Shek",
+            "given": "Tony Wai Hung"
+          },
+          {
+            "family": "Yeung",
+            "given": "Maximus Chun Fai"
+          },
+          {
+            "family": "Chen",
+            "given": "Hongtai"
+          },
+          {
+            "family": "Oreffo",
+            "given": "Richard O. C."
+          },
+          {
+            "family": "Cheah",
+            "given": "Kathryn Song Eng"
+          },
+          {
+            "family": "Cheung",
+            "given": "Kelvin Sin Chi"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 13,
+        "url": "https://doi.org/10.1038/s42003-024-05790-w"
+      },
+      "pmid": "38267611",
+      "pmcid": "PMC10808239",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "38267611",
+        "doi": "10.1038/s42003-024-05790-w",
+        "title": "A single-cell atlas of conventional central chondrosarcoma reveals the role of endoplasmic reticulum stress in malignant transformation.",
+        "journal_iso": "Commun Biol",
+        "journal_title": "Communications biology",
+        "year": "2024",
+        "volume": "7",
+        "issue": "1",
+        "pages": "124",
+        "authors": [
+          {
+            "last": "Su",
+            "initials": "Z"
+          },
+          {
+            "last": "Ho",
+            "initials": "JWK"
+          },
+          {
+            "last": "Yau",
+            "initials": "RCH"
+          },
+          {
+            "last": "Lam",
+            "initials": "YL"
+          },
+          {
+            "last": "Shek",
+            "initials": "TWH"
+          },
+          {
+            "last": "Yeung",
+            "initials": "MCF"
+          },
+          {
+            "last": "Chen",
+            "initials": "H"
+          },
+          {
+            "last": "Oreffo",
+            "initials": "ROC"
+          },
+          {
+            "last": "Cheah",
+            "initials": "KSE"
+          },
+          {
+            "last": "Cheung",
+            "initials": "KSC"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 10,
+      "raw": "Ayhan B, Dönmez N, Ayhan ZD. Lipid metabolic reprogramming and epigenetic co-dysregulation across the central chondrosarcoma grade spectrum: a multi-cohort RNA-seq study. Int J Mol Sci. 2026;27(12):5307. doi:10.3390/ijms27125307",
+      "doi": "10.3390/ijms27125307",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.3390/ijms27125307",
+        "title": "Lipid Metabolic Reprogramming and Epigenetic Co-Dysregulation Across the Central Chondrosarcoma Grade Spectrum: A Multi-Cohort RNA-seq Study",
+        "journal": "International Journal of Molecular Sciences",
+        "year": 2026,
+        "volume": "27",
+        "issue": "12",
+        "page": "5307",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Ayhan",
+            "given": "Batuhan"
+          },
+          {
+            "family": "Dönmez",
+            "given": "Neslihan"
+          },
+          {
+            "family": "Ayhan",
+            "given": "Zeliha Deniz"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 0,
+        "url": "https://doi.org/10.3390/ijms27125307"
+      },
+      "pmid": "42353027",
+      "pmcid": "PMC13299284",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "42353027",
+        "doi": "10.3390/ijms27125307",
+        "title": "Lipid Metabolic Reprogramming and Epigenetic Co-Dysregulation Across the Central Chondrosarcoma Grade Spectrum: A Multi-Cohort RNA-seq Study.",
+        "journal_iso": "Int J Mol Sci",
+        "journal_title": "International journal of molecular sciences",
+        "year": "2026",
+        "volume": "27",
+        "issue": "12",
+        "pages": "",
+        "authors": [
+          {
+            "last": "Ayhan",
+            "initials": "B"
+          },
+          {
+            "last": "Dönmez",
+            "initials": "N"
+          },
+          {
+            "last": "Ayhan",
+            "initials": "ZD"
+          }
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 11,
+      "raw": "Meijer DM, Venneker S, Ameline B, Erdem Z, Cardoso S, Ruano D, et al. An integrated clinical genomic and transcriptomic subgrouping of central chondrosarcoma. Mod Pathol. 2025;38(12):100894. doi:10.1016/j.modpat.2025.100894",
+      "doi": "10.1016/j.modpat.2025.100894",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1016/j.modpat.2025.100894",
+        "title": "An Integrated Clinical Genomic and Transcriptomic Subgrouping of Central Chondrosarcoma",
+        "journal": "Modern Pathology",
+        "year": 2025,
+        "volume": "38",
+        "issue": "12",
+        "page": "100894",
+        "article_number": "100894",
+        "authors": [
+          {
+            "family": "Meijer",
+            "given": "Debora M."
+          },
+          {
+            "family": "Venneker",
+            "given": "Sanne"
+          },
+          {
+            "family": "Ameline",
+            "given": "Baptiste"
+          },
+          {
+            "family": "Erdem",
+            "given": "Zeynep"
+          },
+          {
+            "family": "Cardoso",
+            "given": "Sara"
+          },
+          {
+            "family": "Ruano",
+            "given": "Dina"
+          },
+          {
+            "family": "Briaire-de Bruijn",
+            "given": "Inge H."
+          },
+          {
+            "family": "van den Akker",
+            "given": "Brendy E."
+          },
+          {
+            "family": "Wijers-Koster",
+            "given": "Pauline M."
+          },
+          {
+            "family": "Scholte",
+            "given": "Claire H.J."
+          },
+          {
+            "family": "van Praag",
+            "given": "Veroniek M."
+          },
+          {
+            "family": "van de Sande",
+            "given": "Michiel A.J."
+          },
+          {
+            "family": "Kuijjer",
+            "given": "Marieke L."
+          },
+          {
+            "family": "Baumhoer",
+            "given": "Daniel"
+          },
+          {
+            "family": "de Miranda",
+            "given": "Noel F.C.C."
+          },
+          {
+            "family": "Bovée",
+            "given": "Judith V.M.G."
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 3,
+        "url": "https://doi.org/10.1016/j.modpat.2025.100894"
+      },
+      "pmid": "",
+      "pmcid": "",
+      "pubmed_found": false,
+      "pubmed": {},
+      "retraction_flags": []
+    },
+    {
+      "number": 12,
+      "raw": "Ao Z, Al-Marayaty R, Aksoy BA, Obeidin F, Burga R, Attar S, et al. Potent cytotoxic tumor-infiltrating lymphocytes can be generated from immune-excluded chondrosarcomas using regulatable membrane-bound IL15. Cancer Immunol Res. 2026;14(6):944–957. doi:10.1158/2326-6066.CIR-25-1016",
+      "doi": "10.1158/2326-6066.CIR-25-1016",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1158/2326-6066.cir-25-1016",
+        "title": "Potent Cytotoxic Tumor-Infiltrating Lymphocytes Can Be Generated from Immune-Excluded Chondrosarcomas Using Regulatable Membrane-Bound IL15",
+        "journal": "Cancer Immunology Research",
+        "year": 2026,
+        "volume": "14",
+        "issue": "6",
+        "page": "944-957",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Ao",
+            "given": "Zheng"
+          },
+          {
+            "family": "Al-Marayaty",
+            "given": "Rusul"
+          },
+          {
+            "family": "Aksoy",
+            "given": "Bulent Arman"
+          },
+          {
+            "family": "Obeidin",
+            "given": "Farres"
+          },
+          {
+            "family": "Burga",
+            "given": "Rachel"
+          },
+          {
+            "family": "Attar",
+            "given": "Samer"
+          },
+          {
+            "family": "Peabody",
+            "given": "Terrance"
+          },
+          {
+            "family": "Hermida de Viveiros",
+            "given": "Pedro"
+          },
+          {
+            "family": "Kei Ng",
+            "given": "Juliana Chi"
+          },
+          {
+            "family": "Jing",
+            "given": "Weiqing"
+          },
+          {
+            "family": "Shinglot",
+            "given": "Himaly"
+          },
+          {
+            "family": "Zhang",
+            "given": "Ali"
+          },
+          {
+            "family": "Ocando",
+            "given": "Alonso Villasmil"
+          },
+          {
+            "family": "Roy",
+            "given": "Nishita"
+          },
+          {
+            "family": "Kulkarni",
+            "given": "Gauri"
+          },
+          {
+            "family": "Alvarado",
+            "given": "Andres"
+          },
+          {
+            "family": "Sun",
+            "given": "Dexue"
+          },
+          {
+            "family": "Sethi",
+            "given": "Dhruv K."
+          },
+          {
+            "family": "Ols",
+            "given": "Michelle"
+          },
+          {
+            "family": "ter Meulen",
+            "given": "Jan"
+          },
+          {
+            "family": "Pollack",
+            "given": "Seth M."
+          }
+        ],
+        "type": "journal-article",
+        "relation": {
+          "is-supplemented-by": [
+            {
+              "id-type": "doi",
+              "id": "10.1158/2326-6066.32541363",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.1158/2326-6066.32541330",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.1158/2326-6066.32541351",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.1158/2326-6066.32541354",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.1158/2326-6066.32541321",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.1158/2326-6066.32541342",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.1158/2326-6066.32541360",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.1158/2326-6066.32541327",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.1158/2326-6066.32541348",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.1158/2326-6066.32541318",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.1158/2326-6066.32541339",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.1158/2326-6066.32541345",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.1158/2326-6066.32541312",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.1158/2326-6066.32541333",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.1158/2326-6066.32541357",
+              "asserted-by": "object"
+            }
+          ],
+          "has-preprint": [
+            {
+              "id-type": "doi",
+              "id": "10.1158/2326-6066.c.8511855",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update_to": [],
+        "is_referenced_by_count": 3,
+        "url": "https://doi.org/10.1158/2326-6066.cir-25-1016"
+      },
+      "pmid": "41719158",
+      "pmcid": "PMC13227094",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "41719158",
+        "doi": "10.1158/2326-6066.CIR-25-1016",
+        "title": "Potent Cytotoxic Tumor-Infiltrating Lymphocytes Can Be Generated from Immune-Excluded Chondrosarcomas Using Regulatable Membrane-Bound IL15.",
+        "journal_iso": "Cancer Immunol Res",
+        "journal_title": "Cancer immunology research",
+        "year": "2026",
+        "volume": "14",
+        "issue": "6",
+        "pages": "944-957",
+        "authors": [
+          {
+            "last": "Ao",
+            "initials": "Z"
+          },
+          {
+            "last": "Al-Marayaty",
+            "initials": "R"
+          },
+          {
+            "last": "Aksoy",
+            "initials": "BA"
+          },
+          {
+            "last": "Obeidin",
+            "initials": "F"
+          },
+          {
+            "last": "Burga",
+            "initials": "R"
+          },
+          {
+            "last": "Attar",
+            "initials": "S"
+          },
+          {
+            "last": "Peabody",
+            "initials": "T"
+          },
+          {
+            "last": "Hermida de Viveiros",
+            "initials": "P"
+          },
+          {
+            "last": "Kei Ng",
+            "initials": "JC"
+          },
+          {
+            "last": "Jing",
+            "initials": "W"
+          },
+          {
+            "last": "Shinglot",
+            "initials": "H"
+          },
+          {
+            "last": "Zhang",
+            "initials": "A"
+          },
+          {
+            "last": "Ocando",
+            "initials": "AV"
+          },
+          {
+            "last": "Roy",
+            "initials": "N"
+          },
+          {
+            "last": "Kulkarni",
+            "initials": "G"
+          },
+          {
+            "last": "Alvarado",
+            "initials": "A"
+          },
+          {
+            "last": "Sun",
+            "initials": "D"
+          },
+          {
+            "last": "Sethi",
+            "initials": "DK"
+          },
+          {
+            "last": "Ols",
+            "initials": "M"
+          },
+          {
+            "last": "Ter Meulen",
+            "initials": "J"
+          },
+          {
+            "last": "Pollack",
+            "initials": "SM"
+          }
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 13,
+      "raw": "Germain PL, Lun A, Garcia Meixide C, Macnair W, Robinson MD. Doublet identification in single-cell sequencing data using scDblFinder. F1000Res. 2022;10:979. doi:10.12688/f1000research.73600.2",
+      "doi": "10.12688/f1000research.73600.2",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.12688/f1000research.73600.2",
+        "title": "Doublet identification in single-cell sequencing data using scDblFinder",
+        "journal": "F1000Research",
+        "year": 2022,
+        "volume": "10",
+        "issue": "",
+        "page": "979",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Germain",
+            "given": "Pierre-Luc"
+          },
+          {
+            "family": "Lun",
+            "given": "Aaron"
+          },
+          {
+            "family": "Garcia Meixide",
+            "given": "Carlos"
+          },
+          {
+            "family": "Macnair",
+            "given": "Will"
+          },
+          {
+            "family": "Robinson",
+            "given": "Mark D."
+          }
+        ],
+        "type": "journal-article",
+        "relation": {
+          "has-review": [
+            {
+              "id-type": "doi",
+              "id": "10.5256/f1000research.133464.r138015",
+              "asserted-by": "subject"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.5256/f1000research.133464.r138015",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update_to": [
+          {
+            "DOI": "10.12688/f1000research.73600.1",
+            "type": "new_version",
+            "label": "New version",
+            "source": "publisher",
+            "updated": {
+              "date-parts": [
+                [
+                  2022,
+                  5,
+                  16
+                ]
+              ],
+              "date-time": "2022-05-16T00:00:00Z",
+              "timestamp": 1652659200000
+            }
+          }
+        ],
+        "is_referenced_by_count": 699,
+        "url": "https://doi.org/10.12688/f1000research.73600.2"
+      },
+      "pmid": "35814628",
+      "pmcid": "PMC9204188",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "35814628",
+        "doi": "10.12688/f1000research.73600.2",
+        "title": "Doublet identification in single-cell sequencing data using scDblFinder.",
+        "journal_iso": "F1000Res",
+        "journal_title": "F1000Research",
+        "year": "2021",
+        "volume": "10",
+        "issue": "",
+        "pages": "979",
+        "authors": [
+          {
+            "last": "Germain",
+            "initials": "PL"
+          },
+          {
+            "last": "Lun",
+            "initials": "A"
+          },
+          {
+            "last": "Garcia Meixide",
+            "initials": "C"
+          },
+          {
+            "last": "Macnair",
+            "initials": "W"
+          },
+          {
+            "last": "Robinson",
+            "initials": "MD"
+          }
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 14,
+      "raw": "Wolf FA, Angerer P, Theis FJ. SCANPY: large-scale single-cell gene expression data analysis. Genome Biol. 2018;19(1):15. doi:10.1186/s13059-017-1382-0",
+      "doi": "10.1186/s13059-017-1382-0",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1186/s13059-017-1382-0",
+        "title": "SCANPY: large-scale single-cell gene expression data analysis",
+        "journal": "Genome Biology",
+        "year": 2018,
+        "volume": "19",
+        "issue": "1",
+        "page": "",
+        "article_number": "15",
+        "authors": [
+          {
+            "family": "Wolf",
+            "given": "F. Alexander"
+          },
+          {
+            "family": "Angerer",
+            "given": "Philipp"
+          },
+          {
+            "family": "Theis",
+            "given": "Fabian J."
+          }
+        ],
+        "type": "journal-article",
+        "relation": {
+          "has-preprint": [
+            {
+              "id-type": "doi",
+              "id": "10.1101/174029",
+              "asserted-by": "object"
+            }
+          ],
+          "is-referenced-by": [
+            {
+              "id-type": "doi",
+              "id": "10.1007/s12020-026-04619-2",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update_to": [],
+        "is_referenced_by_count": 8963,
+        "url": "https://doi.org/10.1186/s13059-017-1382-0"
+      },
+      "pmid": "29409532",
+      "pmcid": "PMC5802054",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "29409532",
+        "doi": "10.1186/s13059-017-1382-0",
+        "title": "SCANPY: large-scale single-cell gene expression data analysis.",
+        "journal_iso": "Genome Biol",
+        "journal_title": "Genome biology",
+        "year": "2018",
+        "volume": "19",
+        "issue": "1",
+        "pages": "15",
+        "authors": [
+          {
+            "last": "Wolf",
+            "initials": "FA"
+          },
+          {
+            "last": "Angerer",
+            "initials": "P"
+          },
+          {
+            "last": "Theis",
+            "initials": "FJ"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 15,
+      "raw": "Korsunsky I, Millard N, Fan J, Slowikowski K, Zhang F, Wei K, et al. Fast, sensitive and accurate integration of single-cell data with Harmony. Nat Methods. 2019;16(12):1289–1296. doi:10.1038/s41592-019-0619-0",
+      "doi": "10.1038/s41592-019-0619-0",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1038/s41592-019-0619-0",
+        "title": "Fast, sensitive and accurate integration of single-cell data with Harmony",
+        "journal": "Nature Methods",
+        "year": 2019,
+        "volume": "16",
+        "issue": "12",
+        "page": "1289-1296",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Korsunsky",
+            "given": "Ilya"
+          },
+          {
+            "family": "Millard",
+            "given": "Nghia"
+          },
+          {
+            "family": "Fan",
+            "given": "Jean"
+          },
+          {
+            "family": "Slowikowski",
+            "given": "Kamil"
+          },
+          {
+            "family": "Zhang",
+            "given": "Fan"
+          },
+          {
+            "family": "Wei",
+            "given": "Kevin"
+          },
+          {
+            "family": "Baglaenko",
+            "given": "Yuriy"
+          },
+          {
+            "family": "Brenner",
+            "given": "Michael"
+          },
+          {
+            "family": "Loh",
+            "given": "Po-ru"
+          },
+          {
+            "family": "Raychaudhuri",
+            "given": "Soumya"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {
+          "has-preprint": [
+            {
+              "id-type": "doi",
+              "id": "10.1101/461954",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update_to": [],
+        "is_referenced_by_count": 10184,
+        "url": "https://doi.org/10.1038/s41592-019-0619-0"
+      },
+      "pmid": "31740819",
+      "pmcid": "PMC6884693",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "31740819",
+        "doi": "10.1038/s41592-019-0619-0",
+        "title": "Fast, sensitive and accurate integration of single-cell data with Harmony.",
+        "journal_iso": "Nat Methods",
+        "journal_title": "Nature methods",
+        "year": "2019",
+        "volume": "16",
+        "issue": "12",
+        "pages": "1289-1296",
+        "authors": [
+          {
+            "last": "Korsunsky",
+            "initials": "I"
+          },
+          {
+            "last": "Millard",
+            "initials": "N"
+          },
+          {
+            "last": "Fan",
+            "initials": "J"
+          },
+          {
+            "last": "Slowikowski",
+            "initials": "K"
+          },
+          {
+            "last": "Zhang",
+            "initials": "F"
+          },
+          {
+            "last": "Wei",
+            "initials": "K"
+          },
+          {
+            "last": "Baglaenko",
+            "initials": "Y"
+          },
+          {
+            "last": "Brenner",
+            "initials": "M"
+          },
+          {
+            "last": "Loh",
+            "initials": "PR"
+          },
+          {
+            "last": "Raychaudhuri",
+            "initials": "S"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 16,
+      "raw": "Luecken MD, Buttner M, Chaichoompu K, Danese A, Interlandi M, Mueller MF, et al. Benchmarking atlas-level data integration in single-cell genomics. Nat Methods. 2022;19(1):41–50. doi:10.1038/s41592-021-01336-8",
+      "doi": "10.1038/s41592-021-01336-8",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1038/s41592-021-01336-8",
+        "title": "Benchmarking atlas-level data integration in single-cell genomics",
+        "journal": "Nature Methods",
+        "year": 2022,
+        "volume": "19",
+        "issue": "1",
+        "page": "41-50",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Luecken",
+            "given": "Malte D."
+          },
+          {
+            "family": "Büttner",
+            "given": "M."
+          },
+          {
+            "family": "Chaichoompu",
+            "given": "K."
+          },
+          {
+            "family": "Danese",
+            "given": "A."
+          },
+          {
+            "family": "Interlandi",
+            "given": "M."
+          },
+          {
+            "family": "Mueller",
+            "given": "M. F."
+          },
+          {
+            "family": "Strobl",
+            "given": "D. C."
+          },
+          {
+            "family": "Zappia",
+            "given": "L."
+          },
+          {
+            "family": "Dugas",
+            "given": "M."
+          },
+          {
+            "family": "Colomé-Tatché",
+            "given": "M."
+          },
+          {
+            "family": "Theis",
+            "given": "Fabian J."
+          }
+        ],
+        "type": "journal-article",
+        "relation": {
+          "has-preprint": [
+            {
+              "id-type": "doi",
+              "id": "10.1101/2020.05.22.111161",
+              "asserted-by": "object"
+            }
+          ],
+          "has-review": [
+            {
+              "id-type": "doi",
+              "id": "10.3410/f.741361449.793592675",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update_to": [],
+        "is_referenced_by_count": 1415,
+        "url": "https://doi.org/10.1038/s41592-021-01336-8"
+      },
+      "pmid": "34949812",
+      "pmcid": "PMC8748196",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "34949812",
+        "doi": "10.1038/s41592-021-01336-8",
+        "title": "Benchmarking atlas-level data integration in single-cell genomics.",
+        "journal_iso": "Nat Methods",
+        "journal_title": "Nature methods",
+        "year": "2022",
+        "volume": "19",
+        "issue": "1",
+        "pages": "41-50",
+        "authors": [
+          {
+            "last": "Luecken",
+            "initials": "MD"
+          },
+          {
+            "last": "Büttner",
+            "initials": "M"
+          },
+          {
+            "last": "Chaichoompu",
+            "initials": "K"
+          },
+          {
+            "last": "Danese",
+            "initials": "A"
+          },
+          {
+            "last": "Interlandi",
+            "initials": "M"
+          },
+          {
+            "last": "Mueller",
+            "initials": "MF"
+          },
+          {
+            "last": "Strobl",
+            "initials": "DC"
+          },
+          {
+            "last": "Zappia",
+            "initials": "L"
+          },
+          {
+            "last": "Dugas",
+            "initials": "M"
+          },
+          {
+            "last": "Colomé-Tatché",
+            "initials": "M"
+          },
+          {
+            "last": "Theis",
+            "initials": "FJ"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 17,
+      "raw": "De Falco A, Caruso F, Su XD, Iavarone A, Ceccarelli M. A variational algorithm to detect the clonal copy number substructure of tumors from scRNA-seq data. Nat Commun. 2023;14(1):1074. doi:10.1038/s41467-023-36790-9",
+      "doi": "10.1038/s41467-023-36790-9",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1038/s41467-023-36790-9",
+        "title": "A variational algorithm to detect the clonal copy number substructure of tumors from scRNA-seq data",
+        "journal": "Nature Communications",
+        "year": 2023,
+        "volume": "14",
+        "issue": "1",
+        "page": "",
+        "article_number": "1074",
+        "authors": [
+          {
+            "family": "De Falco",
+            "given": "Antonio"
+          },
+          {
+            "family": "Caruso",
+            "given": "Francesca"
+          },
+          {
+            "family": "Su",
+            "given": "Xiao-Dong"
+          },
+          {
+            "family": "Iavarone",
+            "given": "Antonio"
+          },
+          {
+            "family": "Ceccarelli",
+            "given": "Michele"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 123,
+        "url": "https://doi.org/10.1038/s41467-023-36790-9"
+      },
+      "pmid": "36841879",
+      "pmcid": "PMC9968345",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "36841879",
+        "doi": "10.1038/s41467-023-36790-9",
+        "title": "A variational algorithm to detect the clonal copy number substructure of tumors from scRNA-seq data.",
+        "journal_iso": "Nat Commun",
+        "journal_title": "Nature communications",
+        "year": "2023",
+        "volume": "14",
+        "issue": "1",
+        "pages": "1074",
+        "authors": [
+          {
+            "last": "De Falco",
+            "initials": "A"
+          },
+          {
+            "last": "Caruso",
+            "initials": "F"
+          },
+          {
+            "last": "Su",
+            "initials": "XD"
+          },
+          {
+            "last": "Iavarone",
+            "initials": "A"
+          },
+          {
+            "last": "Ceccarelli",
+            "initials": "M"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 18,
+      "raw": "Schmid KT, Symeonidi A, Hlushchenko D, Richter ML, Tijhuis AE, Foijer F, et al. Benchmarking scRNA-seq copy number variation callers. Nat Commun. 2025;16(1):8777. doi:10.1038/s41467-025-62359-9",
+      "doi": "10.1038/s41467-025-62359-9",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1038/s41467-025-62359-9",
+        "title": "Benchmarking scRNA-seq copy number variation callers",
+        "journal": "Nature Communications",
+        "year": 2025,
+        "volume": "16",
+        "issue": "1",
+        "page": "",
+        "article_number": "8777",
+        "authors": [
+          {
+            "family": "Schmid",
+            "given": "Katharina T."
+          },
+          {
+            "family": "Symeonidi",
+            "given": "Aikaterini"
+          },
+          {
+            "family": "Hlushchenko",
+            "given": "Dmytro"
+          },
+          {
+            "family": "Richter",
+            "given": "Maria L."
+          },
+          {
+            "family": "Tijhuis",
+            "given": "Andréa E."
+          },
+          {
+            "family": "Foijer",
+            "given": "Floris"
+          },
+          {
+            "family": "Colomé-Tatché",
+            "given": "Maria"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 13,
+        "url": "https://doi.org/10.1038/s41467-025-62359-9"
+      },
+      "pmid": "41038850",
+      "pmcid": "PMC12491403",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "41038850",
+        "doi": "10.1038/s41467-025-62359-9",
+        "title": "Benchmarking scRNA-seq copy number variation callers.",
+        "journal_iso": "Nat Commun",
+        "journal_title": "Nature communications",
+        "year": "2025",
+        "volume": "16",
+        "issue": "1",
+        "pages": "8777",
+        "authors": [
+          {
+            "last": "Schmid",
+            "initials": "KT"
+          },
+          {
+            "last": "Symeonidi",
+            "initials": "A"
+          },
+          {
+            "last": "Hlushchenko",
+            "initials": "D"
+          },
+          {
+            "last": "Richter",
+            "initials": "ML"
+          },
+          {
+            "last": "Tijhuis",
+            "initials": "AE"
+          },
+          {
+            "last": "Foijer",
+            "initials": "F"
+          },
+          {
+            "last": "Colomé-Tatché",
+            "initials": "M"
+          }
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 19,
+      "raw": "Kotliar D, Veres A, Nagy MA, Tabrizi S, Hodis E, Melton DA, et al. Identifying gene expression programs of cell-type identity and cellular activity with single-cell RNA-Seq. Elife. 2019;8:e43803. doi:10.7554/eLife.43803",
+      "doi": "10.7554/eLife.43803",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.7554/elife.43803",
+        "title": "Identifying gene expression programs of cell-type identity and cellular activity with single-cell RNA-Seq",
+        "journal": "eLife",
+        "year": 2019,
+        "volume": "8",
+        "issue": "",
+        "page": "",
+        "article_number": "e43803",
+        "authors": [
+          {
+            "family": "Kotliar",
+            "given": "Dylan"
+          },
+          {
+            "family": "Veres",
+            "given": "Adrian"
+          },
+          {
+            "family": "Nagy",
+            "given": "M Aurel"
+          },
+          {
+            "family": "Tabrizi",
+            "given": "Shervin"
+          },
+          {
+            "family": "Hodis",
+            "given": "Eran"
+          },
+          {
+            "family": "Melton",
+            "given": "Douglas A"
+          },
+          {
+            "family": "Sabeti",
+            "given": "Pardis C"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {
+          "references": [
+            {
+              "id-type": "accession",
+              "id": "GSE86153",
+              "asserted-by": "subject"
+            },
+            {
+              "id-type": "accession",
+              "id": "GSE102827",
+              "asserted-by": "subject"
+            },
+            {
+              "id-type": "accession",
+              "id": "GSE71585",
+              "asserted-by": "subject"
+            },
+            {
+              "id-type": "accession",
+              "id": "GSE50244",
+              "asserted-by": "subject"
+            }
+          ],
+          "is-supplemented-by": [
+            {
+              "id-type": "doi",
+              "id": "10.24433/CO.9044782e-cb96-4733-8a4f-bf42c21399e6",
+              "asserted-by": "subject"
+            }
+          ],
+          "has-review": [
+            {
+              "id-type": "doi",
+              "id": "10.7554/eLife.43803.043",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.7554/eLife.43803.044",
+              "asserted-by": "object"
+            }
+          ],
+          "has-preprint": [
+            {
+              "id-type": "doi",
+              "id": "10.1101/310599",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update_to": [],
+        "is_referenced_by_count": 578,
+        "url": "https://doi.org/10.7554/elife.43803"
+      },
+      "pmid": "31282856",
+      "pmcid": "PMC6639075",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "31282856",
+        "doi": "10.7554/eLife.43803",
+        "title": "Identifying gene expression programs of cell-type identity and cellular activity with single-cell RNA-Seq.",
+        "journal_iso": "Elife",
+        "journal_title": "eLife",
+        "year": "2019",
+        "volume": "8",
+        "issue": "",
+        "pages": "",
+        "authors": [
+          {
+            "last": "Kotliar",
+            "initials": "D"
+          },
+          {
+            "last": "Veres",
+            "initials": "A"
+          },
+          {
+            "last": "Nagy",
+            "initials": "MA"
+          },
+          {
+            "last": "Tabrizi",
+            "initials": "S"
+          },
+          {
+            "last": "Hodis",
+            "initials": "E"
+          },
+          {
+            "last": "Melton",
+            "initials": "DA"
+          },
+          {
+            "last": "Sabeti",
+            "initials": "PC"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, U.S. Gov't, Non-P.H.S."
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 20,
+      "raw": "Xu Z, Chen M, Liang F, Song S, Lei J, Huang X, et al. Single-cell sequencing analysis and machine learning model reveal aberrant TIM-3 expression in microglia during Alzheimer's disease progression. J Transl Med. 2026;24(1):267. doi:10.1186/s12967-025-07621-w",
+      "doi": "10.1186/s12967-025-07621-w",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1186/s12967-025-07621-w",
+        "title": "Single-cell sequencing analysis and machine learning model reveal aberrant TIM-3 expression in microglia during Alzheimer’s disease progression",
+        "journal": "Journal of Translational Medicine",
+        "year": 2026,
+        "volume": "24",
+        "issue": "1",
+        "page": "",
+        "article_number": "267",
+        "authors": [
+          {
+            "family": "Xu",
+            "given": "Zongtang"
+          },
+          {
+            "family": "Chen",
+            "given": "Minshan"
+          },
+          {
+            "family": "Liang",
+            "given": "Fengchu"
+          },
+          {
+            "family": "Song",
+            "given": "Siyuan"
+          },
+          {
+            "family": "Lei",
+            "given": "Jiawen"
+          },
+          {
+            "family": "Huang",
+            "given": "Xingting"
+          },
+          {
+            "family": "Hu",
+            "given": "Di"
+          },
+          {
+            "family": "Tang",
+            "given": "Ling"
+          },
+          {
+            "family": "Xu",
+            "given": "Pingyi"
+          },
+          {
+            "family": "Lu",
+            "given": "Lin"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 1,
+        "url": "https://doi.org/10.1186/s12967-025-07621-w"
+      },
+      "pmid": "41580850",
+      "pmcid": "PMC12911240",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "41580850",
+        "doi": "10.1186/s12967-025-07621-w",
+        "title": "Single-cell sequencing analysis and machine learning model reveal aberrant TIM-3 expression in microglia during Alzheimer's disease progression.",
+        "journal_iso": "J Transl Med",
+        "journal_title": "Journal of translational medicine",
+        "year": "2026",
+        "volume": "24",
+        "issue": "1",
+        "pages": "267",
+        "authors": [
+          {
+            "last": "Xu",
+            "initials": "Z"
+          },
+          {
+            "last": "Chen",
+            "initials": "M"
+          },
+          {
+            "last": "Liang",
+            "initials": "F"
+          },
+          {
+            "last": "Song",
+            "initials": "S"
+          },
+          {
+            "last": "Lei",
+            "initials": "J"
+          },
+          {
+            "last": "Huang",
+            "initials": "X"
+          },
+          {
+            "last": "Hu",
+            "initials": "D"
+          },
+          {
+            "last": "Tang",
+            "initials": "L"
+          },
+          {
+            "last": "Xu",
+            "initials": "P"
+          },
+          {
+            "last": "Lu",
+            "initials": "L"
+          }
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 21,
+      "raw": "Varma S, Simon R. Bias in error estimation when using cross-validation for model selection. BMC Bioinformatics. 2006;7:91. doi:10.1186/1471-2105-7-91",
+      "doi": "10.1186/1471-2105-7-91",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1186/1471-2105-7-91",
+        "title": "Bias in error estimation when using cross-validation for model selection",
+        "journal": "BMC Bioinformatics",
+        "year": 2006,
+        "volume": "7",
+        "issue": "1",
+        "page": "",
+        "article_number": "91",
+        "authors": [
+          {
+            "family": "Varma",
+            "given": "Sudhir"
+          },
+          {
+            "family": "Simon",
+            "given": "Richard"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 1889,
+        "url": "https://doi.org/10.1186/1471-2105-7-91"
+      },
+      "pmid": "16504092",
+      "pmcid": "PMC1397873",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "16504092",
+        "doi": "10.1186/1471-2105-7-91",
+        "title": "Bias in error estimation when using cross-validation for model selection.",
+        "journal_iso": "BMC Bioinformatics",
+        "journal_title": "BMC bioinformatics",
+        "year": "2006",
+        "volume": "7",
+        "issue": "",
+        "pages": "91",
+        "authors": [
+          {
+            "last": "Varma",
+            "initials": "S"
+          },
+          {
+            "last": "Simon",
+            "initials": "R"
+          }
+        ],
+        "publication_types": [
+          "Evaluation Study",
+          "Journal Article",
+          "Validation Study"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 22,
+      "raw": "Collins GS, Moons KGM, Dhiman P, Riley RD, Beam AL, Van Calster B, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024;385:e078378. doi:10.1136/bmj-2023-078378",
+      "doi": "10.1136/bmj-2023-078378",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1136/bmj-2023-078378",
+        "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods",
+        "journal": "BMJ",
+        "year": 2024,
+        "volume": "385",
+        "issue": "",
+        "page": "e078378",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Collins",
+            "given": "Gary S"
+          },
+          {
+            "family": "Moons",
+            "given": "Karel G M"
+          },
+          {
+            "family": "Dhiman",
+            "given": "Paula"
+          },
+          {
+            "family": "Riley",
+            "given": "Richard D"
+          },
+          {
+            "family": "Beam",
+            "given": "Andrew L"
+          },
+          {
+            "family": "Van Calster",
+            "given": "Ben"
+          },
+          {
+            "family": "Ghassemi",
+            "given": "Marzyeh"
+          },
+          {
+            "family": "Liu",
+            "given": "Xiaoxuan"
+          },
+          {
+            "family": "Reitsma",
+            "given": "Johannes B"
+          },
+          {
+            "family": "van Smeden",
+            "given": "Maarten"
+          },
+          {
+            "family": "Boulesteix",
+            "given": "Anne-Laure"
+          },
+          {
+            "family": "Camaradou",
+            "given": "Jennifer Catherine"
+          },
+          {
+            "family": "Celi",
+            "given": "Leo Anthony"
+          },
+          {
+            "family": "Denaxas",
+            "given": "Spiros"
+          },
+          {
+            "family": "Denniston",
+            "given": "Alastair K"
+          },
+          {
+            "family": "Glocker",
+            "given": "Ben"
+          },
+          {
+            "family": "Golub",
+            "given": "Robert M"
+          },
+          {
+            "family": "Harvey",
+            "given": "Hugh"
+          },
+          {
+            "family": "Heinze",
+            "given": "Georg"
+          },
+          {
+            "family": "Hoffman",
+            "given": "Michael M"
+          },
+          {
+            "family": "Kengne",
+            "given": "André Pascal"
+          },
+          {
+            "family": "Lam",
+            "given": "Emily"
+          },
+          {
+            "family": "Lee",
+            "given": "Naomi"
+          },
+          {
+            "family": "Loder",
+            "given": "Elizabeth W"
+          },
+          {
+            "family": "Maier-Hein",
+            "given": "Lena"
+          },
+          {
+            "family": "Mateen",
+            "given": "Bilal A"
+          },
+          {
+            "family": "McCradden",
+            "given": "Melissa D"
+          },
+          {
+            "family": "Oakden-Rayner",
+            "given": "Lauren"
+          },
+          {
+            "family": "Ordish",
+            "given": "Johan"
+          },
+          {
+            "family": "Parnell",
+            "given": "Richard"
+          },
+          {
+            "family": "Rose",
+            "given": "Sherri"
+          },
+          {
+            "family": "Singh",
+            "given": "Karandeep"
+          },
+          {
+            "family": "Wynants",
+            "given": "Laure"
+          },
+          {
+            "family": "Logullo",
+            "given": "Patricia"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 3141,
+        "url": "https://doi.org/10.1136/bmj-2023-078378"
+      },
+      "pmid": "38626948",
+      "pmcid": "PMC11019967",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "38626948",
+        "doi": "10.1136/bmj-2023-078378",
+        "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods.",
+        "journal_iso": "BMJ",
+        "journal_title": "BMJ (Clinical research ed.)",
+        "year": "2024",
+        "volume": "385",
+        "issue": "",
+        "pages": "e078378",
+        "authors": [
+          {
+            "last": "Collins",
+            "initials": "GS"
+          },
+          {
+            "last": "Moons",
+            "initials": "KGM"
+          },
+          {
+            "last": "Dhiman",
+            "initials": "P"
+          },
+          {
+            "last": "Riley",
+            "initials": "RD"
+          },
+          {
+            "last": "Beam",
+            "initials": "AL"
+          },
+          {
+            "last": "Van Calster",
+            "initials": "B"
+          },
+          {
+            "last": "Ghassemi",
+            "initials": "M"
+          },
+          {
+            "last": "Liu",
+            "initials": "X"
+          },
+          {
+            "last": "Reitsma",
+            "initials": "JB"
+          },
+          {
+            "last": "van Smeden",
+            "initials": "M"
+          },
+          {
+            "last": "Boulesteix",
+            "initials": "AL"
+          },
+          {
+            "last": "Camaradou",
+            "initials": "JC"
+          },
+          {
+            "last": "Celi",
+            "initials": "LA"
+          },
+          {
+            "last": "Denaxas",
+            "initials": "S"
+          },
+          {
+            "last": "Denniston",
+            "initials": "AK"
+          },
+          {
+            "last": "Glocker",
+            "initials": "B"
+          },
+          {
+            "last": "Golub",
+            "initials": "RM"
+          },
+          {
+            "last": "Harvey",
+            "initials": "H"
+          },
+          {
+            "last": "Heinze",
+            "initials": "G"
+          },
+          {
+            "last": "Hoffman",
+            "initials": "MM"
+          },
+          {
+            "last": "Kengne",
+            "initials": "AP"
+          },
+          {
+            "last": "Lam",
+            "initials": "E"
+          },
+          {
+            "last": "Lee",
+            "initials": "N"
+          },
+          {
+            "last": "Loder",
+            "initials": "EW"
+          },
+          {
+            "last": "Maier-Hein",
+            "initials": "L"
+          },
+          {
+            "last": "Mateen",
+            "initials": "BA"
+          },
+          {
+            "last": "McCradden",
+            "initials": "MD"
+          },
+          {
+            "last": "Oakden-Rayner",
+            "initials": "L"
+          },
+          {
+            "last": "Ordish",
+            "initials": "J"
+          },
+          {
+            "last": "Parnell",
+            "initials": "R"
+          },
+          {
+            "last": "Rose",
+            "initials": "S"
+          },
+          {
+            "last": "Singh",
+            "initials": "K"
+          },
+          {
+            "last": "Wynants",
+            "initials": "L"
+          },
+          {
+            "last": "Logullo",
+            "initials": "P"
+          }
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "comments_corrections": [
+          {
+            "ref_type": "CommentIn",
+            "ref_source": "BMJ. 2024 Apr 16;385:q824. doi: 10.1136/bmj.q824.",
+            "ref_pmid": "38626949"
+          },
+          {
+            "ref_type": "ErratumIn",
+            "ref_source": "BMJ. 2024 Apr 18;385:q902. doi: 10.1136/bmj.q902.",
+            "ref_pmid": "38636956"
+          }
+        ]
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 23,
+      "raw": "Moons KGM, Damen JAA, Kaul T, Hooft L, Andaur Navarro C, Dhiman P, et al. PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods. BMJ. 2025;388:e082505. doi:10.1136/bmj-2024-082505",
+      "doi": "10.1136/bmj-2024-082505",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1136/bmj-2024-082505",
+        "title": "PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods",
+        "journal": "BMJ",
+        "year": 2025,
+        "volume": "388",
+        "issue": "",
+        "page": "e082505",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Moons",
+            "given": "Karel G M"
+          },
+          {
+            "family": "Damen",
+            "given": "Johanna A A"
+          },
+          {
+            "family": "Kaul",
+            "given": "Tabea"
+          },
+          {
+            "family": "Hooft",
+            "given": "Lotty"
+          },
+          {
+            "family": "Andaur Navarro",
+            "given": "Constanza"
+          },
+          {
+            "family": "Dhiman",
+            "given": "Paula"
+          },
+          {
+            "family": "Beam",
+            "given": "Andrew L"
+          },
+          {
+            "family": "Van Calster",
+            "given": "Ben"
+          },
+          {
+            "family": "Celi",
+            "given": "Leo Anthony"
+          },
+          {
+            "family": "Denaxas",
+            "given": "Spiros"
+          },
+          {
+            "family": "Denniston",
+            "given": "Alastair K"
+          },
+          {
+            "family": "Ghassemi",
+            "given": "Marzyeh"
+          },
+          {
+            "family": "Heinze",
+            "given": "Georg"
+          },
+          {
+            "family": "Kengne",
+            "given": "André Pascal"
+          },
+          {
+            "family": "Maier-Hein",
+            "given": "Lena"
+          },
+          {
+            "family": "Liu",
+            "given": "Xiaoxuan"
+          },
+          {
+            "family": "Logullo",
+            "given": "Patricia"
+          },
+          {
+            "family": "McCradden",
+            "given": "Melissa D"
+          },
+          {
+            "family": "Liu",
+            "given": "Nan"
+          },
+          {
+            "family": "Oakden-Rayner",
+            "given": "Lauren"
+          },
+          {
+            "family": "Singh",
+            "given": "Karandeep"
+          },
+          {
+            "family": "Ting",
+            "given": "Daniel S"
+          },
+          {
+            "family": "Wynants",
+            "given": "Laure"
+          },
+          {
+            "family": "Yang",
+            "given": "Bada"
+          },
+          {
+            "family": "Reitsma",
+            "given": "Johannes B"
+          },
+          {
+            "family": "Riley",
+            "given": "Richard D"
+          },
+          {
+            "family": "Collins",
+            "given": "Gary S"
+          },
+          {
+            "family": "van Smeden",
+            "given": "Maarten"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 650,
+        "url": "https://doi.org/10.1136/bmj-2024-082505"
+      },
+      "pmid": "40127903",
+      "pmcid": "PMC11931409",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "40127903",
+        "doi": "10.1136/bmj-2024-082505",
+        "title": "PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods.",
+        "journal_iso": "BMJ",
+        "journal_title": "BMJ (Clinical research ed.)",
+        "year": "2025",
+        "volume": "388",
+        "issue": "",
+        "pages": "e082505",
+        "authors": [
+          {
+            "last": "Moons",
+            "initials": "KGM"
+          },
+          {
+            "last": "Damen",
+            "initials": "JAA"
+          },
+          {
+            "last": "Kaul",
+            "initials": "T"
+          },
+          {
+            "last": "Hooft",
+            "initials": "L"
+          },
+          {
+            "last": "Andaur Navarro",
+            "initials": "C"
+          },
+          {
+            "last": "Dhiman",
+            "initials": "P"
+          },
+          {
+            "last": "Beam",
+            "initials": "AL"
+          },
+          {
+            "last": "Van Calster",
+            "initials": "B"
+          },
+          {
+            "last": "Celi",
+            "initials": "LA"
+          },
+          {
+            "last": "Denaxas",
+            "initials": "S"
+          },
+          {
+            "last": "Denniston",
+            "initials": "AK"
+          },
+          {
+            "last": "Ghassemi",
+            "initials": "M"
+          },
+          {
+            "last": "Heinze",
+            "initials": "G"
+          },
+          {
+            "last": "Kengne",
+            "initials": "AP"
+          },
+          {
+            "last": "Maier-Hein",
+            "initials": "L"
+          },
+          {
+            "last": "Liu",
+            "initials": "X"
+          },
+          {
+            "last": "Logullo",
+            "initials": "P"
+          },
+          {
+            "last": "McCradden",
+            "initials": "MD"
+          },
+          {
+            "last": "Liu",
+            "initials": "N"
+          },
+          {
+            "last": "Oakden-Rayner",
+            "initials": "L"
+          },
+          {
+            "last": "Singh",
+            "initials": "K"
+          },
+          {
+            "last": "Ting",
+            "initials": "DS"
+          },
+          {
+            "last": "Wynants",
+            "initials": "L"
+          },
+          {
+            "last": "Yang",
+            "initials": "B"
+          },
+          {
+            "last": "Reitsma",
+            "initials": "JB"
+          },
+          {
+            "last": "Riley",
+            "initials": "RD"
+          },
+          {
+            "last": "Collins",
+            "initials": "GS"
+          },
+          {
+            "last": "van Smeden",
+            "initials": "M"
+          }
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 24,
+      "raw": "Moerman T, Aibar Santos S, Bravo Gonzalez-Blas C, Simm J, Moreau Y, Aerts J, et al. GRNBoost2 and Arboreto: efficient and scalable inference of gene regulatory networks. Bioinformatics. 2019;35(12):2159–2161. doi:10.1093/bioinformatics/bty916",
+      "doi": "10.1093/bioinformatics/bty916",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1093/bioinformatics/bty916",
+        "title": "GRNBoost2 and Arboreto: efficient and scalable inference of gene regulatory networks",
+        "journal": "Bioinformatics",
+        "year": 2019,
+        "volume": "35",
+        "issue": "12",
+        "page": "2159-2161",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Moerman",
+            "given": "Thomas"
+          },
+          {
+            "family": "Aibar Santos",
+            "given": "Sara"
+          },
+          {
+            "family": "Bravo González-Blas",
+            "given": "Carmen"
+          },
+          {
+            "family": "Simm",
+            "given": "Jaak"
+          },
+          {
+            "family": "Moreau",
+            "given": "Yves"
+          },
+          {
+            "family": "Aerts",
+            "given": "Jan"
+          },
+          {
+            "family": "Aerts",
+            "given": "Stein"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 623,
+        "url": "https://doi.org/10.1093/bioinformatics/bty916"
+      },
+      "pmid": "",
+      "pmcid": "",
+      "pubmed_found": false,
+      "pubmed": {},
+      "retraction_flags": []
+    },
+    {
+      "number": 25,
+      "raw": "Osorio D, Zhong Y, Li G, Xu Q, Yang Y, Tian Y, et al. scTenifoldKnk: an efficient virtual knockout tool for gene function predictions via single-cell gene regulatory network perturbation. Patterns (N Y). 2022;3(3):100434. doi:10.1016/j.patter.2022.100434",
+      "doi": "10.1016/j.patter.2022.100434",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1016/j.patter.2022.100434",
+        "title": "scTenifoldKnk: An efficient virtual knockout tool for gene function predictions via single-cell gene regulatory network perturbation",
+        "journal": "Patterns",
+        "year": 2022,
+        "volume": "3",
+        "issue": "3",
+        "page": "100434",
+        "article_number": "100434",
+        "authors": [
+          {
+            "family": "Osorio",
+            "given": "Daniel"
+          },
+          {
+            "family": "Zhong",
+            "given": "Yan"
+          },
+          {
+            "family": "Li",
+            "given": "Guanxun"
+          },
+          {
+            "family": "Xu",
+            "given": "Qian"
+          },
+          {
+            "family": "Yang",
+            "given": "Yongjian"
+          },
+          {
+            "family": "Tian",
+            "given": "Yanan"
+          },
+          {
+            "family": "Chapkin",
+            "given": "Robert S."
+          },
+          {
+            "family": "Huang",
+            "given": "Jianhua Z."
+          },
+          {
+            "family": "Cai",
+            "given": "James J."
+          }
+        ],
+        "type": "journal-article",
+        "relation": {
+          "has-preprint": [
+            {
+              "id-type": "doi",
+              "id": "10.1101/2021.03.22.436484",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update_to": [],
+        "is_referenced_by_count": 228,
+        "url": "https://doi.org/10.1016/j.patter.2022.100434"
+      },
+      "pmid": "35510185",
+      "pmcid": "PMC9058914",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "35510185",
+        "doi": "10.1016/j.patter.2022.100434",
+        "title": "scTenifoldKnk: An efficient virtual knockout tool for gene function predictions via single-cell gene regulatory network perturbation.",
+        "journal_iso": "Patterns (N Y)",
+        "journal_title": "Patterns (New York, N.Y.)",
+        "year": "2022",
+        "volume": "3",
+        "issue": "3",
+        "pages": "100434",
+        "authors": [
+          {
+            "last": "Osorio",
+            "initials": "D"
+          },
+          {
+            "last": "Zhong",
+            "initials": "Y"
+          },
+          {
+            "last": "Li",
+            "initials": "G"
+          },
+          {
+            "last": "Xu",
+            "initials": "Q"
+          },
+          {
+            "last": "Yang",
+            "initials": "Y"
+          },
+          {
+            "last": "Tian",
+            "initials": "Y"
+          },
+          {
+            "last": "Chapkin",
+            "initials": "RS"
+          },
+          {
+            "last": "Huang",
+            "initials": "JZ"
+          },
+          {
+            "last": "Cai",
+            "initials": "JJ"
+          }
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 26,
+      "raw": "Kamimoto K, Stringa B, Hoffmann CM, Jindal K, Solnica-Krezel L, Morris SA. Dissecting cell identity via network inference and in silico gene perturbation. Nature. 2023;614(7949):742–751. doi:10.1038/s41586-022-05688-9",
+      "doi": "10.1038/s41586-022-05688-9",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1038/s41586-022-05688-9",
+        "title": "Dissecting cell identity via network inference and in silico gene perturbation",
+        "journal": "Nature",
+        "year": 2023,
+        "volume": "614",
+        "issue": "7949",
+        "page": "742-751",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Kamimoto",
+            "given": "Kenji"
+          },
+          {
+            "family": "Stringa",
+            "given": "Blerta"
+          },
+          {
+            "family": "Hoffmann",
+            "given": "Christy M."
+          },
+          {
+            "family": "Jindal",
+            "given": "Kunal"
+          },
+          {
+            "family": "Solnica-Krezel",
+            "given": "Lilianna"
+          },
+          {
+            "family": "Morris",
+            "given": "Samantha A."
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 659,
+        "url": "https://doi.org/10.1038/s41586-022-05688-9"
+      },
+      "pmid": "36755098",
+      "pmcid": "PMC9946838",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "36755098",
+        "doi": "10.1038/s41586-022-05688-9",
+        "title": "Dissecting cell identity via network inference and in silico gene perturbation.",
+        "journal_iso": "Nature",
+        "journal_title": "Nature",
+        "year": "2023",
+        "volume": "614",
+        "issue": "7949",
+        "pages": "742-751",
+        "authors": [
+          {
+            "last": "Kamimoto",
+            "initials": "K"
+          },
+          {
+            "last": "Stringa",
+            "initials": "B"
+          },
+          {
+            "last": "Hoffmann",
+            "initials": "CM"
+          },
+          {
+            "last": "Jindal",
+            "initials": "K"
+          },
+          {
+            "last": "Solnica-Krezel",
+            "initials": "L"
+          },
+          {
+            "last": "Morris",
+            "initials": "SA"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, U.S. Gov't, Non-P.H.S.",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "comments_corrections": [
+          {
+            "ref_type": "CommentIn",
+            "ref_source": "Nature. 2023 Feb;614(7949):630-632. doi: 10.1038/d41586-023-00251-6.",
+            "ref_pmid": "36755144"
+          }
+        ]
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 27,
+      "raw": "IntHout J, Ioannidis JPA, Borm GF. The Hartung-Knapp-Sidik-Jonkman method for random effects meta-analysis is straightforward and considerably outperforms the standard DerSimonian-Laird method. BMC Med Res Methodol. 2014;14:25. doi:10.1186/1471-2288-14-25",
+      "doi": "10.1186/1471-2288-14-25",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1186/1471-2288-14-25",
+        "title": "The Hartung-Knapp-Sidik-Jonkman method for random effects meta-analysis is straightforward and considerably outperforms the standard DerSimonian-Laird method",
+        "journal": "BMC Medical Research Methodology",
+        "year": 2014,
+        "volume": "14",
+        "issue": "1",
+        "page": "",
+        "article_number": "25",
+        "authors": [
+          {
+            "family": "IntHout",
+            "given": "Joanna"
+          },
+          {
+            "family": "Ioannidis",
+            "given": "John PA"
+          },
+          {
+            "family": "Borm",
+            "given": "George F"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 1925,
+        "url": "https://doi.org/10.1186/1471-2288-14-25"
+      },
+      "pmid": "24548571",
+      "pmcid": "PMC4015721",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "24548571",
+        "doi": "10.1186/1471-2288-14-25",
+        "title": "The Hartung-Knapp-Sidik-Jonkman method for random effects meta-analysis is straightforward and considerably outperforms the standard DerSimonian-Laird method.",
+        "journal_iso": "BMC Med Res Methodol",
+        "journal_title": "BMC medical research methodology",
+        "year": "2014",
+        "volume": "14",
+        "issue": "",
+        "pages": "25",
+        "authors": [
+          {
+            "last": "IntHout",
+            "initials": "J"
+          },
+          {
+            "last": "Ioannidis",
+            "initials": "JP"
+          },
+          {
+            "last": "Borm",
+            "initials": "GF"
+          }
+        ],
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 28,
+      "raw": "Garcia-Alonso L, Holland CH, Ibrahim MM, Turei D, Saez-Rodriguez J. Benchmark and integration of resources for the estimation of human transcription factor activities. Genome Res. 2019;29(8):1363–1375. doi:10.1101/gr.240663.118",
+      "doi": "10.1101/gr.240663.118",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1101/gr.240663.118",
+        "title": "Benchmark and integration of resources for the estimation of human transcription factor activities",
+        "journal": "Genome Research",
+        "year": 2019,
+        "volume": "29",
+        "issue": "8",
+        "page": "1363-1375",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Garcia-Alonso",
+            "given": "Luz"
+          },
+          {
+            "family": "Holland",
+            "given": "Christian H."
+          },
+          {
+            "family": "Ibrahim",
+            "given": "Mahmoud M."
+          },
+          {
+            "family": "Turei",
+            "given": "Denes"
+          },
+          {
+            "family": "Saez-Rodriguez",
+            "given": "Julio"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {
+          "has-preprint": [
+            {
+              "id-type": "doi",
+              "id": "10.1101/337915",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update_to": [],
+        "is_referenced_by_count": 1089,
+        "url": "https://doi.org/10.1101/gr.240663.118"
+      },
+      "pmid": "31340985",
+      "pmcid": "PMC6673718",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "31340985",
+        "doi": "10.1101/gr.240663.118",
+        "title": "Benchmark and integration of resources for the estimation of human transcription factor activities.",
+        "journal_iso": "Genome Res",
+        "journal_title": "Genome research",
+        "year": "2019",
+        "volume": "29",
+        "issue": "8",
+        "pages": "1363-1375",
+        "authors": [
+          {
+            "last": "Garcia-Alonso",
+            "initials": "L"
+          },
+          {
+            "last": "Holland",
+            "initials": "CH"
+          },
+          {
+            "last": "Ibrahim",
+            "initials": "MM"
+          },
+          {
+            "last": "Turei",
+            "initials": "D"
+          },
+          {
+            "last": "Saez-Rodriguez",
+            "initials": "J"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "comments_corrections": [
+          {
+            "ref_type": "ErratumIn",
+            "ref_source": "Genome Res. 2021 Apr;31(4):745. doi: 10.1101/gr.275408.121.",
+            "ref_pmid": "33795376"
+          }
+        ]
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 29,
+      "raw": "Schubert M, Klinger B, Klünemann M, Sieber A, Uhlitz F, Sauer S, et al. Perturbation-response genes reveal signaling footprints in cancer gene expression. Nat Commun. 2018;9(1):20. doi:10.1038/s41467-017-02391-6",
+      "doi": "10.1038/s41467-017-02391-6",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1038/s41467-017-02391-6",
+        "title": "Perturbation-response genes reveal signaling footprints in cancer gene expression",
+        "journal": "Nature Communications",
+        "year": 2018,
+        "volume": "9",
+        "issue": "1",
+        "page": "",
+        "article_number": "20",
+        "authors": [
+          {
+            "family": "Schubert",
+            "given": "Michael"
+          },
+          {
+            "family": "Klinger",
+            "given": "Bertram"
+          },
+          {
+            "family": "Klünemann",
+            "given": "Martina"
+          },
+          {
+            "family": "Sieber",
+            "given": "Anja"
+          },
+          {
+            "family": "Uhlitz",
+            "given": "Florian"
+          },
+          {
+            "family": "Sauer",
+            "given": "Sascha"
+          },
+          {
+            "family": "Garnett",
+            "given": "Mathew J."
+          },
+          {
+            "family": "Blüthgen",
+            "given": "Nils"
+          },
+          {
+            "family": "Saez-Rodriguez",
+            "given": "Julio"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {
+          "has-preprint": [
+            {
+              "id-type": "doi",
+              "id": "10.1101/065672",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update_to": [],
+        "is_referenced_by_count": 1059,
+        "url": "https://doi.org/10.1038/s41467-017-02391-6"
+      },
+      "pmid": "29295995",
+      "pmcid": "PMC5750219",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "29295995",
+        "doi": "10.1038/s41467-017-02391-6",
+        "title": "Perturbation-response genes reveal signaling footprints in cancer gene expression.",
+        "journal_iso": "Nat Commun",
+        "journal_title": "Nature communications",
+        "year": "2018",
+        "volume": "9",
+        "issue": "1",
+        "pages": "20",
+        "authors": [
+          {
+            "last": "Schubert",
+            "initials": "M"
+          },
+          {
+            "last": "Klinger",
+            "initials": "B"
+          },
+          {
+            "last": "Klünemann",
+            "initials": "M"
+          },
+          {
+            "last": "Sieber",
+            "initials": "A"
+          },
+          {
+            "last": "Uhlitz",
+            "initials": "F"
+          },
+          {
+            "last": "Sauer",
+            "initials": "S"
+          },
+          {
+            "last": "Garnett",
+            "initials": "MJ"
+          },
+          {
+            "last": "Blüthgen",
+            "initials": "N"
+          },
+          {
+            "last": "Saez-Rodriguez",
+            "initials": "J"
+          }
+        ],
+        "publication_types": [
+          "Evaluation Study",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 30,
+      "raw": "Badia-I-Mompel P, Vélez Santiago J, Braunger J, Geiss C, Dimitrov D, Müller-Dott S, et al. decoupleR: ensemble of computational methods to infer biological activities from omics data. Bioinform Adv. 2022;2(1):vbac016. doi:10.1093/bioadv/vbac016",
+      "doi": "10.1093/bioadv/vbac016",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1093/bioadv/vbac016",
+        "title": "decoupleR: ensemble of computational methods to infer biological activities from omics data",
+        "journal": "Bioinformatics Advances",
+        "year": 2022,
+        "volume": "2",
+        "issue": "1",
+        "page": "",
+        "article_number": "vbac016",
+        "authors": [
+          {
+            "family": "Badia-i-Mompel",
+            "given": "Pau"
+          },
+          {
+            "family": "Vélez Santiago",
+            "given": "Jesús"
+          },
+          {
+            "family": "Braunger",
+            "given": "Jana"
+          },
+          {
+            "family": "Geiss",
+            "given": "Celina"
+          },
+          {
+            "family": "Dimitrov",
+            "given": "Daniel"
+          },
+          {
+            "family": "Müller-Dott",
+            "given": "Sophia"
+          },
+          {
+            "family": "Taus",
+            "given": "Petr"
+          },
+          {
+            "family": "Dugourd",
+            "given": "Aurelien"
+          },
+          {
+            "family": "Holland",
+            "given": "Christian H"
+          },
+          {
+            "family": "Ramirez Flores",
+            "given": "Ricardo O"
+          },
+          {
+            "family": "Saez-Rodriguez",
+            "given": "Julio"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {
+          "has-preprint": [
+            {
+              "id-type": "doi",
+              "id": "10.1101/2021.11.04.467271",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update_to": [],
+        "is_referenced_by_count": 1098,
+        "url": "https://doi.org/10.1093/bioadv/vbac016"
+      },
+      "pmid": "36699385",
+      "pmcid": "PMC9710656",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "36699385",
+        "doi": "10.1093/bioadv/vbac016",
+        "title": "decoupleR: ensemble of computational methods to infer biological activities from omics data.",
+        "journal_iso": "Bioinform Adv",
+        "journal_title": "Bioinformatics advances",
+        "year": "2022",
+        "volume": "2",
+        "issue": "1",
+        "pages": "vbac016",
+        "authors": [
+          {
+            "last": "Badia-I-Mompel",
+            "initials": "P"
+          },
+          {
+            "last": "Vélez Santiago",
+            "initials": "J"
+          },
+          {
+            "last": "Braunger",
+            "initials": "J"
+          },
+          {
+            "last": "Geiss",
+            "initials": "C"
+          },
+          {
+            "last": "Dimitrov",
+            "initials": "D"
+          },
+          {
+            "last": "Müller-Dott",
+            "initials": "S"
+          },
+          {
+            "last": "Taus",
+            "initials": "P"
+          },
+          {
+            "last": "Dugourd",
+            "initials": "A"
+          },
+          {
+            "last": "Holland",
+            "initials": "CH"
+          },
+          {
+            "last": "Ramirez Flores",
+            "initials": "RO"
+          },
+          {
+            "last": "Saez-Rodriguez",
+            "initials": "J"
+          }
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 31,
+      "raw": "Langfelder P, Luo R, Oldham MC, Horvath S. Is my network module preserved and reproducible? PLoS Comput Biol. 2011;7(1):e1001057. doi:10.1371/journal.pcbi.1001057",
+      "doi": "10.1371/journal.pcbi.1001057",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1371/journal.pcbi.1001057",
+        "title": "Is My Network Module Preserved and Reproducible?",
+        "journal": "PLoS Computational Biology",
+        "year": 2011,
+        "volume": "7",
+        "issue": "1",
+        "page": "e1001057",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Langfelder",
+            "given": "Peter"
+          },
+          {
+            "family": "Luo",
+            "given": "Rui"
+          },
+          {
+            "family": "Oldham",
+            "given": "Michael C."
+          },
+          {
+            "family": "Horvath",
+            "given": "Steve"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 957,
+        "url": "https://doi.org/10.1371/journal.pcbi.1001057"
+      },
+      "pmid": "21283776",
+      "pmcid": "PMC3024255",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "21283776",
+        "doi": "10.1371/journal.pcbi.1001057",
+        "title": "Is my network module preserved and reproducible?",
+        "journal_iso": "PLoS Comput Biol",
+        "journal_title": "PLoS computational biology",
+        "year": "2011",
+        "volume": "7",
+        "issue": "1",
+        "pages": "e1001057",
+        "authors": [
+          {
+            "last": "Langfelder",
+            "initials": "P"
+          },
+          {
+            "last": "Luo",
+            "initials": "R"
+          },
+          {
+            "last": "Oldham",
+            "initials": "MC"
+          },
+          {
+            "last": "Horvath",
+            "initials": "S"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Validation Study"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 32,
+      "raw": "Becht E, Giraldo NA, Lacroix L, Buttard B, Elarouci N, Petitprez F, et al. Estimating the population abundance of tissue-infiltrating immune and stromal cell populations using gene expression. Genome Biol. 2016;17(1):218. doi:10.1186/s13059-016-1070-5",
+      "doi": "10.1186/s13059-016-1070-5",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1186/s13059-016-1070-5",
+        "title": "Estimating the population abundance of tissue-infiltrating immune and stromal cell populations using gene expression",
+        "journal": "Genome Biology",
+        "year": 2016,
+        "volume": "17",
+        "issue": "1",
+        "page": "",
+        "article_number": "218",
+        "authors": [
+          {
+            "family": "Becht",
+            "given": "Etienne"
+          },
+          {
+            "family": "Giraldo",
+            "given": "Nicolas A."
+          },
+          {
+            "family": "Lacroix",
+            "given": "Laetitia"
+          },
+          {
+            "family": "Buttard",
+            "given": "Bénédicte"
+          },
+          {
+            "family": "Elarouci",
+            "given": "Nabila"
+          },
+          {
+            "family": "Petitprez",
+            "given": "Florent"
+          },
+          {
+            "family": "Selves",
+            "given": "Janick"
+          },
+          {
+            "family": "Laurent-Puig",
+            "given": "Pierre"
+          },
+          {
+            "family": "Sautès-Fridman",
+            "given": "Catherine"
+          },
+          {
+            "family": "Fridman",
+            "given": "Wolf H."
+          },
+          {
+            "family": "de Reyniès",
+            "given": "Aurélien"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 2880,
+        "url": "https://doi.org/10.1186/s13059-016-1070-5"
+      },
+      "pmid": "27765066",
+      "pmcid": "PMC5073889",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "27765066",
+        "doi": "10.1186/s13059-016-1070-5",
+        "title": "Estimating the population abundance of tissue-infiltrating immune and stromal cell populations using gene expression.",
+        "journal_iso": "Genome Biol",
+        "journal_title": "Genome biology",
+        "year": "2016",
+        "volume": "17",
+        "issue": "1",
+        "pages": "218",
+        "authors": [
+          {
+            "last": "Becht",
+            "initials": "E"
+          },
+          {
+            "last": "Giraldo",
+            "initials": "NA"
+          },
+          {
+            "last": "Lacroix",
+            "initials": "L"
+          },
+          {
+            "last": "Buttard",
+            "initials": "B"
+          },
+          {
+            "last": "Elarouci",
+            "initials": "N"
+          },
+          {
+            "last": "Petitprez",
+            "initials": "F"
+          },
+          {
+            "last": "Selves",
+            "initials": "J"
+          },
+          {
+            "last": "Laurent-Puig",
+            "initials": "P"
+          },
+          {
+            "last": "Sautès-Fridman",
+            "initials": "C"
+          },
+          {
+            "last": "Fridman",
+            "initials": "WH"
+          },
+          {
+            "last": "de Reyniès",
+            "initials": "A"
+          }
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "comments_corrections": [
+          {
+            "ref_type": "ErratumIn",
+            "ref_source": "Genome Biol. 2016 Dec 1;17(1):249. doi: 10.1186/s13059-016-1113-y.",
+            "ref_pmid": "27908289"
+          }
+        ]
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 33,
+      "raw": "Aran D, Hu Z, Butte AJ. xCell: digitally portraying the tissue cellular heterogeneity landscape. Genome Biol. 2017;18(1):220. doi:10.1186/s13059-017-1349-1",
+      "doi": "10.1186/s13059-017-1349-1",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1186/s13059-017-1349-1",
+        "title": "xCell: digitally portraying the tissue cellular heterogeneity landscape",
+        "journal": "Genome Biology",
+        "year": 2017,
+        "volume": "18",
+        "issue": "1",
+        "page": "",
+        "article_number": "220",
+        "authors": [
+          {
+            "family": "Aran",
+            "given": "Dvir"
+          },
+          {
+            "family": "Hu",
+            "given": "Zicheng"
+          },
+          {
+            "family": "Butte",
+            "given": "Atul J."
+          }
+        ],
+        "type": "journal-article",
+        "relation": {
+          "has-preprint": [
+            {
+              "id-type": "doi",
+              "id": "10.1101/114165",
+              "asserted-by": "object"
+            }
+          ],
+          "has-review": [
+            {
+              "id-type": "doi",
+              "id": "10.3410/f.732121683.793554188",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update_to": [],
+        "is_referenced_by_count": 3788,
+        "url": "https://doi.org/10.1186/s13059-017-1349-1"
+      },
+      "pmid": "29141660",
+      "pmcid": "PMC5688663",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "29141660",
+        "doi": "10.1186/s13059-017-1349-1",
+        "title": "xCell: digitally portraying the tissue cellular heterogeneity landscape.",
+        "journal_iso": "Genome Biol",
+        "journal_title": "Genome biology",
+        "year": "2017",
+        "volume": "18",
+        "issue": "1",
+        "pages": "220",
+        "authors": [
+          {
+            "last": "Aran",
+            "initials": "D"
+          },
+          {
+            "last": "Hu",
+            "initials": "Z"
+          },
+          {
+            "last": "Butte",
+            "initials": "AJ"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 34,
+      "raw": "Racle J, de Jonge K, Baumgaertner P, Speiser DE, Gfeller D. Simultaneous enumeration of cancer and immune cell types from bulk tumor gene expression data. Elife. 2017;6:e26476. doi:10.7554/eLife.26476",
+      "doi": "10.7554/eLife.26476",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.7554/elife.26476",
+        "title": "Simultaneous enumeration of cancer and immune cell types from bulk tumor gene expression data",
+        "journal": "eLife",
+        "year": 2017,
+        "volume": "6",
+        "issue": "",
+        "page": "",
+        "article_number": "e26476",
+        "authors": [
+          {
+            "family": "Racle",
+            "given": "Julien"
+          },
+          {
+            "family": "de Jonge",
+            "given": "Kaat"
+          },
+          {
+            "family": "Baumgaertner",
+            "given": "Petra"
+          },
+          {
+            "family": "Speiser",
+            "given": "Daniel E"
+          },
+          {
+            "family": "Gfeller",
+            "given": "David"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {
+          "references": [
+            {
+              "id-type": "uri",
+              "id": "http://www.immport.org/immport-open/public/study/study/displayStudyDetail/SDY67",
+              "asserted-by": "subject"
+            },
+            {
+              "id-type": "uri",
+              "id": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE64655",
+              "asserted-by": "subject"
+            },
+            {
+              "id-type": "uri",
+              "id": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE60424",
+              "asserted-by": "subject"
+            },
+            {
+              "id-type": "uri",
+              "id": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51984",
+              "asserted-by": "subject"
+            },
+            {
+              "id-type": "uri",
+              "id": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE39582",
+              "asserted-by": "subject"
+            },
+            {
+              "id-type": "uri",
+              "id": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE72056",
+              "asserted-by": "subject"
+            }
+          ],
+          "is-supplemented-by": [
+            {
+              "id-type": "uri",
+              "id": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE93722",
+              "asserted-by": "subject"
+            }
+          ],
+          "has-preprint": [
+            {
+              "id-type": "doi",
+              "id": "10.1101/117788",
+              "asserted-by": "object"
+            }
+          ],
+          "has-review": [
+            {
+              "id-type": "doi",
+              "id": "10.7554/eLife.26476.048",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.7554/eLife.26476.049",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update_to": [],
+        "is_referenced_by_count": 1175,
+        "url": "https://doi.org/10.7554/elife.26476"
+      },
+      "pmid": "29130882",
+      "pmcid": "PMC5718706",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "29130882",
+        "doi": "10.7554/eLife.26476",
+        "title": "Simultaneous enumeration of cancer and immune cell types from bulk tumor gene expression data.",
+        "journal_iso": "Elife",
+        "journal_title": "eLife",
+        "year": "2017",
+        "volume": "6",
+        "issue": "",
+        "pages": "",
+        "authors": [
+          {
+            "last": "Racle",
+            "initials": "J"
+          },
+          {
+            "last": "de Jonge",
+            "initials": "K"
+          },
+          {
+            "last": "Baumgaertner",
+            "initials": "P"
+          },
+          {
+            "last": "Speiser",
+            "initials": "DE"
+          },
+          {
+            "last": "Gfeller",
+            "initials": "D"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Validation Study"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 35,
+      "raw": "Dimitrov D, Turei D, Garrido-Rodriguez M, Burmedi PL, Nagai JS, Boys C, et al. Comparison of methods and resources for cell-cell communication inference from single-cell RNA-Seq data. Nat Commun. 2022;13(1):3224. doi:10.1038/s41467-022-30755-0",
+      "doi": "10.1038/s41467-022-30755-0",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1038/s41467-022-30755-0",
+        "title": "Comparison of methods and resources for cell-cell communication inference from single-cell RNA-Seq data",
+        "journal": "Nature Communications",
+        "year": 2022,
+        "volume": "13",
+        "issue": "1",
+        "page": "",
+        "article_number": "3224",
+        "authors": [
+          {
+            "family": "Dimitrov",
+            "given": "Daniel"
+          },
+          {
+            "family": "Türei",
+            "given": "Dénes"
+          },
+          {
+            "family": "Garrido-Rodriguez",
+            "given": "Martin"
+          },
+          {
+            "family": "Burmedi",
+            "given": "Paul L."
+          },
+          {
+            "family": "Nagai",
+            "given": "James S."
+          },
+          {
+            "family": "Boys",
+            "given": "Charlotte"
+          },
+          {
+            "family": "Ramirez Flores",
+            "given": "Ricardo O."
+          },
+          {
+            "family": "Kim",
+            "given": "Hyojin"
+          },
+          {
+            "family": "Szalai",
+            "given": "Bence"
+          },
+          {
+            "family": "Costa",
+            "given": "Ivan G."
+          },
+          {
+            "family": "Valdeolivas",
+            "given": "Alberto"
+          },
+          {
+            "family": "Dugourd",
+            "given": "Aurélien"
+          },
+          {
+            "family": "Saez-Rodriguez",
+            "given": "Julio"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {
+          "has-preprint": [
+            {
+              "id-type": "doi",
+              "id": "10.1101/2021.05.21.445160",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.21203/rs.3.rs-634687/v1",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update_to": [],
+        "is_referenced_by_count": 622,
+        "url": "https://doi.org/10.1038/s41467-022-30755-0"
+      },
+      "pmid": "35680885",
+      "pmcid": "PMC9184522",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "35680885",
+        "doi": "10.1038/s41467-022-30755-0",
+        "title": "Comparison of methods and resources for cell-cell communication inference from single-cell RNA-Seq data.",
+        "journal_iso": "Nat Commun",
+        "journal_title": "Nature communications",
+        "year": "2022",
+        "volume": "13",
+        "issue": "1",
+        "pages": "3224",
+        "authors": [
+          {
+            "last": "Dimitrov",
+            "initials": "D"
+          },
+          {
+            "last": "Türei",
+            "initials": "D"
+          },
+          {
+            "last": "Garrido-Rodriguez",
+            "initials": "M"
+          },
+          {
+            "last": "Burmedi",
+            "initials": "PL"
+          },
+          {
+            "last": "Nagai",
+            "initials": "JS"
+          },
+          {
+            "last": "Boys",
+            "initials": "C"
+          },
+          {
+            "last": "Ramirez Flores",
+            "initials": "RO"
+          },
+          {
+            "last": "Kim",
+            "initials": "H"
+          },
+          {
+            "last": "Szalai",
+            "initials": "B"
+          },
+          {
+            "last": "Costa",
+            "initials": "IG"
+          },
+          {
+            "last": "Valdeolivas",
+            "initials": "A"
+          },
+          {
+            "last": "Dugourd",
+            "initials": "A"
+          },
+          {
+            "last": "Saez-Rodriguez",
+            "initials": "J"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 36,
+      "raw": "Jin S, Guerrero-Juarez CF, Zhang L, Chang I, Ramos R, Kuan CH, et al. Inference and analysis of cell-cell communication using CellChat. Nat Commun. 2021;12(1):1088. doi:10.1038/s41467-021-21246-9",
+      "doi": "10.1038/s41467-021-21246-9",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1038/s41467-021-21246-9",
+        "title": "Inference and analysis of cell-cell communication using CellChat",
+        "journal": "Nature Communications",
+        "year": 2021,
+        "volume": "12",
+        "issue": "1",
+        "page": "",
+        "article_number": "1088",
+        "authors": [
+          {
+            "family": "Jin",
+            "given": "Suoqin"
+          },
+          {
+            "family": "Guerrero-Juarez",
+            "given": "Christian F."
+          },
+          {
+            "family": "Zhang",
+            "given": "Lihua"
+          },
+          {
+            "family": "Chang",
+            "given": "Ivan"
+          },
+          {
+            "family": "Ramos",
+            "given": "Raul"
+          },
+          {
+            "family": "Kuan",
+            "given": "Chen-Hsiang"
+          },
+          {
+            "family": "Myung",
+            "given": "Peggy"
+          },
+          {
+            "family": "Plikus",
+            "given": "Maksim V."
+          },
+          {
+            "family": "Nie",
+            "given": "Qing"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {
+          "has-preprint": [
+            {
+              "id-type": "doi",
+              "id": "10.1101/2020.07.21.214387",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update_to": [],
+        "is_referenced_by_count": 7692,
+        "url": "https://doi.org/10.1038/s41467-021-21246-9"
+      },
+      "pmid": "33597522",
+      "pmcid": "PMC7889871",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "33597522",
+        "doi": "10.1038/s41467-021-21246-9",
+        "title": "Inference and analysis of cell-cell communication using CellChat.",
+        "journal_iso": "Nat Commun",
+        "journal_title": "Nature communications",
+        "year": "2021",
+        "volume": "12",
+        "issue": "1",
+        "pages": "1088",
+        "authors": [
+          {
+            "last": "Jin",
+            "initials": "S"
+          },
+          {
+            "last": "Guerrero-Juarez",
+            "initials": "CF"
+          },
+          {
+            "last": "Zhang",
+            "initials": "L"
+          },
+          {
+            "last": "Chang",
+            "initials": "I"
+          },
+          {
+            "last": "Ramos",
+            "initials": "R"
+          },
+          {
+            "last": "Kuan",
+            "initials": "CH"
+          },
+          {
+            "last": "Myung",
+            "initials": "P"
+          },
+          {
+            "last": "Plikus",
+            "initials": "MV"
+          },
+          {
+            "last": "Nie",
+            "initials": "Q"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, Non-P.H.S."
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 37,
+      "raw": "Dempster JM, Boyle I, Vazquez F, Root DE, Boehm JS, Hahn WC, et al. Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects. Genome Biol. 2021;22(1):343. doi:10.1186/s13059-021-02540-7",
+      "doi": "10.1186/s13059-021-02540-7",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1186/s13059-021-02540-7",
+        "title": "Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects",
+        "journal": "Genome Biology",
+        "year": 2021,
+        "volume": "22",
+        "issue": "1",
+        "page": "",
+        "article_number": "343",
+        "authors": [
+          {
+            "family": "Dempster",
+            "given": "Joshua M."
+          },
+          {
+            "family": "Boyle",
+            "given": "Isabella"
+          },
+          {
+            "family": "Vazquez",
+            "given": "Francisca"
+          },
+          {
+            "family": "Root",
+            "given": "David E."
+          },
+          {
+            "family": "Boehm",
+            "given": "Jesse S."
+          },
+          {
+            "family": "Hahn",
+            "given": "William C."
+          },
+          {
+            "family": "Tsherniak",
+            "given": "Aviad"
+          },
+          {
+            "family": "McFarland",
+            "given": "James M."
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 360,
+        "url": "https://doi.org/10.1186/s13059-021-02540-7"
+      },
+      "pmid": "34930405",
+      "pmcid": "PMC8686573",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "34930405",
+        "doi": "10.1186/s13059-021-02540-7",
+        "title": "Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.",
+        "journal_iso": "Genome Biol",
+        "journal_title": "Genome biology",
+        "year": "2021",
+        "volume": "22",
+        "issue": "1",
+        "pages": "343",
+        "authors": [
+          {
+            "last": "Dempster",
+            "initials": "JM"
+          },
+          {
+            "last": "Boyle",
+            "initials": "I"
+          },
+          {
+            "last": "Vazquez",
+            "initials": "F"
+          },
+          {
+            "last": "Root",
+            "initials": "DE"
+          },
+          {
+            "last": "Boehm",
+            "initials": "JS"
+          },
+          {
+            "last": "Hahn",
+            "initials": "WC"
+          },
+          {
+            "last": "Tsherniak",
+            "initials": "A"
+          },
+          {
+            "last": "McFarland",
+            "initials": "JM"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 38,
+      "raw": "Iorio F, Knijnenburg TA, Vis DJ, Bignell GR, Menden MP, Schubert M, et al. A landscape of pharmacogenomic interactions in cancer. Cell. 2016;166(3):740–754. doi:10.1016/j.cell.2016.06.017",
+      "doi": "10.1016/j.cell.2016.06.017",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1016/j.cell.2016.06.017",
+        "title": "A Landscape of Pharmacogenomic Interactions in Cancer",
+        "journal": "Cell",
+        "year": 2016,
+        "volume": "166",
+        "issue": "3",
+        "page": "740-754",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Iorio",
+            "given": "Francesco"
+          },
+          {
+            "family": "Knijnenburg",
+            "given": "Theo A."
+          },
+          {
+            "family": "Vis",
+            "given": "Daniel J."
+          },
+          {
+            "family": "Bignell",
+            "given": "Graham R."
+          },
+          {
+            "family": "Menden",
+            "given": "Michael P."
+          },
+          {
+            "family": "Schubert",
+            "given": "Michael"
+          },
+          {
+            "family": "Aben",
+            "given": "Nanne"
+          },
+          {
+            "family": "Gonçalves",
+            "given": "Emanuel"
+          },
+          {
+            "family": "Barthorpe",
+            "given": "Syd"
+          },
+          {
+            "family": "Lightfoot",
+            "given": "Howard"
+          },
+          {
+            "family": "Cokelaer",
+            "given": "Thomas"
+          },
+          {
+            "family": "Greninger",
+            "given": "Patricia"
+          },
+          {
+            "family": "van Dyk",
+            "given": "Ewald"
+          },
+          {
+            "family": "Chang",
+            "given": "Han"
+          },
+          {
+            "family": "de Silva",
+            "given": "Heshani"
+          },
+          {
+            "family": "Heyn",
+            "given": "Holger"
+          },
+          {
+            "family": "Deng",
+            "given": "Xianming"
+          },
+          {
+            "family": "Egan",
+            "given": "Regina K."
+          },
+          {
+            "family": "Liu",
+            "given": "Qingsong"
+          },
+          {
+            "family": "Mironenko",
+            "given": "Tatiana"
+          },
+          {
+            "family": "Mitropoulos",
+            "given": "Xeni"
+          },
+          {
+            "family": "Richardson",
+            "given": "Laura"
+          },
+          {
+            "family": "Wang",
+            "given": "Jinhua"
+          },
+          {
+            "family": "Zhang",
+            "given": "Tinghu"
+          },
+          {
+            "family": "Moran",
+            "given": "Sebastian"
+          },
+          {
+            "family": "Sayols",
+            "given": "Sergi"
+          },
+          {
+            "family": "Soleimani",
+            "given": "Maryam"
+          },
+          {
+            "family": "Tamborero",
+            "given": "David"
+          },
+          {
+            "family": "Lopez-Bigas",
+            "given": "Nuria"
+          },
+          {
+            "family": "Ross-Macdonald",
+            "given": "Petra"
+          },
+          {
+            "family": "Esteller",
+            "given": "Manel"
+          },
+          {
+            "family": "Gray",
+            "given": "Nathanael S."
+          },
+          {
+            "family": "Haber",
+            "given": "Daniel A."
+          },
+          {
+            "family": "Stratton",
+            "given": "Michael R."
+          },
+          {
+            "family": "Benes",
+            "given": "Cyril H."
+          },
+          {
+            "family": "Wessels",
+            "given": "Lodewyk F.A."
+          },
+          {
+            "family": "Saez-Rodriguez",
+            "given": "Julio"
+          },
+          {
+            "family": "McDermott",
+            "given": "Ultan"
+          },
+          {
+            "family": "Garnett",
+            "given": "Mathew J."
+          }
+        ],
+        "type": "journal-article",
+        "relation": {
+          "has-review": [
+            {
+              "id-type": "doi",
+              "id": "10.3410/f.726489612.793543530",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.3410/f.726489612.793522435",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.3410/f.726489612.793528154",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update_to": [],
+        "is_referenced_by_count": 1945,
+        "url": "https://doi.org/10.1016/j.cell.2016.06.017"
+      },
+      "pmid": "27397505",
+      "pmcid": "PMC4967469",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "27397505",
+        "doi": "10.1016/j.cell.2016.06.017",
+        "title": "A Landscape of Pharmacogenomic Interactions in Cancer.",
+        "journal_iso": "Cell",
+        "journal_title": "Cell",
+        "year": "2016",
+        "volume": "166",
+        "issue": "3",
+        "pages": "740-754",
+        "authors": [
+          {
+            "last": "Iorio",
+            "initials": "F"
+          },
+          {
+            "last": "Knijnenburg",
+            "initials": "TA"
+          },
+          {
+            "last": "Vis",
+            "initials": "DJ"
+          },
+          {
+            "last": "Bignell",
+            "initials": "GR"
+          },
+          {
+            "last": "Menden",
+            "initials": "MP"
+          },
+          {
+            "last": "Schubert",
+            "initials": "M"
+          },
+          {
+            "last": "Aben",
+            "initials": "N"
+          },
+          {
+            "last": "Gonçalves",
+            "initials": "E"
+          },
+          {
+            "last": "Barthorpe",
+            "initials": "S"
+          },
+          {
+            "last": "Lightfoot",
+            "initials": "H"
+          },
+          {
+            "last": "Cokelaer",
+            "initials": "T"
+          },
+          {
+            "last": "Greninger",
+            "initials": "P"
+          },
+          {
+            "last": "van Dyk",
+            "initials": "E"
+          },
+          {
+            "last": "Chang",
+            "initials": "H"
+          },
+          {
+            "last": "de Silva",
+            "initials": "H"
+          },
+          {
+            "last": "Heyn",
+            "initials": "H"
+          },
+          {
+            "last": "Deng",
+            "initials": "X"
+          },
+          {
+            "last": "Egan",
+            "initials": "RK"
+          },
+          {
+            "last": "Liu",
+            "initials": "Q"
+          },
+          {
+            "last": "Mironenko",
+            "initials": "T"
+          },
+          {
+            "last": "Mitropoulos",
+            "initials": "X"
+          },
+          {
+            "last": "Richardson",
+            "initials": "L"
+          },
+          {
+            "last": "Wang",
+            "initials": "J"
+          },
+          {
+            "last": "Zhang",
+            "initials": "T"
+          },
+          {
+            "last": "Moran",
+            "initials": "S"
+          },
+          {
+            "last": "Sayols",
+            "initials": "S"
+          },
+          {
+            "last": "Soleimani",
+            "initials": "M"
+          },
+          {
+            "last": "Tamborero",
+            "initials": "D"
+          },
+          {
+            "last": "Lopez-Bigas",
+            "initials": "N"
+          },
+          {
+            "last": "Ross-Macdonald",
+            "initials": "P"
+          },
+          {
+            "last": "Esteller",
+            "initials": "M"
+          },
+          {
+            "last": "Gray",
+            "initials": "NS"
+          },
+          {
+            "last": "Haber",
+            "initials": "DA"
+          },
+          {
+            "last": "Stratton",
+            "initials": "MR"
+          },
+          {
+            "last": "Benes",
+            "initials": "CH"
+          },
+          {
+            "last": "Wessels",
+            "initials": "LFA"
+          },
+          {
+            "last": "Saez-Rodriguez",
+            "initials": "J"
+          },
+          {
+            "last": "McDermott",
+            "initials": "U"
+          },
+          {
+            "last": "Garnett",
+            "initials": "MJ"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "comments_corrections": [
+          {
+            "ref_type": "CommentIn",
+            "ref_source": "Cell. 2016 Jul 28;166(3):536-537. doi: 10.1016/j.cell.2016.07.010.",
+            "ref_pmid": "27471963"
+          }
+        ]
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 39,
+      "raw": "Corsello SM, Nagari RT, Spangler RD, Rossen J, Kocak M, Bryan JG, et al. Discovering the anti-cancer potential of non-oncology drugs by systematic viability profiling. Nat Cancer. 2020;1(2):235–248. doi:10.1038/s43018-019-0018-6",
+      "doi": "10.1038/s43018-019-0018-6",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1038/s43018-019-0018-6",
+        "title": "Discovering the anticancer potential of non-oncology drugs by systematic viability profiling",
+        "journal": "Nature Cancer",
+        "year": 2020,
+        "volume": "1",
+        "issue": "2",
+        "page": "235-248",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Corsello",
+            "given": "Steven M."
+          },
+          {
+            "family": "Nagari",
+            "given": "Rohith T."
+          },
+          {
+            "family": "Spangler",
+            "given": "Ryan D."
+          },
+          {
+            "family": "Rossen",
+            "given": "Jordan"
+          },
+          {
+            "family": "Kocak",
+            "given": "Mustafa"
+          },
+          {
+            "family": "Bryan",
+            "given": "Jordan G."
+          },
+          {
+            "family": "Humeidi",
+            "given": "Ranad"
+          },
+          {
+            "family": "Peck",
+            "given": "David"
+          },
+          {
+            "family": "Wu",
+            "given": "Xiaoyun"
+          },
+          {
+            "family": "Tang",
+            "given": "Andrew A."
+          },
+          {
+            "family": "Wang",
+            "given": "Vickie M."
+          },
+          {
+            "family": "Bender",
+            "given": "Samantha A."
+          },
+          {
+            "family": "Lemire",
+            "given": "Evan"
+          },
+          {
+            "family": "Narayan",
+            "given": "Rajiv"
+          },
+          {
+            "family": "Montgomery",
+            "given": "Philip"
+          },
+          {
+            "family": "Ben-David",
+            "given": "Uri"
+          },
+          {
+            "family": "Garvie",
+            "given": "Colin W."
+          },
+          {
+            "family": "Chen",
+            "given": "Yejia"
+          },
+          {
+            "family": "Rees",
+            "given": "Matthew G."
+          },
+          {
+            "family": "Lyons",
+            "given": "Nicholas J."
+          },
+          {
+            "family": "McFarland",
+            "given": "James M."
+          },
+          {
+            "family": "Wong",
+            "given": "Bang T."
+          },
+          {
+            "family": "Wang",
+            "given": "Li"
+          },
+          {
+            "family": "Dumont",
+            "given": "Nancy"
+          },
+          {
+            "family": "O’Hearn",
+            "given": "Patrick J."
+          },
+          {
+            "family": "Stefan",
+            "given": "Eric"
+          },
+          {
+            "family": "Doench",
+            "given": "John G."
+          },
+          {
+            "family": "Harrington",
+            "given": "Caitlin N."
+          },
+          {
+            "family": "Greulich",
+            "given": "Heidi"
+          },
+          {
+            "family": "Meyerson",
+            "given": "Matthew"
+          },
+          {
+            "family": "Vazquez",
+            "given": "Francisca"
+          },
+          {
+            "family": "Subramanian",
+            "given": "Aravind"
+          },
+          {
+            "family": "Roth",
+            "given": "Jennifer A."
+          },
+          {
+            "family": "Bittker",
+            "given": "Joshua A."
+          },
+          {
+            "family": "Boehm",
+            "given": "Jesse S."
+          },
+          {
+            "family": "Mader",
+            "given": "Christopher C."
+          },
+          {
+            "family": "Tsherniak",
+            "given": "Aviad"
+          },
+          {
+            "family": "Golub",
+            "given": "Todd R."
+          }
+        ],
+        "type": "journal-article",
+        "relation": {
+          "has-preprint": [
+            {
+              "id-type": "doi",
+              "id": "10.1101/730119",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update_to": [],
+        "is_referenced_by_count": 795,
+        "url": "https://doi.org/10.1038/s43018-019-0018-6"
+      },
+      "pmid": "32613204",
+      "pmcid": "PMC7328899",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "32613204",
+        "doi": "10.1038/s43018-019-0018-6",
+        "title": "Discovering the anti-cancer potential of non-oncology drugs by systematic viability profiling.",
+        "journal_iso": "Nat Cancer",
+        "journal_title": "Nature cancer",
+        "year": "2020",
+        "volume": "1",
+        "issue": "2",
+        "pages": "235-248",
+        "authors": [
+          {
+            "last": "Corsello",
+            "initials": "SM"
+          },
+          {
+            "last": "Nagari",
+            "initials": "RT"
+          },
+          {
+            "last": "Spangler",
+            "initials": "RD"
+          },
+          {
+            "last": "Rossen",
+            "initials": "J"
+          },
+          {
+            "last": "Kocak",
+            "initials": "M"
+          },
+          {
+            "last": "Bryan",
+            "initials": "JG"
+          },
+          {
+            "last": "Humeidi",
+            "initials": "R"
+          },
+          {
+            "last": "Peck",
+            "initials": "D"
+          },
+          {
+            "last": "Wu",
+            "initials": "X"
+          },
+          {
+            "last": "Tang",
+            "initials": "AA"
+          },
+          {
+            "last": "Wang",
+            "initials": "VM"
+          },
+          {
+            "last": "Bender",
+            "initials": "SA"
+          },
+          {
+            "last": "Lemire",
+            "initials": "E"
+          },
+          {
+            "last": "Narayan",
+            "initials": "R"
+          },
+          {
+            "last": "Montgomery",
+            "initials": "P"
+          },
+          {
+            "last": "Ben-David",
+            "initials": "U"
+          },
+          {
+            "last": "Garvie",
+            "initials": "CW"
+          },
+          {
+            "last": "Chen",
+            "initials": "Y"
+          },
+          {
+            "last": "Rees",
+            "initials": "MG"
+          },
+          {
+            "last": "Lyons",
+            "initials": "NJ"
+          },
+          {
+            "last": "McFarland",
+            "initials": "JM"
+          },
+          {
+            "last": "Wong",
+            "initials": "BT"
+          },
+          {
+            "last": "Wang",
+            "initials": "L"
+          },
+          {
+            "last": "Dumont",
+            "initials": "N"
+          },
+          {
+            "last": "O'Hearn",
+            "initials": "PJ"
+          },
+          {
+            "last": "Stefan",
+            "initials": "E"
+          },
+          {
+            "last": "Doench",
+            "initials": "JG"
+          },
+          {
+            "last": "Harrington",
+            "initials": "CN"
+          },
+          {
+            "last": "Greulich",
+            "initials": "H"
+          },
+          {
+            "last": "Meyerson",
+            "initials": "M"
+          },
+          {
+            "last": "Vazquez",
+            "initials": "F"
+          },
+          {
+            "last": "Subramanian",
+            "initials": "A"
+          },
+          {
+            "last": "Roth",
+            "initials": "JA"
+          },
+          {
+            "last": "Bittker",
+            "initials": "JA"
+          },
+          {
+            "last": "Boehm",
+            "initials": "JS"
+          },
+          {
+            "last": "Mader",
+            "initials": "CC"
+          },
+          {
+            "last": "Tsherniak",
+            "initials": "A"
+          },
+          {
+            "last": "Golub",
+            "initials": "TR"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "comments_corrections": [
+          {
+            "ref_type": "CommentIn",
+            "ref_source": "Nat Cancer. 2020 Feb;1(2):153-155. doi: 10.1038/s43018-020-0024-8.",
+            "ref_pmid": "35122006"
+          }
+        ]
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 40,
+      "raw": "Ritchie ME, Phipson B, Wu D, Hu Y, Law CW, Shi W, et al. limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic Acids Res. 2015;43(7):e47. doi:10.1093/nar/gkv007",
+      "doi": "10.1093/nar/gkv007",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1093/nar/gkv007",
+        "title": "limma powers differential expression analyses for RNA-sequencing and microarray studies",
+        "journal": "Nucleic Acids Research",
+        "year": 2015,
+        "volume": "43",
+        "issue": "7",
+        "page": "e47-e47",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Ritchie",
+            "given": "Matthew E."
+          },
+          {
+            "family": "Phipson",
+            "given": "Belinda"
+          },
+          {
+            "family": "Wu",
+            "given": "Di"
+          },
+          {
+            "family": "Hu",
+            "given": "Yifang"
+          },
+          {
+            "family": "Law",
+            "given": "Charity W."
+          },
+          {
+            "family": "Shi",
+            "given": "Wei"
+          },
+          {
+            "family": "Smyth",
+            "given": "Gordon K."
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 37334,
+        "url": "https://doi.org/10.1093/nar/gkv007"
+      },
+      "pmid": "25605792",
+      "pmcid": "PMC4402510",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "25605792",
+        "doi": "10.1093/nar/gkv007",
+        "title": "limma powers differential expression analyses for RNA-sequencing and microarray studies.",
+        "journal_iso": "Nucleic Acids Res",
+        "journal_title": "Nucleic acids research",
+        "year": "2015",
+        "volume": "43",
+        "issue": "7",
+        "pages": "e47",
+        "authors": [
+          {
+            "last": "Ritchie",
+            "initials": "ME"
+          },
+          {
+            "last": "Phipson",
+            "initials": "B"
+          },
+          {
+            "last": "Wu",
+            "initials": "D"
+          },
+          {
+            "last": "Hu",
+            "initials": "Y"
+          },
+          {
+            "last": "Law",
+            "initials": "CW"
+          },
+          {
+            "last": "Shi",
+            "initials": "W"
+          },
+          {
+            "last": "Smyth",
+            "initials": "GK"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 41,
+      "raw": "Subramanian A, Narayan R, Corsello SM, Peck DD, Natoli TE, Lu X, et al. A next generation Connectivity Map: L1000 platform and the first 1,000,000 profiles. Cell. 2017;171(6):1437–1452.e17. doi:10.1016/j.cell.2017.10.049",
+      "doi": "10.1016/j.cell.2017.10.049",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1016/j.cell.2017.10.049",
+        "title": "A Next Generation Connectivity Map: L1000 Platform and the First 1,000,000 Profiles",
+        "journal": "Cell",
+        "year": 2017,
+        "volume": "171",
+        "issue": "6",
+        "page": "1437-1452.e17",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Subramanian",
+            "given": "Aravind"
+          },
+          {
+            "family": "Narayan",
+            "given": "Rajiv"
+          },
+          {
+            "family": "Corsello",
+            "given": "Steven M."
+          },
+          {
+            "family": "Peck",
+            "given": "David D."
+          },
+          {
+            "family": "Natoli",
+            "given": "Ted E."
+          },
+          {
+            "family": "Lu",
+            "given": "Xiaodong"
+          },
+          {
+            "family": "Gould",
+            "given": "Joshua"
+          },
+          {
+            "family": "Davis",
+            "given": "John F."
+          },
+          {
+            "family": "Tubelli",
+            "given": "Andrew A."
+          },
+          {
+            "family": "Asiedu",
+            "given": "Jacob K."
+          },
+          {
+            "family": "Lahr",
+            "given": "David L."
+          },
+          {
+            "family": "Hirschman",
+            "given": "Jodi E."
+          },
+          {
+            "family": "Liu",
+            "given": "Zihan"
+          },
+          {
+            "family": "Donahue",
+            "given": "Melanie"
+          },
+          {
+            "family": "Julian",
+            "given": "Bina"
+          },
+          {
+            "family": "Khan",
+            "given": "Mariya"
+          },
+          {
+            "family": "Wadden",
+            "given": "David"
+          },
+          {
+            "family": "Smith",
+            "given": "Ian C."
+          },
+          {
+            "family": "Lam",
+            "given": "Daniel"
+          },
+          {
+            "family": "Liberzon",
+            "given": "Arthur"
+          },
+          {
+            "family": "Toder",
+            "given": "Courtney"
+          },
+          {
+            "family": "Bagul",
+            "given": "Mukta"
+          },
+          {
+            "family": "Orzechowski",
+            "given": "Marek"
+          },
+          {
+            "family": "Enache",
+            "given": "Oana M."
+          },
+          {
+            "family": "Piccioni",
+            "given": "Federica"
+          },
+          {
+            "family": "Johnson",
+            "given": "Sarah A."
+          },
+          {
+            "family": "Lyons",
+            "given": "Nicholas J."
+          },
+          {
+            "family": "Berger",
+            "given": "Alice H."
+          },
+          {
+            "family": "Shamji",
+            "given": "Alykhan F."
+          },
+          {
+            "family": "Brooks",
+            "given": "Angela N."
+          },
+          {
+            "family": "Vrcic",
+            "given": "Anita"
+          },
+          {
+            "family": "Flynn",
+            "given": "Corey"
+          },
+          {
+            "family": "Rosains",
+            "given": "Jacqueline"
+          },
+          {
+            "family": "Takeda",
+            "given": "David Y."
+          },
+          {
+            "family": "Hu",
+            "given": "Roger"
+          },
+          {
+            "family": "Davison",
+            "given": "Desiree"
+          },
+          {
+            "family": "Lamb",
+            "given": "Justin"
+          },
+          {
+            "family": "Ardlie",
+            "given": "Kristin"
+          },
+          {
+            "family": "Hogstrom",
+            "given": "Larson"
+          },
+          {
+            "family": "Greenside",
+            "given": "Peyton"
+          },
+          {
+            "family": "Gray",
+            "given": "Nathanael S."
+          },
+          {
+            "family": "Clemons",
+            "given": "Paul A."
+          },
+          {
+            "family": "Silver",
+            "given": "Serena"
+          },
+          {
+            "family": "Wu",
+            "given": "Xiaoyun"
+          },
+          {
+            "family": "Zhao",
+            "given": "Wen-Ning"
+          },
+          {
+            "family": "Read-Button",
+            "given": "Willis"
+          },
+          {
+            "family": "Wu",
+            "given": "Xiaohua"
+          },
+          {
+            "family": "Haggarty",
+            "given": "Stephen J."
+          },
+          {
+            "family": "Ronco",
+            "given": "Lucienne V."
+          },
+          {
+            "family": "Boehm",
+            "given": "Jesse S."
+          },
+          {
+            "family": "Schreiber",
+            "given": "Stuart L."
+          },
+          {
+            "family": "Doench",
+            "given": "John G."
+          },
+          {
+            "family": "Bittker",
+            "given": "Joshua A."
+          },
+          {
+            "family": "Root",
+            "given": "David E."
+          },
+          {
+            "family": "Wong",
+            "given": "Bang"
+          },
+          {
+            "family": "Golub",
+            "given": "Todd R."
+          }
+        ],
+        "type": "journal-article",
+        "relation": {
+          "has-review": [
+            {
+              "id-type": "doi",
+              "id": "10.3410/f.732194331.793551430",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.3410/f.732194331.793540340",
+              "asserted-by": "object"
+            },
+            {
+              "id-type": "doi",
+              "id": "10.3410/f.732194331.793585095",
+              "asserted-by": "object"
+            }
+          ],
+          "has-preprint": [
+            {
+              "id-type": "doi",
+              "id": "10.1101/136168",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "update_to": [],
+        "is_referenced_by_count": 3269,
+        "url": "https://doi.org/10.1016/j.cell.2017.10.049"
+      },
+      "pmid": "29195078",
+      "pmcid": "PMC5990023",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "29195078",
+        "doi": "10.1016/j.cell.2017.10.049",
+        "title": "A Next Generation Connectivity Map: L1000 Platform and the First 1,000,000 Profiles.",
+        "journal_iso": "Cell",
+        "journal_title": "Cell",
+        "year": "2017",
+        "volume": "171",
+        "issue": "6",
+        "pages": "1437-1452.e17",
+        "authors": [
+          {
+            "last": "Subramanian",
+            "initials": "A"
+          },
+          {
+            "last": "Narayan",
+            "initials": "R"
+          },
+          {
+            "last": "Corsello",
+            "initials": "SM"
+          },
+          {
+            "last": "Peck",
+            "initials": "DD"
+          },
+          {
+            "last": "Natoli",
+            "initials": "TE"
+          },
+          {
+            "last": "Lu",
+            "initials": "X"
+          },
+          {
+            "last": "Gould",
+            "initials": "J"
+          },
+          {
+            "last": "Davis",
+            "initials": "JF"
+          },
+          {
+            "last": "Tubelli",
+            "initials": "AA"
+          },
+          {
+            "last": "Asiedu",
+            "initials": "JK"
+          },
+          {
+            "last": "Lahr",
+            "initials": "DL"
+          },
+          {
+            "last": "Hirschman",
+            "initials": "JE"
+          },
+          {
+            "last": "Liu",
+            "initials": "Z"
+          },
+          {
+            "last": "Donahue",
+            "initials": "M"
+          },
+          {
+            "last": "Julian",
+            "initials": "B"
+          },
+          {
+            "last": "Khan",
+            "initials": "M"
+          },
+          {
+            "last": "Wadden",
+            "initials": "D"
+          },
+          {
+            "last": "Smith",
+            "initials": "IC"
+          },
+          {
+            "last": "Lam",
+            "initials": "D"
+          },
+          {
+            "last": "Liberzon",
+            "initials": "A"
+          },
+          {
+            "last": "Toder",
+            "initials": "C"
+          },
+          {
+            "last": "Bagul",
+            "initials": "M"
+          },
+          {
+            "last": "Orzechowski",
+            "initials": "M"
+          },
+          {
+            "last": "Enache",
+            "initials": "OM"
+          },
+          {
+            "last": "Piccioni",
+            "initials": "F"
+          },
+          {
+            "last": "Johnson",
+            "initials": "SA"
+          },
+          {
+            "last": "Lyons",
+            "initials": "NJ"
+          },
+          {
+            "last": "Berger",
+            "initials": "AH"
+          },
+          {
+            "last": "Shamji",
+            "initials": "AF"
+          },
+          {
+            "last": "Brooks",
+            "initials": "AN"
+          },
+          {
+            "last": "Vrcic",
+            "initials": "A"
+          },
+          {
+            "last": "Flynn",
+            "initials": "C"
+          },
+          {
+            "last": "Rosains",
+            "initials": "J"
+          },
+          {
+            "last": "Takeda",
+            "initials": "DY"
+          },
+          {
+            "last": "Hu",
+            "initials": "R"
+          },
+          {
+            "last": "Davison",
+            "initials": "D"
+          },
+          {
+            "last": "Lamb",
+            "initials": "J"
+          },
+          {
+            "last": "Ardlie",
+            "initials": "K"
+          },
+          {
+            "last": "Hogstrom",
+            "initials": "L"
+          },
+          {
+            "last": "Greenside",
+            "initials": "P"
+          },
+          {
+            "last": "Gray",
+            "initials": "NS"
+          },
+          {
+            "last": "Clemons",
+            "initials": "PA"
+          },
+          {
+            "last": "Silver",
+            "initials": "S"
+          },
+          {
+            "last": "Wu",
+            "initials": "X"
+          },
+          {
+            "last": "Zhao",
+            "initials": "WN"
+          },
+          {
+            "last": "Read-Button",
+            "initials": "W"
+          },
+          {
+            "last": "Wu",
+            "initials": "X"
+          },
+          {
+            "last": "Haggarty",
+            "initials": "SJ"
+          },
+          {
+            "last": "Ronco",
+            "initials": "LV"
+          },
+          {
+            "last": "Boehm",
+            "initials": "JS"
+          },
+          {
+            "last": "Schreiber",
+            "initials": "SL"
+          },
+          {
+            "last": "Doench",
+            "initials": "JG"
+          },
+          {
+            "last": "Bittker",
+            "initials": "JA"
+          },
+          {
+            "last": "Root",
+            "initials": "DE"
+          },
+          {
+            "last": "Wong",
+            "initials": "B"
+          },
+          {
+            "last": "Golub",
+            "initials": "TR"
+          }
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 42,
+      "raw": "Grambsch PM, Therneau TM. Proportional hazards tests and diagnostics based on weighted residuals. Biometrika. 1994;81(3):515–526. doi:10.1093/biomet/81.3.515",
+      "doi": "10.1093/biomet/81.3.515",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1093/biomet/81.3.515",
+        "title": "Proportional hazards tests and diagnostics based on weighted residuals",
+        "journal": "Biometrika",
+        "year": 1994,
+        "volume": "81",
+        "issue": "3",
+        "page": "515-526",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "GRAMBSCH",
+            "given": "PATRICIA M."
+          },
+          {
+            "family": "THERNEAU",
+            "given": "TERRY M."
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 4833,
+        "url": "https://doi.org/10.1093/biomet/81.3.515"
+      },
+      "pmid": "",
+      "pmcid": "",
+      "pubmed_found": false,
+      "pubmed": {},
+      "retraction_flags": []
+    },
+    {
+      "number": 43,
+      "raw": "Aryee MJ, Jaffe AE, Corrada-Bravo H, Ladd-Acosta C, Feinberg AP, Hansen KD, et al. Minfi: a flexible and comprehensive Bioconductor package for the analysis of Infinium DNA methylation microarrays. Bioinformatics. 2014;30(10):1363–1369. doi:10.1093/bioinformatics/btu049",
+      "doi": "10.1093/bioinformatics/btu049",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1093/bioinformatics/btu049",
+        "title": "Minfi: a flexible and comprehensive Bioconductor package for the analysis of Infinium DNA methylation microarrays",
+        "journal": "Bioinformatics",
+        "year": 2014,
+        "volume": "30",
+        "issue": "10",
+        "page": "1363-1369",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Aryee",
+            "given": "Martin J."
+          },
+          {
+            "family": "Jaffe",
+            "given": "Andrew E."
+          },
+          {
+            "family": "Corrada-Bravo",
+            "given": "Hector"
+          },
+          {
+            "family": "Ladd-Acosta",
+            "given": "Christine"
+          },
+          {
+            "family": "Feinberg",
+            "given": "Andrew P."
+          },
+          {
+            "family": "Hansen",
+            "given": "Kasper D."
+          },
+          {
+            "family": "Irizarry",
+            "given": "Rafael A."
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 4089,
+        "url": "https://doi.org/10.1093/bioinformatics/btu049"
+      },
+      "pmid": "24478339",
+      "pmcid": "PMC4016708",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "24478339",
+        "doi": "10.1093/bioinformatics/btu049",
+        "title": "Minfi: a flexible and comprehensive Bioconductor package for the analysis of Infinium DNA methylation microarrays.",
+        "journal_iso": "Bioinformatics",
+        "journal_title": "Bioinformatics (Oxford, England)",
+        "year": "2014",
+        "volume": "30",
+        "issue": "10",
+        "pages": "1363-9",
+        "authors": [
+          {
+            "last": "Aryee",
+            "initials": "MJ"
+          },
+          {
+            "last": "Jaffe",
+            "initials": "AE"
+          },
+          {
+            "last": "Corrada-Bravo",
+            "initials": "H"
+          },
+          {
+            "last": "Ladd-Acosta",
+            "initials": "C"
+          },
+          {
+            "last": "Feinberg",
+            "initials": "AP"
+          },
+          {
+            "last": "Hansen",
+            "initials": "KD"
+          },
+          {
+            "last": "Irizarry",
+            "initials": "RA"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 44,
+      "raw": "Liberzon A, Birger C, Thorvaldsdottir H, Ghandi M, Mesirov JP, Tamayo P. The Molecular Signatures Database (MSigDB) hallmark gene set collection. Cell Syst. 2015;1(6):417–425. doi:10.1016/j.cels.2015.12.004",
+      "doi": "10.1016/j.cels.2015.12.004",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1016/j.cels.2015.12.004",
+        "title": "The Molecular Signatures Database Hallmark Gene Set Collection",
+        "journal": "Cell Systems",
+        "year": 2015,
+        "volume": "1",
+        "issue": "6",
+        "page": "417-425",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Liberzon",
+            "given": "Arthur"
+          },
+          {
+            "family": "Birger",
+            "given": "Chet"
+          },
+          {
+            "family": "Thorvaldsdóttir",
+            "given": "Helga"
+          },
+          {
+            "family": "Ghandi",
+            "given": "Mahmoud"
+          },
+          {
+            "family": "Mesirov",
+            "given": "Jill P."
+          },
+          {
+            "family": "Tamayo",
+            "given": "Pablo"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 13323,
+        "url": "https://doi.org/10.1016/j.cels.2015.12.004"
+      },
+      "pmid": "26771021",
+      "pmcid": "PMC4707969",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "26771021",
+        "doi": "10.1016/j.cels.2015.12.004",
+        "title": "The Molecular Signatures Database (MSigDB) hallmark gene set collection.",
+        "journal_iso": "Cell Syst",
+        "journal_title": "Cell systems",
+        "year": "2015",
+        "volume": "1",
+        "issue": "6",
+        "pages": "417-425",
+        "authors": [
+          {
+            "last": "Liberzon",
+            "initials": "A"
+          },
+          {
+            "last": "Birger",
+            "initials": "C"
+          },
+          {
+            "last": "Thorvaldsdóttir",
+            "initials": "H"
+          },
+          {
+            "last": "Ghandi",
+            "initials": "M"
+          },
+          {
+            "last": "Mesirov",
+            "initials": "JP"
+          },
+          {
+            "last": "Tamayo",
+            "initials": "P"
+          }
+        ],
+        "publication_types": [
+          "Journal Article"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 45,
+      "raw": "Skrivankova VW, Richmond RC, Woolf BAR, Yarmolinsky J, Davies NM, Swanson SA, et al. Strengthening the reporting of observational studies in epidemiology using Mendelian randomization: the STROBE-MR statement. JAMA. 2021;326(16):1614–1621. doi:10.1001/jama.2021.18236",
+      "doi": "10.1001/jama.2021.18236",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1001/jama.2021.18236",
+        "title": "Strengthening the Reporting of Observational Studies in Epidemiology Using Mendelian Randomization",
+        "journal": "JAMA",
+        "year": 2021,
+        "volume": "326",
+        "issue": "16",
+        "page": "1614",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Skrivankova",
+            "given": "Veronika W."
+          },
+          {
+            "family": "Richmond",
+            "given": "Rebecca C."
+          },
+          {
+            "family": "Woolf",
+            "given": "Benjamin A. R."
+          },
+          {
+            "family": "Yarmolinsky",
+            "given": "James"
+          },
+          {
+            "family": "Davies",
+            "given": "Neil M."
+          },
+          {
+            "family": "Swanson",
+            "given": "Sonja A."
+          },
+          {
+            "family": "VanderWeele",
+            "given": "Tyler J."
+          },
+          {
+            "family": "Higgins",
+            "given": "Julian P. T."
+          },
+          {
+            "family": "Timpson",
+            "given": "Nicholas J."
+          },
+          {
+            "family": "Dimou",
+            "given": "Niki"
+          },
+          {
+            "family": "Langenberg",
+            "given": "Claudia"
+          },
+          {
+            "family": "Golub",
+            "given": "Robert M."
+          },
+          {
+            "family": "Loder",
+            "given": "Elizabeth W."
+          },
+          {
+            "family": "Gallo",
+            "given": "Valentina"
+          },
+          {
+            "family": "Tybjaerg-Hansen",
+            "given": "Anne"
+          },
+          {
+            "family": "Davey Smith",
+            "given": "George"
+          },
+          {
+            "family": "Egger",
+            "given": "Matthias"
+          },
+          {
+            "family": "Richards",
+            "given": "J. Brent"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 3764,
+        "url": "https://doi.org/10.1001/jama.2021.18236"
+      },
+      "pmid": "",
+      "pmcid": "",
+      "pubmed_found": false,
+      "pubmed": {},
+      "retraction_flags": []
+    },
+    {
+      "number": 46,
+      "raw": "Giambartolomei C, Vukcevic D, Schadt EE, Franke L, Hingorani AD, Wallace C, et al. Bayesian test for colocalisation between pairs of genetic association studies using summary statistics. PLoS Genet. 2014;10(5):e1004383. doi:10.1371/journal.pgen.1004383",
+      "doi": "10.1371/journal.pgen.1004383",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1371/journal.pgen.1004383",
+        "title": "Bayesian Test for Colocalisation between Pairs of Genetic Association Studies Using Summary Statistics",
+        "journal": "PLoS Genetics",
+        "year": 2014,
+        "volume": "10",
+        "issue": "5",
+        "page": "e1004383",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Giambartolomei",
+            "given": "Claudia"
+          },
+          {
+            "family": "Vukcevic",
+            "given": "Damjan"
+          },
+          {
+            "family": "Schadt",
+            "given": "Eric E."
+          },
+          {
+            "family": "Franke",
+            "given": "Lude"
+          },
+          {
+            "family": "Hingorani",
+            "given": "Aroon D."
+          },
+          {
+            "family": "Wallace",
+            "given": "Chris"
+          },
+          {
+            "family": "Plagnol",
+            "given": "Vincent"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 4288,
+        "url": "https://doi.org/10.1371/journal.pgen.1004383"
+      },
+      "pmid": "24830394",
+      "pmcid": "PMC4022491",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "24830394",
+        "doi": "10.1371/journal.pgen.1004383",
+        "title": "Bayesian test for colocalisation between pairs of genetic association studies using summary statistics.",
+        "journal_iso": "PLoS Genet",
+        "journal_title": "PLoS genetics",
+        "year": "2014",
+        "volume": "10",
+        "issue": "5",
+        "pages": "e1004383",
+        "authors": [
+          {
+            "last": "Giambartolomei",
+            "initials": "C"
+          },
+          {
+            "last": "Vukcevic",
+            "initials": "D"
+          },
+          {
+            "last": "Schadt",
+            "initials": "EE"
+          },
+          {
+            "last": "Franke",
+            "initials": "L"
+          },
+          {
+            "last": "Hingorani",
+            "initials": "AD"
+          },
+          {
+            "last": "Wallace",
+            "initials": "C"
+          },
+          {
+            "last": "Plagnol",
+            "initials": "V"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    },
+    {
+      "number": 47,
+      "raw": "Boudou-Rouquette P, Corradini N, Sunyach MP, Larousserie F, Cordero C, Cardine AM, et al. Chondrosarcomas: multidisciplinary review and practical recommendations, on behalf of GroupOs. Bull Cancer. 2025;112(6):638–655. doi:10.1016/j.bulcan.2024.07.013",
+      "doi": "10.1016/j.bulcan.2024.07.013",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.1016/j.bulcan.2024.07.013",
+        "title": "Chondrosarcomas: Multidisciplinary review and practical recommendations, on behalf of GroupOs",
+        "journal": "Bulletin du Cancer",
+        "year": 2025,
+        "volume": "112",
+        "issue": "6",
+        "page": "638-655",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Boudou-Rouquette",
+            "given": "Pascaline"
+          },
+          {
+            "family": "Corradini",
+            "given": "Nadège"
+          },
+          {
+            "family": "Sunyach",
+            "given": "Marie-Pierre"
+          },
+          {
+            "family": "Larousserie",
+            "given": "Frédérique"
+          },
+          {
+            "family": "Cordero",
+            "given": "Camille"
+          },
+          {
+            "family": "Cardine",
+            "given": "Aude Marie"
+          },
+          {
+            "family": "Piperno-Neumann",
+            "given": "Sophie"
+          },
+          {
+            "family": "Bompas",
+            "given": "Emmanuelle"
+          },
+          {
+            "family": "de Pinieux",
+            "given": "Gonzague"
+          },
+          {
+            "family": "Gouin",
+            "given": "François"
+          },
+          {
+            "family": "Nicolas",
+            "given": "Nayla"
+          },
+          {
+            "family": "Crombé",
+            "given": "Amandine"
+          },
+          {
+            "family": "Helfre",
+            "given": "Sylvie"
+          },
+          {
+            "family": "Feydy",
+            "given": "Antoine"
+          },
+          {
+            "family": "Faruch",
+            "given": "Marie"
+          },
+          {
+            "family": "Biau",
+            "given": "David"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 5,
+        "url": "https://doi.org/10.1016/j.bulcan.2024.07.013"
+      },
+      "pmid": "",
+      "pmcid": "",
+      "pubmed_found": false,
+      "pubmed": {},
+      "retraction_flags": []
+    },
+    {
+      "number": 48,
+      "raw": "Landuzzi L, Ruzzi F, Lollini PL, Scotlandi K. Chondrosarcoma: new molecular insights, challenges in near-patient preclinical modeling, and therapeutic approaches. Int J Mol Sci. 2025;26(4):1542. doi:10.3390/ijms26041542",
+      "doi": "10.3390/ijms26041542",
+      "crossref_found": true,
+      "crossref": {
+        "doi": "10.3390/ijms26041542",
+        "title": "Chondrosarcoma: New Molecular Insights, Challenges in Near-Patient Preclinical Modeling, and Therapeutic Approaches",
+        "journal": "International Journal of Molecular Sciences",
+        "year": 2025,
+        "volume": "26",
+        "issue": "4",
+        "page": "1542",
+        "article_number": "",
+        "authors": [
+          {
+            "family": "Landuzzi",
+            "given": "Lorena"
+          },
+          {
+            "family": "Ruzzi",
+            "given": "Francesca"
+          },
+          {
+            "family": "Lollini",
+            "given": "Pier-Luigi"
+          },
+          {
+            "family": "Scotlandi",
+            "given": "Katia"
+          }
+        ],
+        "type": "journal-article",
+        "relation": {},
+        "update_to": [],
+        "is_referenced_by_count": 14,
+        "url": "https://doi.org/10.3390/ijms26041542"
+      },
+      "pmid": "40004005",
+      "pmcid": "PMC11855192",
+      "pubmed_found": true,
+      "pubmed": {
+        "pmid": "40004005",
+        "doi": "10.3390/ijms26041542",
+        "title": "Chondrosarcoma: New Molecular Insights, Challenges in Near-Patient Preclinical Modeling, and Therapeutic Approaches.",
+        "journal_iso": "Int J Mol Sci",
+        "journal_title": "International journal of molecular sciences",
+        "year": "2025",
+        "volume": "26",
+        "issue": "4",
+        "pages": "",
+        "authors": [
+          {
+            "last": "Landuzzi",
+            "initials": "L"
+          },
+          {
+            "last": "Ruzzi",
+            "initials": "F"
+          },
+          {
+            "last": "Lollini",
+            "initials": "PL"
+          },
+          {
+            "last": "Scotlandi",
+            "initials": "K"
+          }
+        ],
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "comments_corrections": []
+      },
+      "retraction_flags": []
+    }
+  ],
+  "failures": []
+}

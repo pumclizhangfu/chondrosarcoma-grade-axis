@@ -1,0 +1,7 @@
+stage	n_probes
+raw_annotation_intersection	485512
+pass_detection_all_samples	483095
+autosomal	471862
+no_CpG_SNP	455897
+no_SBE_SNP	455382
+final	455382

@@ -1,0 +1,9 @@
+{
+  "decision": "COMPONENT_FAILURE",
+  "outer_split_id": "LOCO_CN",
+  "prediction_rows": 1568,
+  "runtime_seconds": 84.94332837499678,
+  "test_n": 14,
+  "workflow_passed": 112,
+  "workflow_rows": 113
+}

@@ -1,0 +1,23 @@
+{
+  "status": "ANALYSIS_COMPLETE",
+  "processed_idat_pairs": 13,
+  "primary_n": 10,
+  "primary_G2": 5,
+  "primary_G3": 5,
+  "primary_mean_difference_G3_minus_G2": 15.569380879984465,
+  "primary_exact_two_sided_permutation_p": 0.5158730158730159,
+  "primary_rank_biserial": 0.1200000000000001,
+  "secondary_bin_mean_difference_G3_minus_G2": 11.4767735666,
+  "secondary_bin_exact_two_sided_permutation_p": 0.174603174603,
+  "primary_cdkn2a_loss_G2": "2/5",
+  "primary_cdkn2a_loss_G3": "4/5",
+  "primary_cdkn2a_fisher_two_sided_p": 0.52380952381,
+  "leave_one_out_positive": 10,
+  "leave_one_out_total": 10,
+  "sensitivity1_direction_positive": true,
+  "sensitivity2_direction_positive": true,
+  "main_figure_gate": false,
+  "role": "SUPPLEMENTARY_OR_AUDIT_ONLY",
+  "independent_validation": false,
+  "independent_numerical_replay": "PASS_12_OF_12"
+}

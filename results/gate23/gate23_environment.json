@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-08-21 03:52:12 UTC",
+  "R": "R version 4.6.1 (2026-06-24)",
+  "packages": {
+    "decoupleR": "2.17.0",
+    "dorothea": "1.23.0",
+    "progeny": "1.34.0",
+    "WGCNA": "1.74",
+    "ggplot2": "4.0.3"
+  },
+  "seeds": {
+    "WGCNA": 2302026,
+    "ordinal": 230303334,
+    "plot": 230022
+  }
+}

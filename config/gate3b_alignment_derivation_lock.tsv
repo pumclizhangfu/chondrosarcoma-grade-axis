@@ -1,0 +1,4 @@
+section	parameter	locked_value	rationale
+alignment	meta_top_genes	gene-wise median of within-program percentile-ranked all-gene cNMF spectra scores	Rank aggregation avoids selecting housekeeping genes solely because of high TPM.
+robustness	fold_matching	for each full meta-program select the remaining-fold cluster with highest HVG cosine; top50 Jaccard breaks exact ties	Deterministic matching without biological labels.
+projection	programs	recurrent coherent nontechnical meta-programs before leave-one-patient-out filtering, including a cell-cycle reference	Allow the prelocked robustness result to annotate rather than redefine the projection basis.

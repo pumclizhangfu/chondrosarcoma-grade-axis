@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "qc_checks": 29,
+  "qc_passed": 29,
+  "manifest_entries": 61,
+  "manifest_exact": true,
+  "zip_files": 62,
+  "zip_names_exact": true,
+  "zip_content_exact": true,
+  "zip_sha256": "e303020b65ed16890f344b8bbfec826f78bad40cc0ecf2c3fff07acff02299db",
+  "zip_bytes": 43207981,
+  "source_main_sha256": "a6b55ebae95eb491478c675686455abcb1ffb98f8a50520a1731b387b5e70564",
+  "clean_main_sha256": "0c1fcd9623d320c28707dc854d36f7108c75dcaa59c9387a5b552e9820e7497e",
+  "sealed_utc": "2026-08-26T01:06:23.726565+00:00"
+}

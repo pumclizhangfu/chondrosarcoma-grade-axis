@@ -1,0 +1,4 @@
+model	n	columns	rank	status
+chip_plus_grade_primary	55	14	14	EVALUABLE
+center_plus_grade_sensitivity	55	8	8	EVALUABLE
+chip_plus_IDH_plus_grade_sensitivity	50	15	14	NOT_EVALUABLE_RANK_DEFICIENT_CHIP_IDH_GRADE

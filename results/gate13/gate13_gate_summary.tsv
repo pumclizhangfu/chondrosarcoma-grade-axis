@@ -1,0 +1,18 @@
+item	value	interpretation
+gate_status	PASS_EXECUTION_WITH_NO_BIDIRECTIONAL_REVERSAL_SUPPORT	Gate 13 executed completely, but no candidate met the preregistered two-arm reversal rule
+disease_significant_up	166	E-MTAB-7264 G3 versus G2; center-adjusted limma; BH<0.05 and log2FC>=0.25
+disease_significant_down	26	E-MTAB-7264 G3 versus G2; center-adjusted limma; BH<0.05 and log2FC<=-0.25
+frozen_query_up	150	Top absolute moderated-t G3-up genes after the frozen cap
+frozen_query_down	26	All eligible G3-down genes
+locked_drug_contrasts	7	Six GSE96760 H-STS RNA-seq contrasts and one GSE13477 MCF7 microarray contrast
+replicate_qc_pass	7/7	All minimum within-group replicate correlations were at least 0.9085
+ym155_status	NOT_EVALUABLE_QUERY_COVERAGE	G3-down coverage was 15/26, below the frozen 20-gene and 80-percent requirements
+foretinib_status	NOT_EVALUABLE_QUERY_COVERAGE	G3-down coverage was 15/26, below the frozen 20-gene and 80-percent requirements
+sangivamycin_status	NOT_SUPPORTED	Both arms were covered, but only G3-up reversed significantly; G3-down NES=0.7868 and global BH=0.7673
+candidate_primary_pass	0/3	No candidate passed the preregistered bidirectional reversal criterion
+core12_pass	0/7	No locked condition met the core-12 reversal criterion
+ctd_exact_direct_rows	0	All three candidates were not evaluable in the official human direct chemical-gene table
+string_high_confidence_edges	519	STRING v12.0, score at least 0.700, no first-shell expansion
+gprofiler_significant_terms	674	g:SCS-significant target-space terms; descriptive and dominated by Foretinib kinase target breadth
+figures_generated	8/8	Every frozen published-figure contract produced both PDF and PNG
+independent_checks	43/43	All replay assertions passed

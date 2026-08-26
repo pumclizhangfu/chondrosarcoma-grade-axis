@@ -1,0 +1,4 @@
+signature	primary_high_minus_low	scevan_only_high_minus_low	scevan_to_primary_effect_ratio	same_positive_direction
+model30	1.414580562	1.271915346	0.8991466306	True
+core12_post_external	1.812747014	1.640966174	0.9052372791	True
+P7_top30	1.421943194	1.260410122	0.8863997718	True

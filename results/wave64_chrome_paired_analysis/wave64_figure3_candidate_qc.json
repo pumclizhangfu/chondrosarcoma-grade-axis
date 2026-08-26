@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "single_page": true,
+  "page_mm": [
+    170.00000237358938,
+    225.00000440809458
+  ],
+  "panel_letters_present": true,
+  "out_of_bounds_text_count": 0,
+  "unembedded_fonts": [],
+  "minimum_text_pt": 3.9809441566467285,
+  "forbidden_marker_count": 0,
+  "active_release_changed": false,
+  "pdf_sha256": "f44d3b872514787633b83d2db896b3b5348e36709e8900295c5e3c69ad341a49"
+}

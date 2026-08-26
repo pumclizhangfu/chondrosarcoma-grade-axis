@@ -1,0 +1,9 @@
+figure_id	status	reason
+G13_F01	GENERATED	Seven locked DEG overlap panels
+G13_F02	GENERATED	Frozen core-12 measured
+G13_F03	GENERATED	All coverage-eligible arms displayed; only Sangivamycin has both arms
+G13_F04	GENERATED	At least three populated sources for Foretinib
+G13_F05	GENERATED	215 evidence edges
+G13_F06	GENERATED	519 STRING score>=0.700 edges
+G13_F07	GENERATED	674 g:SCS-significant terms
+G13_F08	GENERATED	466 STRING coexpression-channel edges

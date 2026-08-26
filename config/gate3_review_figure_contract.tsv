@@ -1,0 +1,2 @@
+figure_id	plot_grammar	published_precedent	palette	selection_rule	displaced_material
+G3_F11	compact program-by-top-gene heatmap	Kotliar et al. 2019 eLife cNMF program figures	Exact original Gate 3 seaborn vlag palette	Top five frozen-ranked genes for each P1-P7; union order follows P1-P7 then within-program rank	Original top-10-per-program heatmap remains in Supplementary Figure S3

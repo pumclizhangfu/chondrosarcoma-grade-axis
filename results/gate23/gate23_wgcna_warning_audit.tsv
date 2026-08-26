@@ -1,0 +1,3 @@
+cohort	background_genes	zero_MAD_background_genes	zero_MAD_Core12_genes	zero_MAD_P7_top30_genes	interpretation
+E-MTAB-7264	3019	0	0	0	bicor fully defined for every frozen background and module gene
+GSE299759	3019	185	0	0	WGCNA bicor can locally fall back to Pearson for zero-MAD background genes; no frozen Core12/P7 member is affected

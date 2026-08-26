@@ -1,0 +1,15 @@
+population	question	median_standardized_beta	bh_hits_of_6	both_cohorts_supported
+B cells	grade	-0.5926029244796815	1	False
+B cells	core12	-0.1808777104043655	1	False
+CD8 T cells	grade	-0.08840158065290729	0	False
+CD8 T cells	core12	-0.04774559300398025	1	False
+Endothelial	grade	-0.4335033572451	1	False
+Endothelial	core12	-0.261608131808318	3	False
+Fibroblast	grade	-0.11418465291721801	0	False
+Fibroblast	core12	-0.054091323166458254	1	False
+Monocyte/macrophage	grade	-0.5319270455463451	0	False
+Monocyte/macrophage	core12	-0.280936226047679	3	False
+NK cells	grade	-0.3738144320936305	1	False
+NK cells	core12	-0.0860372046144657	0	False
+T-cell compartment	grade	-0.35341549340705847	1	False
+T-cell compartment	core12	-0.19890577446211422	2	False

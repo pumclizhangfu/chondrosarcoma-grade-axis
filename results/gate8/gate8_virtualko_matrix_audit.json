@@ -1,0 +1,48 @@
+{
+  "analysis": "Gate 8 scTenifoldKnk matrix export",
+  "source_h5ad_sha256": "8930b8169022bcfc2b90e3ec816a21a1fb258e6454e4492aab10ec341cd99993",
+  "candidate_table_sha256": "b47dd620359df1d9337ed20b8b89d69c38274aed1f9a931194b2d114e21b9174",
+  "balance_seed": 20260820,
+  "all_primary_cell_n": 10108,
+  "pooled_balanced_cell_n": 5624,
+  "pooled_balanced_by_patient": {
+    "High_L31": 1000,
+    "High_L44": 1000,
+    "Low_L07": 644,
+    "Low_L28": 1000,
+    "Low_L81": 980,
+    "Med_L63": 1000
+  },
+  "eligible_gene_n": 14067,
+  "mandatory_genes": [
+    "FOXM1",
+    "MYC",
+    "ASPM",
+    "CCNA2",
+    "CDCA8",
+    "CENPE",
+    "CENPF",
+    "CKAP2L",
+    "DEPDC1",
+    "KIF20A",
+    "NUSAP1",
+    "PLK1",
+    "SGO1",
+    "TOP2A"
+  ],
+  "missing_mandatory_after_filter": [],
+  "ko_candidates": [
+    "FOXM1",
+    "MYC"
+  ],
+  "matrix_shape_genes_by_cells": [
+    2000,
+    10108
+  ],
+  "files": {
+    "data/processed/GSE184118/GSE184118_gate8_virtualko_counts_2000xall_primary.mtx": "a19e6fefb5a3ce2c9feef9f42abd61684e3ffa52fc77015f1a0cad00c8de8e2f",
+    "data/processed/GSE184118/GSE184118_gate8_virtualko_genes_2000.tsv": "b777922e9988cf5dab2013de393d07458fdee776c54da05f2e381ea903e6af83",
+    "data/processed/GSE184118/GSE184118_gate8_virtualko_genes_1000.tsv": "d6e7a5f18c662e2e9df50906b8eb7d3501f5a07d1238a3434f2cec7df222226b",
+    "data/processed/GSE184118/GSE184118_gate8_virtualko_cells.tsv": "0d71337dd6501d41f2f7d1f968ee694f2944aa3ad5ea8e3e31f294d68238a6e7"
+  }
+}

@@ -1,0 +1,8 @@
+role	hex	published_source	panel	provenance
+continuous_score_bar	#386068	TCGA Research Network, Cell 2017	Figure 1A	Dominant dark-teal RGB recovered from the official PMC figure image
+grade_g2	#B8E0E0	TCGA Research Network, Cell 2017	Figure 1A	Dominant pale-cyan clinical-track RGB recovered from the official PMC figure image
+grade_g3	#E08090	TCGA Research Network, Cell 2017	Figure 1A	Dominant dusty-rose clinical-track RGB recovered from the official PMC figure image
+mutation	#F0E088	TCGA Research Network, Cell 2017	Figure 1A	Dominant muted-yellow mutation RGB recovered from the official PMC figure image
+deletion	#70A8E8	TCGA Research Network, Cell 2017	Figure 1A	Dominant blue deletion RGB recovered from the official PMC figure image
+frequency_bar	#7098A0	TCGA Research Network, Cell 2017	Figure 1A	Dominant muted blue-gray quantitative-bar RGB recovered from the official PMC figure image
+missing	#BEBEBE	Nicolle et al., Nature Communications 2019	Figure 4b	Previously frozen missing-annotation gray

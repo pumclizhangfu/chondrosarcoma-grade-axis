@@ -1,0 +1,3 @@
+contrast	metric	paired_difference	ci_low	ci_high	n_patients	n_bootstrap	interpretation
+within_sample_rank_minus_transductive_probability	AUROC	-0.011494252873563204	-0.07854406130268199	0.05555555555555558	47	10000	post_hoc_transportability_sensitivity_not_noninferiority
+within_sample_rank_minus_transductive_probability	AUPRC	-0.02795066190043083	-0.09468544100627434	0.037891565060984414	47	10000	post_hoc_transportability_sensitivity_not_noninferiority

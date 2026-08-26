@@ -1,0 +1,15 @@
+consensus_population	question	positive_recurrent_methods	negative_recurrent_methods	consensus_direction	consensus_supported	n_method_cohort_fdr	fdr_in_both_cohorts
+B cells	core12	0	2	-1	True	1	False
+CD8 T cells	core12	0	2	-1	True	1	False
+Endothelial	core12	0	1	0	False	3	False
+Fibroblast	core12	0	0	0	False	1	False
+Monocyte/macrophage	core12	0	3	-1	True	3	False
+NK cells	core12	0	2	-1	True	0	False
+T-cell compartment	core12	0	2	-1	True	2	False
+B cells	grade	0	2	-1	True	1	False
+CD8 T cells	grade	0	2	-1	True	0	False
+Endothelial	grade	0	2	-1	True	1	False
+Fibroblast	grade	0	0	0	False	0	False
+Monocyte/macrophage	grade	0	3	-1	True	0	False
+NK cells	grade	0	2	-1	True	1	False
+T-cell compartment	grade	0	3	-1	True	1	False

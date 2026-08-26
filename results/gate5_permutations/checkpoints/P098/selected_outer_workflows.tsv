@@ -1,0 +1,6 @@
+permutation_id	outer_split_id	selected_workflow_id	selected_label	selected_inner_auc	selected_inner_brier	selected_inner_auprc	selected_inner_feature_count	selected_inner_feature_stability	best_parameter_json	outer_final_feature_count	calibration_intercept	calibration_slope	outer_fit_warning_count	higher_ranked_outer_failures	higher_ranked_outer_failure_messages
+P098	P098_F1	ML078	Stepglm (backward)+Enet (alpha=0.1)	0.7692307692307693	0.2246092672035486	0.6435124704355473	5.5	0.14814814814814817	"{""C"":100.0}"	5	-0.45849030679729896	0.11999867555616979	0	0	
+P098	P098_F2	ML020	GBM	0.6244239631336406	0.2120569339651643	0.48827126177624514	30.0	0.06971673214867408	"{""learning_rate"":0.03,""max_depth"":2,""min_samples_leaf"":4,""n_estimators"":50}"	30	-0.43497131224248453	0.401904580859583	0	0	
+P098	P098_F3	ML011	Enet (alpha=0.9)	0.7050691244239632	0.28515289464016824	0.5693322611408902	30.0	0.16301447795158486	"{""C"":1000.0}"	30	-0.41960082518550634	0.11802305466487002	0	0	
+P098	P098_F4	ML106	Stepglm (both)+SVM	0.564516129032258	0.2511016112953074	0.35613509278691385	4.5	0.0	"{""C"":10.0,""gamma"":""scale""}"	5	-0.8078103366697204	-0.010665998780426443	3	0	
+P098	P098_F5	ML017	LDA	0.6826923076923077	0.298704170475339	0.4541866666556493	30.0	0.08289185992826432	"{""shrinkage"":0.1}"	30	-0.696591559920278	0.05459511924759321	0	0	

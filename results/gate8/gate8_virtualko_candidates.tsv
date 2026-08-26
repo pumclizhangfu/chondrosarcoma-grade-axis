@@ -1,0 +1,3 @@
+TF	prior_rank	pooled_stable_target_n	median_normalized_importance	patient_recurrence_n	union_patient_stable_targets	union_core_target_n	candidate_gate_pass	candidate_final_rank
+FOXM1	2	12	0.6691267355536651	5	12	12	True	1
+MYC	6	7	0.04232317092460525	3	9	11	True	2

@@ -1,0 +1,6 @@
+{
+  "status": "DEVELOPMENTAL_SCORE_OBSERVABILITY_AUDIT_COMPLETE",
+  "core12_hpsc_samples_with_median_zero_detected_members": 23,
+  "core12_hpsc_n_samples": 23,
+  "result_role": "technical interpretability audit; does not alter frozen scores or exclude cells"
+}

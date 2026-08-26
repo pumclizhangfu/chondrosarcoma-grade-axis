@@ -1,0 +1,7 @@
+{
+  "status": "PASS_INDEPENDENT_REPLAY_GATE23_PARTIAL_RESULT_VERIFIED",
+  "checks": 118,
+  "failed": 0,
+  "independent_replay": "Python independently rebuilt ULM, Hallmark, patient effects, regression/BH, ordinal tau with an independent 50,000-permutation Monte Carlo check, perturbation effects, background selection, gate logic, and figures.",
+  "WGCNA_boundary": "The 1000-permutation Zsummary itself was not reimplemented outside WGCNA. Validation rebuilt the frozen background independently, checked module membership and observed correlation sanity, and extracted every reported field from each saved RDS."
+}

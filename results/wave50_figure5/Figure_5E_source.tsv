@@ -1,0 +1,6 @@
+layer	evaluable	supported	boundary
+Cross-patient regulator nomination	2 candidates	0	strict Gate 8 criteria
+Patient-level virtual perturbation	2 candidates	0	all bidirectional criteria
+Two-cohort TF activity	14 TFs	1	complete-family support
+Two-cohort pathway activity	17 axes	3	1 PROGENy + 2 Hallmark
+Real-perturbation activity closure	4 locked axes	0	cross-layer closure

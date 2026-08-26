@@ -1,0 +1,34 @@
+section	parameter	locked_value	rationale
+scope	discovery_cohort	GSE184118 strict conventional central chondrosarcoma only	Preserve the Gate-2 histology lock.
+scope	external_evaluation	GSE299759 sealed and never read during Gate 3b	Prevent external evaluation leakage.
+scope	grade_labels_used_for_discovery	false	Programs are discovered without grade supervision.
+cells	eligibility	primary_malignant AND preliminary state present in at least 3 of 6 patients	Reuse the pre-Gate-3 recurrence rule; exclude the CILP+ private state from discovery.
+cells	patient_models	one cNMF model per patient using every eligible cell	Remove pooled patient identity as a latent program and avoid within-patient subsampling.
+genes	gene_universe	frozen Gate-3 18126 unique filtered gene symbols	Make patient spectra directly comparable.
+genes	hvg_universe	frozen Gate-3 pooled 3000 HVGs	Prevent each patient from defining a different comparison space.
+cnmf	candidate_k	3,4,5,6,7,8	Prespecified within-patient rank grid.
+cnmf	nmf_replicates_per_k	50	Prespecified consensus depth.
+cnmf	loss_init_max_iter	frobenius;random;1000	Match the primary Gate-3 cNMF fit.
+cnmf	consensus_density_threshold	0.50	Primary cNMF local-density filter.
+cnmf	local_neighborhood_fraction	0.30	Match the primary Gate-3 cNMF fit.
+cnmf	patient_random_seeds	20260830,20260831,20260832,20260833,20260834,20260835	Deterministic patient-specific seeds assigned in lexical patient order.
+k_selection	stability_floor	0.80	A rank is eligible only if consensus silhouette is at least 0.80.
+k_selection	elbow_rule	maximum perpendicular distance on min-max scaled K versus log10 prediction error	Deterministic label-free elbow.
+k_selection	selection_rule	closest stability-eligible K to elbow; smaller K breaks ties	No biological labels enter rank selection.
+k_selection	fallback	if none meet 0.80 choose maximum silhouette; smaller K breaks ties	Explicit technical fallback, flagged rather than hidden.
+k_selection	boundary_diagnostic	if selected K is 3 or 8 run K=2 or K=9 with 50 replicates; do not replace primary selection	Diagnose grid truncation without post-hoc rank switching.
+alignment	primary_similarity	cosine similarity of nonnegative consensus TPM spectra restricted to frozen 3000 HVGs	Limit housekeeping-gene dominance while retaining a standard spectral metric.
+alignment	clustering	average-linkage hierarchical clustering on 1-minus-cosine; cut distance 0.20	Standard heatmap/dendrogram workflow; cosine threshold 0.80.
+alignment	within_patient_duplicate_rule	retain the member with greatest mean cosine to other-patient members; mark other same-patient members unresolved	At most one contribution per patient per meta-program.
+alignment	meta_spectrum	gene-wise median of L1-normalized retained all-gene TPM spectra followed by L1 renormalization	Robust cross-patient consensus.
+recurrence	minimum_unique_patients	3 of 6	Primary cross-patient recurrence gate.
+recurrence	member_to_consensus_cosine	at least 0.80 for every retained member	Reject internally incoherent clusters.
+recurrence	median_pairwise_top50_jaccard	at least 0.25	Require leading-gene agreement in addition to broad spectral similarity.
+technical	maximum_top50_ribosomal_fraction	less than 0.40	Reject predominantly ribosomal technical programs.
+technical	cell_cycle_reference_rule	curated cell-cycle fraction at least 0.20 among top 50 marks proliferation reference	Retain for context but exclude from the primary nonproliferative signature pool.
+robustness	leave_one_patient_out_rule	match each full meta-program to the reclustered remaining programs by HVG cosine at least 0.80 and top50 Jaccard at least 0.25 in at least 5 of 6 folds	Test dependence on a single patient without rerunning cell-level NMF.
+robustness	fold_recurrence_interpretation	patient-count recurrence is descriptive after removal; matching does not require 3 patients when the full cluster had only 3	Avoid logically forcing a 3-patient cluster to remain 3-patient after removal.
+projection	scope	all 10108 primary malignant cells	Include the discovery-eligible cells and the CILP+ private state only after programs are frozen.
+projection	method	nonnegative fixed-spectra refit on frozen HVG TPM divided by pooled Gate-3 TPM standard deviations; row-normalize usage	Match the Gate-3 projection semantics.
+presence	patient_presence	at least 20 cells and at least 1 percent of patient cells with normalized usage at least 0.10	Reuse the primary Gate-3 prevalence rule.
+figures	allowed	per-patient K curves; spectral similarity heatmap+dendrogram; top-gene heatmap; patient-usage heatmap; UMAP usage; recurrence bar; leave-one-patient-out heatmap	Use established single-cell program figures only.

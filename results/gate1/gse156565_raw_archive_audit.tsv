@@ -1,0 +1,4 @@
+check	observed	expected	status
+archive byte size	65239040	65239040	PASS
+CEL members	9	9	PASS
+GSM-prefixed CEL members	9	9	PASS

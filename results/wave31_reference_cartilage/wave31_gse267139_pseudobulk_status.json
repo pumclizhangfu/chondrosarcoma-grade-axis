@@ -1,0 +1,9 @@
+{
+  "status": "DEVELOPMENTAL_PSEUDOBULK_SENSITIVITY_COMPLETE",
+  "cell_median_fourway_convergence": false,
+  "pseudobulk_fourway_convergence": true,
+  "adjudication": "METHOD_DEPENDENT_INCONCLUSIVE",
+  "main_figure_eligible": false,
+  "bootstrap_seed": 31367139,
+  "bootstrap_replicates": 10000
+}

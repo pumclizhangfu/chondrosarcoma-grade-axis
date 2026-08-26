@@ -1,0 +1,7 @@
+signature	definition	max_abs_patient_score_error	abs_high_low_effect_error	abs_exact_p_error	status
+model30	primary_lineage_or_cycling	1.16153309193e-10	3.08609582333e-10	0	PASS
+model30	scevan_tumor_only	3.17113446613e-10	1.85031767685e-10	0	PASS
+core12_post_external	primary_lineage_or_cycling	4.26137347631e-10	4.16705114858e-10	0	PASS
+core12_post_external	scevan_tumor_only	4.52426318631e-10	3.42707418e-10	0	PASS
+P7_top30	primary_lineage_or_cycling	3.27257998478e-10	4.77315520442e-10	0	PASS
+P7_top30	scevan_tumor_only	3.75083297754e-10	1.85407467157e-10	0	PASS

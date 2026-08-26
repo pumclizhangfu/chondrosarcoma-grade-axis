@@ -1,0 +1,3 @@
+score	n_evaluable_patients	mean_patient_delta	median_patient_delta	n_positive_patient_deltas	positive_direction
+overlapfree_e2f_score	8	0.0005154487769018397	-0.00039668434651092543	4	True
+overlapfree_g2m_score	8	-0.0027562548422316417	0.0011190458707871498	4	False

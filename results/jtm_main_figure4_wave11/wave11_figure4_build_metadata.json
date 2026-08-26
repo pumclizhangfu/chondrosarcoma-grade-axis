@@ -1,0 +1,19 @@
+{
+  "candidate_only": true,
+  "registered_main_figure_replaced": false,
+  "width_mm": 170.0,
+  "height_mm": 225.0,
+  "panel_count": 6,
+  "dpi_png": 300,
+  "dpi_tiff": 600,
+  "vector_pdf": true,
+  "pdf": "figures/jtm_main_figure4_wave11/Figure_4_170x225mm_JTM_wave11_six_panel_candidate_v8.pdf",
+  "png": "figures/jtm_main_figure4_wave11/Figure_4_170x225mm_JTM_wave11_six_panel_candidate_v8.png",
+  "tiff": "figures/jtm_main_figure4_wave11/Figure_4_170x225mm_JTM_wave11_six_panel_candidate_v8.tiff",
+  "palette_sources": [
+    "config/gate15_published_palette.tsv",
+    "config/gate16_published_palette.tsv",
+    "config/wave11_figure4c_tcga_cell2017_palette.tsv"
+  ],
+  "statistics_refit": false
+}

@@ -1,0 +1,9 @@
+item	value
+gate_status	COMPLETE_REAL_PERTURBATION_PANEL_NOT_SUPPORTED
+released_samples	33
+all_replicate_groups_qc_pass	TRUE
+target_direction_pass_n_of_4	4/4
+primary_contrast_pass_n_of_7	0/7
+independent_axis_pass_n_of_5	0/5
+core12_contrast_pass_n_of_6	1/6
+panel_pass	FALSE

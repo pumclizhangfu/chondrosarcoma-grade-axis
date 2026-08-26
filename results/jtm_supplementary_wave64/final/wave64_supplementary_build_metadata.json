@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "base": "results/jtm_supplementary_wave62/final/Supplementary_Figures_S1-S23_complete.pdf",
+  "base_pages": 58,
+  "s24_source": "figures/jtm_supplement_wave64_chrome_candidate/Figure_S24_CHROME_paired_crossomic_candidate.pdf",
+  "combined": "results/jtm_supplementary_wave64/final/Supplementary_Figures_S1-S24_complete.pdf",
+  "combined_pages": 59,
+  "last_page_text_matches_s24": true,
+  "combined_sha256": "34111635a35f60137c286fe01ed7167a5d35a2413e6692ab9b75b433c286050f",
+  "statistics_refit": false,
+  "plot_grammar_changed": false
+}

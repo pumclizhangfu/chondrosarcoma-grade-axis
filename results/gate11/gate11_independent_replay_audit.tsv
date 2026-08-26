@@ -1,0 +1,11 @@
+check	pass	max_abs_error	detail
+source_blob::counts raw chondrosarcoma.xlsx	True	0	fa473ed31cd39bfa3a5ed56a1b74155c3603c764
+source_blob::normalized raw chondrosarcoma.xlsx	True	0	6a1c9bc88feea042bd86bc76c5ee3468ef879692
+independent_core_coverage_4_of_12	True	0	CCNA2,CENPF,PLK1,TOP2A
+patient_gene_effect_replay	True	4.42312853e-11	24 locked gene-case effects
+partial_score_replay	True	4.129043774e-10	positive_cases=1/4
+partial_support_remains_false	True	0	predeclared threshold requires at least 3/4
+s100b_sensitivity_three_eligible_all_negative	True	0	NMS22-289343,S08-25548,S10-479
+p7_locked_cutoffs_and_null_fdr	True	0	overlap=0,0,1
+figure_contract_complete	True	0	G11_F01,G11_F02,G11_F03,G11_F04
+no_prohibited_figure_type	True	0	none

@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "stage": "6",
+  "language": "Chinese-first (Simplified Chinese, matching the conversation)",
+  "markdown": "release/wave76_stage6_process_summary/paper_creation_process.md",
+  "latex": "release/wave76_stage6_process_summary/paper_creation_process_zh.tex",
+  "pdf": "release/wave76_stage6_process_summary/paper_creation_process_zh.pdf",
+  "pdf_sha256": "cb1d44a5d4f7b662683b52ede73b332fd50079936e790b6aea1cd85addddf74a",
+  "scientific_submission_package_changed": false,
+  "source_submission_release": "release/wave75_stage5_journal_neutral_v3.zip",
+  "qc": "11/11 PASS",
+  "pdf_pages": 14,
+  "markdown_sha256": "67b93d17c1a782b64c77ba6bf1b8d646d3705ad1594f78775b3ed4ebc805a0b5",
+  "latex_sha256": "48e9749b44958f1f47a1e3fd60965428d5a29e2009640e60eaba9a205c562295",
+  "sealed_utc": "2026-08-26T01:40:54.971962+00:00"
+}

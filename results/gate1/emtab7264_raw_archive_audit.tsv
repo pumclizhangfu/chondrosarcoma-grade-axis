@@ -1,0 +1,11 @@
+check	observed	expected	status
+raw archive parts	8	8	PASS
+combined archive byte size	1477768921	1477768921	PASS
+zip CRC test bad members	NONE	NONE	PASS
+SDRF rows	164	164	PASS
+CEL members	164	164	PASS
+unique CEL names	164	164	PASS
+duplicate CEL names	0	0	PASS
+CEL names exactly match SDRF	True	True	PASS
+G2 samples	39	39	PASS
+G3 samples	17	17	PASS

@@ -1,0 +1,27 @@
+check_id	description	status	detail
+PANEL_1	Figure 1 has the reviewed panel architecture	PASS	observed=['A', 'B', 'C', 'D', 'E', 'F']; expected=['A', 'B', 'C', 'D', 'E', 'F']
+PANEL_2	Figure 2 has the reviewed panel architecture	PASS	observed=['A', 'B', 'C', 'D']; expected=['A', 'B', 'C', 'D']
+PANEL_3	Figure 3 has the reviewed panel architecture	PASS	observed=['A', 'B', 'C', 'D', 'E']; expected=['A', 'B', 'C', 'D', 'E']
+PANEL_4	Figure 4 has the reviewed panel architecture	PASS	observed=['A', 'B', 'C', 'D']; expected=['A', 'B', 'C', 'D']
+PANEL_5	Figure 5 has the reviewed panel architecture	PASS	observed=['A', 'B', 'C', 'D', 'E']; expected=['A', 'B', 'C', 'D', 'E']
+PANEL_6	Figure 6 has the reviewed panel architecture	PASS	observed=['A', 'B', 'C', 'D']; expected=['A', 'B', 'C', 'D']
+PANEL_7	Figure 7 has the reviewed panel architecture	PASS	observed=['A', 'B', 'C', 'D', 'E']; expected=['A', 'B', 'C', 'D', 'E']
+MAIN_SOURCE_EXISTS	Every main-panel source PDF exists	PASS	33 sources
+MAIN_SOURCE_SINGLE_PAGE	Every main panel is a one-page source	PASS	33 one-page panels
+MAIN_NO_DUPLICATES	No PDF is assigned to two main panels	PASS	rows=33; unique=33
+TITLE_SYNC	Reviewed restrained title is synchronized across live manuscript files	PASS	4/4 files
+NO_OLD_TITLE	The superseded ecosystem title is absent from live manuscript files	PASS	main/bilingual/supplementary methods/tables
+ABSTRACT_250	English structured abstract is at most 250 words	PASS	246
+NO_FIG7F	Live manuscript and main legend do not reference removed Figure 7F	PASS	manuscript_count=0
+FIG7_REFS	Figure 7A-E each has one main-text citation	PASS	{'A': 1, 'B': 1, 'C': 1, 'D': 1, 'E': 1}
+FIG6B_PROVENANCE	Main Figure 6B uses the corrected four-case source	PASS	[{'source_figure': 'G11_F02B', 'source_path': 'figures/gate11/G11_F02B_case_partial_score_effect_bar.pdf'}]
+FIG1D_PROVENANCE	Figure 1D is identified as the frozen weighted 30-gene score	PASS	['The frozen weighted 30-gene model score localizes to cycling malignant cells']
+FIG1F_PROVENANCE	Figure 1F states that the 30-gene set overlaps P7 and then defines core12	PASS	['The 30-gene model set overlaps only P7; the 12 intersecting genes subsequently define core12']
+PROVENANCE_EXPORT_SYNC	Reviewed panel index preserves corrected Figure 1D/F chronology	PASS	D=The frozen weighted 30-gene model score localizes to cycling malignant cells; F=The 30-gene model set overlaps only P7; the 12 intersecting genes subsequently define core12
+ABSTRACT_THRESHOLD	The abstract reports frozen-threshold sensitivity 0.278	PASS	main and bilingual abstract
+COMPETING_LITERATURE	The 2026 competing multi-cohort study and DOI are cited	PASS	Ayhan et al. 2026; doi:10.3390/ijms27125307
+CONCLUSION_RESTRAINT	Conclusion uses inferred-composition wording rather than asserting change	PASS	restrained microenvironmental conclusion
+DRUG_TIERS	Cross-platform drug conclusion is Tier 1=0 and Tier 2=0	PASS	Tier1=0; Tier2=0
+MR_COMPLETE	MR summary retains all 13 evaluable genes and no FDR pass	PASS	n=13; pass=0
+COLOC_COMPLETE	Colocalization summary retains all 20 evaluable tests and no pass	PASS	n=20; pass=0; max_PP.H4=0.085041
+VISUAL_CONTRACTS	Published-prototype contracts exist for all reviewed figure groups	PASS	['config/gate2_review_figure_contract.tsv', 'config/gate3_review_figure_contract.tsv', 'config/gate5_figure_contract.tsv', 'config/gate15_review_figure_contract.tsv', 'config/gate16_review_figure_contract.tsv', 'config/gate17_review_figure_contract.tsv', 'config/figure5_review_contract.tsv', 'config/figure6_review_contract.tsv', 'config/figure7_review_contract.tsv']

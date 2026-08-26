@@ -1,0 +1,5 @@
+dataset	input_rows	modeled_rows	preprocessing
+GSE156565	25759	25759	official processed matrix + locked GPL16686 HGNC map
+GSE248490	60613	13895	raw counts + CPM filter + TMM + voom
+GSE289237	19397	12007	raw counts + CPM filter + TMM + voom
+GSE261434	24018	13917	raw counts + CPM filter + TMM + voom

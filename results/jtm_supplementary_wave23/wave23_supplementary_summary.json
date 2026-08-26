@@ -1,0 +1,72 @@
+{
+  "supplementary_figures_assigned": 22,
+  "supplementary_figures_cited": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    14,
+    16,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "legends_present": [
+    20,
+    21,
+    22
+  ],
+  "legend_gap": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "source_gap": [
+    3
+  ],
+  "directory_selection_needed": [],
+  "submission_composites_found": 0,
+  "candidate_pdfs_inspected": 93,
+  "candidate_rasters_inspected": 0,
+  "candidate_pdfs_unembedded_fonts": 58,
+  "candidate_pdfs_min_text_below_6pt": 17,
+  "candidate_pdfs_text_overflow": 4,
+  "supplementary_table_sections": [
+    1,
+    4,
+    6,
+    10
+  ],
+  "supplementary_table_citations": [
+    1,
+    4,
+    6,
+    10
+  ],
+  "missing_cited_table_sections": [],
+  "uncited_table_sections": []
+}

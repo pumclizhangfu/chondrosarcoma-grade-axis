@@ -1,0 +1,2 @@
+status	directional_support	n_cases	positive_cases	median_case_effect	mean_case_effect	one_sided_signflip_p	signflip_permutations	s100b_eligible_cases	s100b_positive_cases	technical_qc_all_cases_evaluable	technical_qc_positive_cases	interpretation
+COMPLETE_NOT_DIRECTIONALLY_SUPPORTIVE	False	4	1	-0.7346581369	-0.8294166636	0.9375	16	3	0	False	1	Post-external explanatory support only; four-case targeted CTA GeoMx cohort

@@ -1,0 +1,5 @@
+outer_split_id	held_out_center	selected_workflow_id	selected_label	selected_inner_auc	successful_workflows	marker_decision
+LOCO_CN	CN	ML015	SVM	0.8328912466843501	112	COMPONENT_FAILURE
+LOCO_LY	LY	ML067	glmBoost+Stepglm (backward)	0.8194444444444444	113	PASS
+LOCO_TE	TE	ML020	GBM	0.8702380952380953	93	COMPONENT_FAILURE
+LOCO_TR	TR	ML088	Stepglm (backward)+glmBoost	0.7511111111111111	112	COMPONENT_FAILURE

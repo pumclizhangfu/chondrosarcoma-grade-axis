@@ -1,0 +1,5 @@
+candidate	direction	expected_direction_patient_n	patient_n	exact_two_sided_sign_test_p	median_patient_core_delta	real_directional_magnitude	randomized_directional_magnitude	real_exceeds_randomized	reciprocal_core_gene_n_candidate	label
+FOXM1	OE	5	6	0.21875	5.41438038669852e-05	5.41438038669852e-05	0.0001408684882105	False	0	FOXM1 OE
+FOXM1	KO	2	6	0.6875	0.0	-0.0	-0.0	False	0	FOXM1 KO
+MYC	OE	4	6	0.6875	0.0052879516461417	0.0052879516461417	0.0996040230919815	False	3	MYC OE
+MYC	KO	4	6	0.6875	-0.0016869018392254	0.0016869018392254	-0.0004145445924185	True	3	MYC KO

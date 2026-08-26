@@ -1,0 +1,12 @@
+{
+  "package": "${PROJECT_ROOT}/external_review_package_chatgpt_deep_research_JTM_wave62_20260825",
+  "zip": "${PROJECT_ROOT}/ChatGPT_深度研究外审包_JTM_Wave62_20260825.zip",
+  "package_files": 48,
+  "main_figure_pdfs": 6,
+  "main_review_pages": 6,
+  "supplementary_review_pages": 58,
+  "package_checks_passed": 9,
+  "package_checks_total": 9,
+  "zip_bytes": 55539762,
+  "zip_sha256": "0a1da28fcca9bc2aefd07152ec480ab586982d7b2d9eb5c8f45eb9ffd24d8eb0"
+}

@@ -1,0 +1,11 @@
+{
+  "decision": "PASS",
+  "outer_folds_completed": 5,
+  "permutation_id": "P059",
+  "runtime_seconds": 1665.1255534579977,
+  "selected_prediction_rows": 56,
+  "selected_process_auc": 0.39517345399698345,
+  "selected_process_auprc": 0.2758110841106666,
+  "selected_process_brier": 0.24034480029665267,
+  "workflow_inner_failures": 0
+}

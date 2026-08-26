@@ -1,0 +1,14 @@
+section	parameter	frozen_value
+cohorts	analysis	E-MTAB-7264 and GSE299759 analyzed separately with no pooled residual model
+gene_sets	source	MSigDB Hallmark v2026.1.Hs official symbol GMT
+gene_sets	sets	HALLMARK_E2F_TARGETS and HALLMARK_G2M_CHECKPOINT
+pathway_score	definition	within each cohort z-transform each member gene across samples then take unweighted mean; standardize each pathway score across samples
+cell_cycle	composite	arithmetic mean of standardized E2F Targets and G2M Checkpoint scores
+core12	score	within each cohort z-transform each frozen core gene across samples then take unweighted mean
+residual	definition	residuals from core12_score ~ composite_cell_cycle fitted separately within each cohort; grade excluded
+grade_models	development	standardized outcome ~ documented center + G3 indicator
+grade_models	external	standardized outcome ~ G3 indicator
+statistics	family	three outcomes per cohort: raw core12, composite cell cycle, residual core12; BH within cohort
+effect	report	standardized coefficient, parametric 95% CI, P, BH, partial R2, and 2000 stratified patient-bootstrap partial-R2 CI
+interpretation	recurrence	residual grade information requires positive residual coefficient and BH<0.05 in both cohorts
+prohibited	changes	no grade in residualization; no phenotype-tuned gene deletion; no feature retraining or dichotomization

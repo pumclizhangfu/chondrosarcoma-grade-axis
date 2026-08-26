@@ -1,0 +1,16 @@
+figure	panel	source_asset	published_prototype	wave65_action	statistics_changed
+3	A	figures/jtm_main_figure3_wave42/panels/Figure_3A_external_probability_Guler_Xu_deepbrick.pdf	Published patient-probability box/point grammar	Retain frozen external distribution	False
+3	B	figures/jtm_main_figure3_wave42/panels/Figure_3B_external_ROC_Bock2024_Fig2_target.pdf	Bock et al. external ROC grammar	Retain frozen external discrimination	False
+3	C	figures/jtm_supplement_wave64_chrome_candidate/panels/Figure_3C_model30_CHROME_scatter_main_candidate.pdf	Jung et al. Nature Communications 2019 Figure 1a scatter grammar	Retain paired RNA-CHROME primary result	False
+3	D	figures/jtm_main_figure3_wave42/panels/Figure_3D_rank_score_ROC_Xu2026_target.pdf	Xu et al. ROC sensitivity grammar	Retain post-hoc platform-robust sensitivity	False
+3	E	figures/jtm_main_figures_wave65_positive_core_candidate/panels/Figure_3E_CHROME_patient_tracks_Cardoso2026.pdf	Cardoso et al. Genes Chromosomes Cancer 2026 Figure 4E ordered-patient track grammar	Promote same-patient orthogonal convergence; move three-cohort forest to supplement	False
+5	A	figures/jtm_main_figure5_wave51/panels/Figure_5A_FOXM1_patient_violins_Barkley_Nicolle.pdf	Barkley/Nicolle filled patient-distribution grammar	Retain cross-cohort FOXM1 activity	False
+5	B	figures/jtm_main_figure5_wave50/panels/Figure_5B_pathway_bubble_Xu2026_vik.pdf	Xu et al. activity bubble-matrix grammar	Retain overlap-free E2F/G2M and p53 activities	False
+5	C	figures/jtm_main_figure5_wave51/panels/Figure_5C_TF_core_circular_network_Xu2026.pdf	Xu et al. circular regulatory-network grammar	Retain inferred nomination as a supporting panel	False
+5	D	figures/gate23/publication_v10/G23_F03_WGCNA_preservation_dotmatrix_v10.pdf	Published module-preservation dot-matrix grammar	Promote bidirectional module preservation; replace failed virtual perturbation	False
+5	E	figures/jtm_main_figure5_wave51/panels/Figure_5E_Kim2020_exact_BroadGSEA_facsimile.pdf	Kim et al. Broad-GSEA grammar	Retain all six disease-matched perturbation contrasts	False
+6	A	figures/jtm_main_figures_wave65_positive_core_candidate/panels/Figure_6A_Core12_KM_Nicolle_landscape.pdf	Nicolle et al. Nature Communications 2019 Figure 4e Kaplan-Meier curve with number-at-risk table	Promote exploratory development-cohort OS association; refit frozen source to landscape slot	False
+6	B	figures/gate15/G15_F02C_separate_univariable_cox_forest.pdf	Nicolle et al. Nature Communications 2019 Figure 4f forest grammar	Promote continuous Core12 OS effect with clinical comparators	False
+6	C	figures/jtm_main_figures_wave65_positive_core_candidate/panels/Figure_6C_LIANA_landscape_protocol_Fig4.pdf	LIANA tensor-cell2cell protocol Figure 4 dot-plot grammar	Promote patient-recurrent communication hypotheses	False
+6	D	figures/jtm_main_figure6_wave53/panels/Figure_6E_CAL78_dependency_probability_Bailey2023_grammar.pdf	Bailey et al. dependency probability-effect grammar	Promote frozen robust-dependency gate	False
+6	E	figures/jtm_main_figures_wave65_positive_core_candidate/panels/Figure_6E_CAL78_core12_ranked_bar_Xu2026.pdf	Xu et al. Journal of Translational Medicine 2026 Figure 5B ranked horizontal-bar grammar	Promote all 12 frozen Core12 effect magnitudes; probability remains in panel D	False

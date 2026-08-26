@@ -1,0 +1,119 @@
+check	pass	observed	expected	tolerance
+fingerprint::results/gate4/emtab7264_rma_unambiguous_gene_matrix_G2_G3_development.tsv.gz	True	c4b39a7c4d5a8c20b260d8d395ba32c5420b1837e2c444fe7ba31fa8f3486520	c4b39a7c4d5a8c20b260d8d395ba32c5420b1837e2c444fe7ba31fa8f3486520	
+fingerprint::results/gate4/emtab7264_G2_G3_development_sample_map.tsv	True	bc8af3d4fadfbf5873484f592ebc2ba21f16081712d3c69e9b1cf432700b7484	bc8af3d4fadfbf5873484f592ebc2ba21f16081712d3c69e9b1cf432700b7484	
+fingerprint::results/gate17/gate17_external_full_gene_log2cpm.tsv.gz	True	9cfdad682c6e765a48ef59ff1538aff9f3f1c86c5bbf53b9c6516eda2939a818	9cfdad682c6e765a48ef59ff1538aff9f3f1c86c5bbf53b9c6516eda2939a818	
+fingerprint::results/gate17/gate17_external_feature_scores.tsv	True	e3d6d505c04e2221eb253483c91e8880f54f93533e214c667fce35069d1be485	e3d6d505c04e2221eb253483c91e8880f54f93533e214c667fce35069d1be485	
+fingerprint::results/gate21/gate21_gse303334_log2cpm_gene_matrix.tsv.gz	True	190ef516e31176246d58ef13134c5fecedf2392930c51b3cc9bd0c3b572081e2	190ef516e31176246d58ef13134c5fecedf2392930c51b3cc9bd0c3b572081e2	
+fingerprint::config/gate21_sample_lock.tsv	True	8d6d508c073258c7207b7f13f1e6f2cf9e2c6c874bc025c74557d4dc31aa7fc1	8d6d508c073258c7207b7f13f1e6f2cf9e2c6c874bc025c74557d4dc31aa7fc1	
+fingerprint::results/gate7/gate7_patient_malignant_log2cpm.tsv	True	03c1b6555f79038219622758c1e8ae839bbd3b508edbfe094e8bccc8f553f826	03c1b6555f79038219622758c1e8ae839bbd3b508edbfe094e8bccc8f553f826	
+fingerprint::results/gate7/gate7_patient_malignant_pseudobulk_scores.tsv	True	f041eecc6c3302851566f47db19ce1708abe14d033fc449bd981c9a381db0447	f041eecc6c3302851566f47db19ce1708abe14d033fc449bd981c9a381db0447	
+fingerprint::config/gate22_sample_lock.tsv	True	0f98c65b2b298ba4ad4ec433d1acc14e2ccf8ed31b4deeeb6cc2dd94dbab0abc	0f98c65b2b298ba4ad4ec433d1acc14e2ccf8ed31b4deeeb6cc2dd94dbab0abc	
+fingerprint::results/gate22/gate22_GSE156565_normalized_log_expression.tsv.gz	True	dfb2d968681ee67828e2e4f6e14bb972f18e1b3c7b7dc3aeb40a1993f8ab8380	dfb2d968681ee67828e2e4f6e14bb972f18e1b3c7b7dc3aeb40a1993f8ab8380	
+fingerprint::results/gate22/gate22_GSE248490_normalized_log_expression.tsv.gz	True	b3e815e8f125a2bd2c3fd56f4b1c7359d4beebae1a7d6de92ae1f7859c52e601	b3e815e8f125a2bd2c3fd56f4b1c7359d4beebae1a7d6de92ae1f7859c52e601	
+fingerprint::results/gate22/gate22_GSE289237_normalized_log_expression.tsv.gz	True	fd1317e67b9b02b11cba8def451b2b0b2c89beb14c3f8a731567a59fdb253fba	fd1317e67b9b02b11cba8def451b2b0b2c89beb14c3f8a731567a59fdb253fba	
+fingerprint::results/gate22/gate22_GSE261434_normalized_log_expression.tsv.gz	True	719e0b3a736312d6c556f6f257c02f0334248659e3d7162c2e83d85745a3d21f	719e0b3a736312d6c556f6f257c02f0334248659e3d7162c2e83d85745a3d21f	
+fingerprint::results/gate8/gate8_tf_prior_two_resource_consensus_all.tsv	True	1ac0f5b171d9b2d71fbd602381be210069cb0cfe99951626c57265995cfe7ac6	1ac0f5b171d9b2d71fbd602381be210069cb0cfe99951626c57265995cfe7ac6	
+fingerprint::results/gate3/gse184118_cnmf_program_top_genes.tsv	True	49cabd11996fe2caf3421202c83451b9abdc50e35c32897ff5c400bcfc1b86f5	49cabd11996fe2caf3421202c83451b9abdc50e35c32897ff5c400bcfc1b86f5	
+fingerprint::config/msigdb_hallmark_v2026.1.Hs.symbols.gmt	True	eecaf6dad908334ae885406ec72bdc0646d8917588ed7c219fac92fc5363f596	eecaf6dad908334ae885406ec72bdc0646d8917588ed7c219fac92fc5363f596	
+fingerprint::results/gate23/gate23_dorothea_human_ABC.tsv	True	1b05ab7381b36debed2c209cbe396a892237aa55ab95b894baef32e07071165d	1b05ab7381b36debed2c209cbe396a892237aa55ab95b894baef32e07071165d	
+fingerprint::results/gate23/gate23_progeny_human_top500.tsv	True	b17b86f6e5c4ff8fa051002a37cffdf8bc2c9a49a17c08265b0b8b4fda4b8879	b17b86f6e5c4ff8fa051002a37cffdf8bc2c9a49a17c08265b0b8b4fda4b8879	
+fingerprint::config/gate23_analysis_lock.tsv	True	aace6dd3af0daf78f4e3998a60b2d07c1cdcbaa7d1b4047fa239f9793f7989e6	aace6dd3af0daf78f4e3998a60b2d07c1cdcbaa7d1b4047fa239f9793f7989e6	
+fingerprint::config/gate23_figure_contract.tsv	True	c827db3bf8bbabe2792632178b9c9dcf42b7745f2b5fc3b106423dad5c7e8362	c827db3bf8bbabe2792632178b9c9dcf42b7745f2b5fc3b106423dad5c7e8362	
+fingerprint::config/gate23_candidate_tf_lock.tsv	True	96112fdd972876ddf21ce89df7eb0737450e6f774d8c779f8231dd30f233b48d	96112fdd972876ddf21ce89df7eb0737450e6f774d8c779f8231dd30f233b48d	
+fingerprint::config/gate23_module_lock.tsv	True	2035c92f96ab980f2b8098df3daf334f9f5bbe651c02971c019b449b6a639620	2035c92f96ab980f2b8098df3daf334f9f5bbe651c02971c019b449b6a639620	
+fingerprint::config/gate23_resource_lock.tsv	True	3946a73b09ab5fa179dc051b96e3ba4bb14f7afbd57ca99cc20cd6c5524c7438	3946a73b09ab5fa179dc051b96e3ba4bb14f7afbd57ca99cc20cd6c5524c7438	
+fingerprint::scripts/gate23/01_run_gate23_regulatory_preservation.R	True	46022fccc18dae4ec3370c448fbb43492a3b3c45a8b2a796292af6c1bbff2034	46022fccc18dae4ec3370c448fbb43492a3b3c45a8b2a796292af6c1bbff2034	
+fingerprint::reports/66_gate23_regulatory_activity_module_preservation_preregistration.md	True	30b96740b22cb03168bda3b16433d54657415fdc850ca23df1411177c6ca54ef	30b96740b22cb03168bda3b16433d54657415fdc850ca23df1411177c6ca54ef	
+DoRothEA_rows	True	13223	13223	
+PROGENy_rows	True	7000	7000	
+PROGENy_pathways	True	14	14	
+candidate_TF_count	True	14	14	
+Core12_count	True	12	12	
+P7_count	True	30	30	
+CHD1_retained_not_evaluable	True	0	0	
+activity_replay::E-MTAB-7264::TF	True	2.4433788325950445e-12	0	2e-10
+activity_replay::E-MTAB-7264::PROGENy	True	7.574385563202668e-12	0	2e-10
+activity_replay::E-MTAB-7264::Hallmark	True	3.774758283725532e-15	0	2e-10
+activity_replay::GSE299759::TF	True	2.587263736586465e-12	0	2e-10
+activity_replay::GSE299759::PROGENy	True	6.137312880127865e-12	0	2e-10
+activity_replay::GSE299759::Hallmark	True	3.9968028886505635e-15	0	2e-10
+activity_replay::GSE303334::TF	True	3.1459279625778436e-12	0	2e-10
+activity_replay::GSE303334::PROGENy	True	5.272227099339943e-12	0	2e-10
+activity_replay::GSE303334::Hallmark	True	6.106226635438361e-16	0	2e-10
+bulk_effect_replay::hedges_g	True	3.6193270602780103e-14	0	2e-10
+bulk_effect_replay::model_beta	True	3.4361402612148595e-14	0	2e-10
+bulk_effect_replay::p_value	True	7.649436639667329e-14	0	2e-10
+bulk_effect_replay::BH_family_cohort	True	8.959499808725013e-14	0	2e-10
+bulk_support_rule	True	4	4	
+bulk_supported_count::TF	True	1	1	
+bulk_supported_count::PROGENy	True	1	1	
+bulk_supported_count::Hallmark	True	2	2	
+ordinal_tau_replay	True	4.440892098500626e-16	0	2e-12
+ordinal_permutation_independent_50k	True	0.005665538660966973	0	.025 Monte Carlo tolerance
+ordinal_reported_BH::Hallmark	True	1.1102230246251565e-16	0	2e-12
+ordinal_reported_BH::PROGENy	True	9.992007221626409e-16	0	2e-12
+ordinal_reported_BH::TF	True	0.0	0	2e-12
+perturbation_activity_replay::GSE156565::TF	True	1.8758328224066645e-12	0	2e-10
+perturbation_activity_replay::GSE156565::PROGENy	True	2.234656903965515e-12	0	2e-10
+perturbation_activity_replay::GSE156565::Hallmark	True	3.552713678800501e-15	0	2e-10
+perturbation_activity_replay::GSE248490::TF	True	6.337153024560394e-13	0	2e-10
+perturbation_activity_replay::GSE248490::PROGENy	True	2.028599510595086e-12	0	2e-10
+perturbation_activity_replay::GSE248490::Hallmark	True	1.1102230246251565e-15	0	2e-10
+perturbation_activity_replay::GSE289237::TF	True	5.422329252269265e-13	0	2e-10
+perturbation_activity_replay::GSE289237::PROGENy	True	5.879741138414829e-13	0	2e-10
+perturbation_activity_replay::GSE289237::Hallmark	True	5.551115123125783e-16	0	2e-10
+perturbation_activity_replay::GSE261434::TF	True	8.57980353430321e-13	0	2e-10
+perturbation_activity_replay::GSE261434::PROGENy	True	8.908429549592256e-13	0	2e-10
+perturbation_activity_replay::GSE261434::Hallmark	True	8.881784197001252e-16	0	2e-10
+perturbation_effect_replay::hedges_g_treatment_minus_control	True	6.039613253960852e-13	0	2e-10
+perturbation_effect_replay::p_value	True	6.811218256075335e-14	0	2e-10
+perturbation_effect_replay::BH_global_family	True	7.915890165577366e-14	0	2e-10
+cross_layer_closed_count	True	0	0	
+all_bulk_supported_retained_in_closure	True	4	4	
+WGCNA_background_size	True	3019	3019	
+WGCNA_background_set	True	0	0	
+WGCNA_RDS_extraction::Core12::E-MTAB-7264_to_GSE299759	True	3.907985046680551e-14	0	2e-10
+WGCNA_RDS_extraction::P7_top30::E-MTAB-7264_to_GSE299759	True	1.5987211554602254e-14	0	2e-10
+WGCNA_RDS_extraction::Core12::GSE299759_to_E-MTAB-7264	True	3.552713678800501e-15	0	2e-10
+WGCNA_RDS_extraction::P7_top30::GSE299759_to_E-MTAB-7264	True	4.618527782440651e-14	0	2e-10
+module_pairwise_correlation_sanity::Core12	True	0.07283164596597434	finite	
+module_pairwise_correlation_sanity::P7_top30	True	0.4838883162739435	finite	
+primary_module_preserved_count	True	2	2	
+primary_max_Zsummary	True	8.07603481226753	8.07603481226753	1e-12
+gate_status	True	COMPLETE_PARTIAL_SUPPORT_ONLY	COMPLETE_PARTIAL_SUPPORT_ONLY	
+figure_file_count	True	10	10	
+figure_exists::G23_F01_candidate_TF_effect_heatmap.pdf	True	True	True	
+figure_hash::G23_F01_candidate_TF_effect_heatmap.pdf	True	b147c613952d7626727c3c0f00b80c7bdc5aa0fe9c75eb0f26a7cac7252831ca	b147c613952d7626727c3c0f00b80c7bdc5aa0fe9c75eb0f26a7cac7252831ca	
+figure_pdf_pages::G23_F01_candidate_TF_effect_heatmap.pdf	True	1	1	
+figure_pdf_size::G23_F01_candidate_TF_effect_heatmap.pdf	True	(481.0, 283.0)	(481.8897637795276, 283.46456692913387)	1.2 pt
+figure_exists::G23_F01_candidate_TF_effect_heatmap.png	True	True	True	
+figure_hash::G23_F01_candidate_TF_effect_heatmap.png	True	bd0fa118298d056508861b1786a23e8af0696e48e21710cf5210a91b7726cb3e	bd0fa118298d056508861b1786a23e8af0696e48e21710cf5210a91b7726cb3e	
+figure_png_size::G23_F01_candidate_TF_effect_heatmap.png	True	(4009, 2359)	(4008, 2358)	2 px
+figure_exists::G23_F02_pathway_effect_bubble.pdf	True	True	True	
+figure_hash::G23_F02_pathway_effect_bubble.pdf	True	5f7328ee02aeaf605d44f47b6345a2dff0a49b820d217649434d80c3c5f4100b	5f7328ee02aeaf605d44f47b6345a2dff0a49b820d217649434d80c3c5f4100b	
+figure_pdf_pages::G23_F02_pathway_effect_bubble.pdf	True	1	1	
+figure_pdf_size::G23_F02_pathway_effect_bubble.pdf	True	(481.0, 283.0)	(481.8897637795276, 283.46456692913387)	1.2 pt
+figure_exists::G23_F02_pathway_effect_bubble.png	True	True	True	
+figure_hash::G23_F02_pathway_effect_bubble.png	True	e7082bfbf6a587707d32ac90a734285ee271f5e58369fddaf22672ff16150465	e7082bfbf6a587707d32ac90a734285ee271f5e58369fddaf22672ff16150465	
+figure_png_size::G23_F02_pathway_effect_bubble.png	True	(4009, 2359)	(4008, 2358)	2 px
+figure_exists::G23_F03_WGCNA_module_preservation.pdf	True	True	True	
+figure_hash::G23_F03_WGCNA_module_preservation.pdf	True	4b3e3e8135a8231fdfda97b9aaa7994fca76576d6d69c6a6a1dcaa0eba7d7dae	4b3e3e8135a8231fdfda97b9aaa7994fca76576d6d69c6a6a1dcaa0eba7d7dae	
+figure_pdf_pages::G23_F03_WGCNA_module_preservation.pdf	True	1	1	
+figure_pdf_size::G23_F03_WGCNA_module_preservation.pdf	True	(481.0, 221.0)	(481.8897637795276, 221.10236220472444)	1.2 pt
+figure_exists::G23_F03_WGCNA_module_preservation.png	True	True	True	
+figure_hash::G23_F03_WGCNA_module_preservation.png	True	fb6a13a1c49ba2b768056e9e15d55391963787e85fb29c670f6fe614b7c239c2	fb6a13a1c49ba2b768056e9e15d55391963787e85fb29c670f6fe614b7c239c2	
+figure_png_size::G23_F03_WGCNA_module_preservation.png	True	(4009, 1842)	(4008, 1842)	2 px
+figure_exists::G23_F04_module_effect_forest.pdf	True	True	True	
+figure_hash::G23_F04_module_effect_forest.pdf	True	8092d82616d16a9d54d8d538d5e887951f786d0342dcbcbd278b728407510cfb	8092d82616d16a9d54d8d538d5e887951f786d0342dcbcbd278b728407510cfb	
+figure_pdf_pages::G23_F04_module_effect_forest.pdf	True	1	1	
+figure_pdf_size::G23_F04_module_effect_forest.pdf	True	(340.0, 340.0)	(340.15748031496065, 340.15748031496065)	1.2 pt
+figure_exists::G23_F04_module_effect_forest.png	True	True	True	
+figure_hash::G23_F04_module_effect_forest.png	True	59e136a02895509a3124fd747fe4af39ea4d3b748d585b12c3c98922f72c9872	59e136a02895509a3124fd747fe4af39ea4d3b748d585b12c3c98922f72c9872	
+figure_png_size::G23_F04_module_effect_forest.png	True	(2834, 2834)	(2833, 2833)	2 px
+figure_exists::G23_F05_perturbation_activity_heatmap.pdf	True	True	True	
+figure_hash::G23_F05_perturbation_activity_heatmap.pdf	True	c87f7682ec89ed632e31e6a211392dbdda5e40d7c3c2a468da63ac971b62d532	c87f7682ec89ed632e31e6a211392dbdda5e40d7c3c2a468da63ac971b62d532	
+figure_pdf_pages::G23_F05_perturbation_activity_heatmap.pdf	True	1	1	
+figure_pdf_size::G23_F05_perturbation_activity_heatmap.pdf	True	(481.0, 317.0)	(481.8897637795276, 317.4803149606299)	1.2 pt
+figure_exists::G23_F05_perturbation_activity_heatmap.png	True	True	True	
+figure_hash::G23_F05_perturbation_activity_heatmap.png	True	b65176954874224bf1d63902dfbf45c34c566a4e1dc39b605455bdb1568e9b4b	b65176954874224bf1d63902dfbf45c34c566a4e1dc39b605455bdb1568e9b4b	
+figure_png_size::G23_F05_perturbation_activity_heatmap.png	True	(4009, 2642)	(4008, 2642)	2 px

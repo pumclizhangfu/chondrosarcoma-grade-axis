@@ -1,0 +1,6 @@
+accession	gene_set	requested	common_universe_observed	minimum_required	missing_from_common_universe	coverage_pass
+GSE267139	core12_score	12	12	12		True
+GSE267139	p7_top30_score	30	30	30		True
+GSE267139	overlapfree_e2f_score	193	191	155	H2AX;H2AZ1	True
+GSE267139	overlapfree_g2m_score	191	185	153	H2AX;H2AZ1;H2AZ2;H2BC12;PRP4K;PTTG3P	True
+GSE267139	cartilage_context_score	7	7	7		True

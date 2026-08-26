@@ -1,0 +1,26 @@
+accession	sample_accession	sample_title	source_class	protocol_arm	state_or_week	replicate_label	source_name	n_matrix_bundle_files	matrix_bundle_bytes
+GSE267139	GSM8260769	Human PSC-derived cartilage treated with TGFB3 for 2 weeks_1	hPSC_derived	TGFB3	week_02	1	In vitro cultured human PSC-derived cartilage tissue	3	48732184
+GSE267139	GSM8260770	Human PSC-derived cartilage treated with TGFB3 for 2 weeks_2	hPSC_derived	TGFB3	week_02	2	In vitro cultured human PSC-derived cartilage tissue	3	42177805
+GSE267139	GSM8260771	Human PSC-derived cartilage treated with TGFB3 for 2 weeks followed by BMP4 for 2 weeks	hPSC_derived	TGFB3_to_BMP4	week_04	1_only	In vitro cultured human PSC-derived cartilage tissue	3	54976747
+GSE267139	GSM8260772	Human PSC-derived cartilage treated with TGFB3 for 4 weeks_1	hPSC_derived	TGFB3	week_04	1	In vitro cultured human PSC-derived cartilage tissue	3	41306562
+GSE267139	GSM8260773	Human PSC-derived cartilage treated with TGFB3 for 4 weeks_2	hPSC_derived	TGFB3	week_04	2	In vitro cultured human PSC-derived cartilage tissue	3	46709281
+GSE267139	GSM8260774	Human PSC-derived cartilage treated with TGFB3 for 2 weeks followed by BMP4 for 4 weeks_1	hPSC_derived	TGFB3_to_BMP4	week_06	1	In vitro cultured human PSC-derived cartilage tissue	3	66750487
+GSE267139	GSM8260775	Human PSC-derived cartilage treated with TGFB3 for 2 weeks followed by BMP4 for 4 weeks_2	hPSC_derived	TGFB3_to_BMP4	week_06	2	In vitro cultured human PSC-derived cartilage tissue	3	78941622
+GSE267139	GSM8260776	Human PSC-derived cartilage treated with TGFB3 for 6 weeks_1	hPSC_derived	TGFB3	week_06	1	In vitro cultured human PSC-derived cartilage tissue	3	55907227
+GSE267139	GSM8260777	Human PSC-derived cartilage treated with TGFB3 for 6 weeks_2	hPSC_derived	TGFB3	week_06	2	In vitro cultured human PSC-derived cartilage tissue	3	66640682
+GSE267139	GSM8260778	Human PSC-derived cartilage treated with TGFB3 for 2 weeks followed by BMP4 for 6 weeks_1	hPSC_derived	TGFB3_to_BMP4	week_08	1	In vitro cultured human PSC-derived cartilage tissue	3	18887629
+GSE267139	GSM8260779	Human PSC-derived cartilage treated with TGFB3 for 2 weeks followed by BMP4 for 6 weeks_2	hPSC_derived	TGFB3_to_BMP4	week_08	2	In vitro cultured human PSC-derived cartilage tissue	3	17353826
+GSE267139	GSM8260780	Human PSC-derived cartilage treated with TGFB3 for 8 weeks_1	hPSC_derived	TGFB3	week_08	1	In vitro cultured human PSC-derived cartilage tissue	3	45902649
+GSE267139	GSM8260781	Human PSC-derived cartilage treated with TGFB3 for 8 weeks_2	hPSC_derived	TGFB3	week_08	2	In vitro cultured human PSC-derived cartilage tissue	3	22814695
+GSE267139	GSM8260782	Human PSC-derived cartilage treated with TGFB3 for 2 weeks followed by BMP4 for 8 weeks_1	hPSC_derived	TGFB3_to_BMP4	week_10	1	In vitro cultured human PSC-derived cartilage tissue	3	25925743
+GSE267139	GSM8260783	Human PSC-derived cartilage treated with TGFB3 for 2 weeks followed by BMP4 for 8 weeks_2	hPSC_derived	TGFB3_to_BMP4	week_10	2	In vitro cultured human PSC-derived cartilage tissue	3	31405786
+GSE267139	GSM8260784	Human PSC-derived cartilage treated with TGFB3 for 10 weeks_1	hPSC_derived	TGFB3	week_10	1	In vitro cultured human PSC-derived cartilage tissue	3	50514903
+GSE267139	GSM8260785	Human PSC-derived cartilage treated with TGFB3 for 10 weeks_2	hPSC_derived	TGFB3	week_10	2	In vitro cultured human PSC-derived cartilage tissue	3	65671651
+GSE267139	GSM8260786	Human PSC-derived cartilage treated with TGFB3 for 2 weeks followed by BMP4 for 10 weeks_1	hPSC_derived	TGFB3_to_BMP4	week_12	1	In vitro cultured human PSC-derived cartilage tissue	3	15351252
+GSE267139	GSM8260787	Human PSC-derived cartilage treated with TGFB3 for 2 weeks followed by BMP4 for 10 weeks_2	hPSC_derived	TGFB3_to_BMP4	week_12	2	In vitro cultured human PSC-derived cartilage tissue	3	27362831
+GSE267139	GSM8260788	Human PSC-derived cartilage treated with TGFB3 for 12 weeks_1	hPSC_derived	TGFB3	week_12	1	In vitro cultured human PSC-derived cartilage tissue	3	24937647
+GSE267139	GSM8260789	Human PSC-derived cartilage treated with TGFB3 for 12 weeks_2	hPSC_derived	TGFB3	week_12	2	In vitro cultured human PSC-derived cartilage tissue	3	50832470
+GSE267139	GSM8260790	Human PSC-derived cartilage treated with TGFB3 for 10 weeks followed by BMP4 for 2 weeks_1	hPSC_derived	TGFB3_to_BMP4	week_12	1	In vitro cultured human PSC-derived cartilage tissue	3	17442949
+GSE267139	GSM8260791	Human PSC-derived cartilage treated with TGFB3 for 10 weeks followed by BMP4 for 2 weeks_2	hPSC_derived	TGFB3_to_BMP4	week_12	2	In vitro cultured human PSC-derived cartilage tissue	3	37041535
+GSE267139	GSM8260792	E59 human distal femur epiphysis	fetal_E59	fetal	epiphysis	not_applicable	distal femur	3	45976797
+GSE267139	GSM8260793	E59 human distal femur growth plate	fetal_E59	fetal	growth_plate	not_applicable	distal femur	3	54364357

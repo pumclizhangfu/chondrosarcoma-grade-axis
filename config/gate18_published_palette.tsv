@@ -1,0 +1,8 @@
+role	hex	published_source	panel	provenance
+development	#1F78B4	Nicolle et al. Nature Communications 2019	Fig.4f	exact dominant RGB from official panel
+external	#E31A1C	Nicolle et al. Nature Communications 2019	Fig.4f	exact dominant RGB from official panel
+g2	#1F78B4	Nicolle et al. Nature Communications 2019	Fig.4c-d	exact dominant RGB from official panel
+g3	#E31A1C	Nicolle et al. Nature Communications 2019	Fig.4c-d	exact dominant RGB from official panel
+alternating_row	#EDEDED	Nicolle et al. Nature Communications 2019	Fig.4f	exact dominant RGB from official panel
+ink	#000000	Nicolle et al. Nature Communications 2019	Fig.4c-f	exact RGB
+paper	#FFFFFF	Nicolle et al. Nature Communications 2019	Fig.4	exact RGB

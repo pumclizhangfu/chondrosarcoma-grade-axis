@@ -1,0 +1,33 @@
+check	pass	detail
+release_manifest_has_six_figures	True	rows=6; unique=6
+release_qc_all_pass	True	
+figure6_active_wave60_v1	True	wave60_v1
+figure6_release_matches_wave60_pdf	True	3f2f359deb0f48af71b0ced5fbfe261fe3a56622bbaf23b93e82b008a74bb591
+figure6_release_matches_wave60_png	True	4cf87623496f545176c8420c8f166fe340300fd9869651f46c6f875acd6d1a5c
+figure6_release_matches_wave60_tiff	True	0e7325bb3e68fed17cd364b32cef32ce51c28481d5a73f0c844a9b536045cda1
+figure1_unchanged_from_wave52	True	061bab30a72decd4127925bb2a1d2d8c068637f6e900ade812161477c47ddfbc
+figure2_unchanged_from_wave52	True	817cb2a07fc2383d42cdea01e6aabcb6392366919b9ea9a9069884947aabaa7d
+figure3_unchanged_from_wave52	True	e6eed9e12e57d040e0933713a06282eaaf7b1f156d016cc81d5cc850563a8014
+figure4_unchanged_from_wave52	True	7b7b2545247d93e451aa2436683230aa59d4afb922005fde632bac133fd097a3
+figure5_unchanged_from_wave52	True	8e6675fb3cc503bf0152ba18a2469b611f46a72369458835d5bc9429a5820d32
+combined_review_has_six_pages	True	pages=6
+new_figure6c_gene_display	True	all 1,965 measured genes
+overlap_free_reassigned_to_table_s13	True	0.9375 (Supplementary Table S13)
+tme_reassigned_to_figure_s16	True	Figure S16A,B
+dependency_mapped_to_figure6d	True	Figure 6D and Figure S11
+gdsc_mapped_to_figure6e	True	198/200 measured values (Figure 6E)
+mr_coloc_mapped_to_figure6f	True	Figure 6F; all estimates and regional panels are in Figure S19
+stale_overlap_free_figure6c	True	0.9375 (Figure 6C)
+stale_tme_figure6d	True	higher score (Figure 6D)
+stale_dependency_figure6e	True	Figure 6E and Figure S11
+stale_drug_tier_figure6f	True	eligible (Figure 6F)
+legend_panel_A_present	True	panel=A
+legend_panel_B_present	True	panel=B
+legend_panel_C_present	True	panel=C
+legend_panel_D_present	True	panel=D
+legend_panel_E_present	True	panel=E
+legend_panel_F_present	True	panel=F
+legend_names_wave61_and_wave60	True	Wave61 release; Figure 6 Wave60 v1
+legend_has_no_wave34_active_mapping	True	Wave34 v1
+legend_records_published_grammars	True	Ao; Bailey; Sharifnia; Li
+no_analysis_refit_in_release	True	refit_rows=0

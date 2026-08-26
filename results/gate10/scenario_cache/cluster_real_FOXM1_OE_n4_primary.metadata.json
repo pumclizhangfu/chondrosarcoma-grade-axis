@@ -1,0 +1,17 @@
+{
+  "scenario_id": "cluster_real_FOXM1_OE_n4_primary",
+  "candidate": "FOXM1",
+  "direction": "OE",
+  "grn_unit": "cluster",
+  "randomized": false,
+  "n_propagation": 4,
+  "dose_policy": "primary",
+  "perturb_value": 0.3367977751062272,
+  "celloracle_version": "0.20.0",
+  "cells": 5624,
+  "genes": 2000,
+  "random_seed": null,
+  "clip_delta_X": true,
+  "completed": true,
+  "elapsed_seconds": 8.64876389503479
+}

@@ -1,0 +1,145 @@
+{
+  "page_width_mm": 170.00000237358938,
+  "page_height_mm": 225.00000440809458,
+  "text_span_count": 221,
+  "minimum_text_size_pt": 4.599999904632568,
+  "maximum_text_size_pt": 9.0,
+  "font_names": [
+    "Arial-BoldMT",
+    "Arial-ItalicMT",
+    "ArialMT"
+  ],
+  "out_of_bounds_text_count": 0,
+  "out_of_bounds_text": [],
+  "statistics_refit": false,
+  "layout": [
+    {
+      "panel": "A",
+      "source_pdf": "figures/jtm_main_figure6_wave59/panels/Figure_6A_fullwidth_unified_v1.pdf",
+      "slot_x_mm": 6.0,
+      "slot_y_mm": 4.0,
+      "slot_width_mm": 158.0,
+      "slot_height_mm": 48.0,
+      "fitted_width_mm": 158.0,
+      "fitted_height_mm": 47.999997819559866,
+      "published_prototype": "Ao et al. 2026 Figure 1C heatmap grammar"
+    },
+    {
+      "panel": "B",
+      "source_pdf": "figures/jtm_main_figure6_wave59/panels/Figure_6B_unified_signed_heatmap_v1.pdf",
+      "slot_x_mm": 6.0,
+      "slot_y_mm": 55.0,
+      "slot_width_mm": 76.0,
+      "slot_height_mm": 38.0,
+      "fitted_width_mm": 76.0,
+      "fitted_height_mm": 38.0,
+      "published_prototype": "published effect-size heatmap grammar"
+    },
+    {
+      "panel": "C",
+      "source_pdf": "figures/jtm_main_figure6_wave59/panels/Figure_6C_compact_Ao2026_Fig1C_v1.pdf",
+      "slot_x_mm": 88.0,
+      "slot_y_mm": 55.0,
+      "slot_width_mm": 76.0,
+      "slot_height_mm": 38.0,
+      "fitted_width_mm": 76.0,
+      "fitted_height_mm": 38.0,
+      "published_prototype": "Ao et al. 2026 Figure 1C"
+    },
+    {
+      "panel": "D",
+      "source_pdf": "figures/jtm_main_figure6_wave59/panels/Figure_6D_compact_Bailey2023_Fig1c_v1.pdf",
+      "slot_x_mm": 6.0,
+      "slot_y_mm": 96.0,
+      "slot_width_mm": 158.0,
+      "slot_height_mm": 32.0,
+      "fitted_width_mm": 157.99999831782452,
+      "fitted_height_mm": 32.0,
+      "published_prototype": "Bailey et al. 2023 Figure 1c"
+    },
+    {
+      "panel": "E",
+      "source_pdf": "figures/jtm_main_figure6_wave59/panels/Figure_6E_compact_Sharifnia2019_Fig2a_v1.pdf",
+      "slot_x_mm": 6.0,
+      "slot_y_mm": 131.0,
+      "slot_width_mm": 158.0,
+      "slot_height_mm": 49.0,
+      "fitted_width_mm": 157.99999560574577,
+      "fitted_height_mm": 49.0,
+      "published_prototype": "Sharifnia et al. 2019 Figure 2a"
+    },
+    {
+      "panel": "F",
+      "source_pdf": "figures/jtm_main_figure6_wave59/panels/Figure_6F_compact_Li2025_Fig5A_v1.pdf",
+      "slot_x_mm": 6.0,
+      "slot_y_mm": 183.0,
+      "slot_width_mm": 158.0,
+      "slot_height_mm": 38.0,
+      "fitted_width_mm": 157.99999971668615,
+      "fitted_height_mm": 37.99999999999998,
+      "published_prototype": "Li et al. 2025 Figure 5A"
+    }
+  ],
+  "panel_audit": [
+    {
+      "panel": "A",
+      "width_mm": 158.0000027126736,
+      "height_mm": 47.99999864366319,
+      "minimum_text_pt": 4.800000190734863,
+      "maximum_text_pt": 5.300000190734863,
+      "out_of_bounds_text_count": 0,
+      "out_of_bounds_text": "",
+      "fonts": "ArialMT"
+    },
+    {
+      "panel": "B",
+      "width_mm": 76.00000144110784,
+      "height_mm": 38.00000072055392,
+      "minimum_text_pt": 4.800000190734863,
+      "maximum_text_pt": 5.199999809265137,
+      "out_of_bounds_text_count": 0,
+      "out_of_bounds_text": "",
+      "fonts": "ArialMT"
+    },
+    {
+      "panel": "C",
+      "width_mm": 76.00000144110784,
+      "height_mm": 38.00000072055392,
+      "minimum_text_pt": 5.0,
+      "maximum_text_pt": 5.800000190734863,
+      "out_of_bounds_text_count": 0,
+      "out_of_bounds_text": "",
+      "fonts": "ArialMT"
+    },
+    {
+      "panel": "D",
+      "width_mm": 158.0000027126736,
+      "height_mm": 32.000000890096025,
+      "minimum_text_pt": 5.099999904632568,
+      "maximum_text_pt": 5.699999809265137,
+      "out_of_bounds_text_count": 0,
+      "out_of_bounds_text": "",
+      "fonts": "ArialMT"
+    },
+    {
+      "panel": "E",
+      "width_mm": 158.0000027126736,
+      "height_mm": 49.000002204047306,
+      "minimum_text_pt": 4.800000190734863,
+      "maximum_text_pt": 5.800000190734863,
+      "out_of_bounds_text_count": 0,
+      "out_of_bounds_text": "",
+      "fonts": "ArialMT"
+    },
+    {
+      "panel": "F",
+      "width_mm": 158.0000027126736,
+      "height_mm": 38.00000072055392,
+      "minimum_text_pt": 4.599999904632568,
+      "maximum_text_pt": 6.900000095367432,
+      "out_of_bounds_text_count": 0,
+      "out_of_bounds_text": "",
+      "fonts": "Arial-BoldMT | Arial-ItalicMT | ArialMT"
+    }
+  ]
+}

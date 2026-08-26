@@ -1,0 +1,2 @@
+asset	db_version	source_url	bytes	MD5	retrieved_on	extraction_script
+MSigDB full release archive	2026.1.Hs	https://zenodo.org/records/18968178/files/msigdb.2026.1.zip?download=1	44335790	512ba99c6827141a9d471972b812d4ac	2026-08-26	scripts/wave80/00_extract_extended_cell_cycle_membership.R

@@ -1,0 +1,6 @@
+principle	status	evidence	required_follow_up
+Human oversight	PASS_WITH_NOTE	Analytical decisions, frozen gates and negative results are visible; author verification remains explicitly required before submission.	Authors verify final wording, author roles and journal AI-disclosure policy.
+Transparency	PASS	Dataset roles, post-hoc analyses, transductive preprocessing, non-evaluable tests, model-selection rules and limitations are explicitly labeled.	None for scientific-content release.
+Reproducibility	PASS	Scripts, hashes, frozen manifests, complete result tables, reference trails and panel source locks are present.	Deposit the author-approved code/data package and replace repository placeholders before upload.
+Fit for purpose	PASS_WITH_BOUNDARY	The study is framed as retrospective public-data biological mapping and research-classifier evaluation, not prospective diagnosis, treatment selection or causal target validation.	Do not broaden clinical claims during journal formatting or cover-letter drafting.
+Systematic-review compliance	NOT_APPLICABLE	This is a primary public-data bioinformatics study, not a systematic review or meta-research synthesis.	No PRISMA-trAIce output required.

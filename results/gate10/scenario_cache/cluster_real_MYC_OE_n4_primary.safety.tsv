@@ -1,0 +1,2 @@
+scenario_id	finite_delta	outside_reference_range_values_after_clip	max_abs_delta	mean_abs_delta	elapsed_seconds
+cluster_real_MYC_OE_n4_primary	True	0	4.348346566706368	0.16987203486611985	9.825525045394897

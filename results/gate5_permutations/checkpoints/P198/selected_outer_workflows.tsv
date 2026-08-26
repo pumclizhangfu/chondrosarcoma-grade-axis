@@ -1,0 +1,6 @@
+permutation_id	outer_split_id	selected_workflow_id	selected_label	selected_inner_auc	selected_inner_brier	selected_inner_auprc	selected_inner_feature_count	selected_inner_feature_stability	best_parameter_json	outer_final_feature_count	calibration_intercept	calibration_slope	outer_fit_warning_count	higher_ranked_outer_failures	higher_ranked_outer_failure_messages
+P198	P198_F1	ML027	Lasso+glmBoost	0.5806451612903226	0.20656930984327707	0.34699943463696736	3.0	0.061111111111111116	"{""learning_rate"":0.05,""mstop"":25}"	2	0.07141454694408314	1.08432018614753	0	0	
+P198	P198_F2	ML058	glmBoost+Enet (alpha=0.2)	0.5288461538461539	0.20899794750329734	0.3073381861105646	6.5	0.011904761904761904	"{""C"":0.01}"	9	-0.5969179612320716	0.48001700311989387	0	0	
+P198	P198_F3	ML026	Lasso+SVM	0.5760368663594471	0.22527263636333275	0.4319022062426668	10.0	0.06335282651072124	"{""C"":10.0,""gamma"":""scale""}"	10	-0.5074530012542698	0.26587458419714344	3	0	
+P198	P198_F4	ML018	plsRglm	0.6221198156682028	0.24047673271654538	0.473117002306911	30.0	0.09475757241397757	"{""n_components"":2}"	30	-0.5921061086675647	0.1411197728655566	0	0	
+P198	P198_F5	ML031	Lasso+GBM	0.6175115207373272	0.27962775229264936	0.4345163819636446	10.0	0.0839926613920422	"{""learning_rate"":0.1,""max_depth"":2,""min_samples_leaf"":2,""n_estimators"":100}"	10	-0.48803095577273364	0.0715730369666074	0	0	

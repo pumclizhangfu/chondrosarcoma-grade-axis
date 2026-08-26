@@ -1,0 +1,5 @@
+claim	source	locator	status
+reference article reports 12 algorithms and 113 combinations	au2026.pdf / Journal of Translational Medicine 2026;24:267	Methods page 14; DOI 10.1186/s12967-025-07621-w	VERIFIED
+public scripts read Codes/methods.xlsx and source Codes/ML.R	https://github.com/EulaLouse/TIM_3/blob/main/scripts.R	source(file.path(code.path, 'ML.R')); read.xlsx(...'methods.xlsx')	VERIFIED
+Codes/ML.R and Codes/methods.xlsx are absent from the visible public repository	https://github.com/EulaLouse/TIM_3	repository file listing inspected before registry freeze	PUBLIC_REPRODUCIBILITY_GAP
+this project supplies a complete 113-row auditable reconstruction	config/gate5_113_workflow_registry.tsv	113 unique workflow_id and reference_equivalent_label values	PROJECT_LOCKED

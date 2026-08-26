@@ -1,0 +1,7 @@
+panel	published_layout_reference	published_color_reference	color_role	data_change
+G23_F01	Xu et al. Journal of Translational Medicine 2026 Fig.5A numeric heatmap	Moding et al. Nature Cancer 2024 Fig.2b	Signed effect uses blue-near-black-yellow; label contrast switches without changing values	None
+G23_F02	Xu et al. Journal of Translational Medicine 2026 Fig.3C-F bubble plot	Moding et al. Nature Cancer 2024 Fig.2b	Signed effect uses the official sarcoma heatmap scale	None
+G23_F03	Standard WGCNA module preservation plots	Moding et al. Nature Cancer 2024 Fig.2 state annotations	Modules use the official S02 cyan and S01 magenta	None
+G23_F04	Nicolle et al. Nature Communications 2019 Fig.4f table-forest grammar	Moding et al. Nature Cancer 2024 Fig.2b	Study glyphs use the official heatmap blue; context remains neutral	None
+G23_F05_main	Moding et al. Nature Cancer 2024 Fig.2b annotated signed-effect heatmap	Moding et al. Nature Cancer 2024 Fig.2b	Blue-near-black-yellow matrix plus exact state and histology annotation colors	None
+G23_F05_supplement	Xu et al. Journal of Translational Medicine 2026 Fig.5A numeric matrix	Moding et al. Nature Cancer 2024 Fig.2b	Exact numeric companion with luminance-aware text	None

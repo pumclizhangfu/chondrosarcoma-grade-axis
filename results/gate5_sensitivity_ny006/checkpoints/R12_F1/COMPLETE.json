@@ -1,0 +1,9 @@
+{
+  "decision": "COMPONENT_FAILURE",
+  "outer_split_id": "R12_F1",
+  "prediction_rows": 1023,
+  "runtime_seconds": 138.10071541706566,
+  "test_n": 11,
+  "workflow_passed": 93,
+  "workflow_rows": 113
+}

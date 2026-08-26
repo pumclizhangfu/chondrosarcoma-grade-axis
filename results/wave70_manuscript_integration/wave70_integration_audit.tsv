@@ -1,0 +1,13 @@
+check_id	domain	assertion	observed	status
+W70-01	specimen_table	S17 contains all frozen Wave69 specimens	13 of 13 specimens	PASS
+W70-02	specimen_table	S17 specimen identities match the frozen result table	exact ordered identity after sorting	PASS
+W70-03	specimen_table	S17 numerical values match the frozen result table	maximum absolute difference 0	PASS
+W70-04	cohort_flags	Primary and both sensitivity flags match the frozen result table	all 39 Boolean assignments match	PASS
+W70-05	statistics	Primary and sensitivity summary values were transcribed without reanalysis	all displayed values agree after stated rounding	PASS
+W70-06	replay	Wave69 implementation-independent replay passed	12 of 12 checks TRUE	PASS
+W70-07	figure_scope	No GSE320217 panel was introduced	0 mentions in main or supplementary figure legends	PASS
+W70-08	claim_scope	Main-figure gate remains failed	role restricted to supplementary or audit context	PASS
+W70-09	independence_language	No independent-validation upgrade is made	explicitly prohibited in Discussion, Supplementary Methods, S16, S17 and C26	PASS
+W70-10	citation	Brugger source citation is one-to-one	one in-text citation and one reference-list entry	PASS
+W70-11	markdown	New supplementary Markdown tables are structurally consistent	0 pipe-count mismatches	PASS
+W70-12	figure_files	Frozen six-figure release was not edited	no figure, legend or figure-manifest file written in Wave70	PASS

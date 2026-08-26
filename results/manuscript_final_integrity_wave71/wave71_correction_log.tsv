@@ -1,0 +1,4 @@
+issue	severity	correction	verification
+Wave70 inserted the new GSE320217 citation before the previous reference 50	MAJOR_FORMAT_INTEGRITY	Renumbered Brugger et al. as 50 and Landuzzi et al. as 51; synchronized both in-text hidden markers and the reference list.	Vancouver first appearance is exactly 1-51; 62/62 hidden DOI links match.
+One CNV leave-one-out contract used numeric wording where Supplementary Methods used equivalent prose	MINOR_CONTRACT_SPECIFICATION	Separated the numeric 10/10 contract from the prose 'All ten leave-one-specimen-out' contract without editing scientific wording.	78/78 cross-file contracts pass.
+Wave70 added a 51st reference and 26th claim after the Wave65 integrity lock	TRACEABILITY_REFRESH	Re-ran fresh authority metadata, citation contexts, claim anchors, source-table values, originality routing and file hashes under Wave71.	51/51 references, 26/26 claims and 21/21 source groups pass.

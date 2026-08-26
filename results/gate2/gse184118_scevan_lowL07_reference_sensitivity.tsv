@@ -1,0 +1,5 @@
+SCEVAN_class_unsupervised	SCEVAN_class_reference_guided	cells	cohen_kappa_all_cells	tumor_call_jaccard
+normal	normal	42	-0.7560969757915192	0.027717391304347826
+normal	tumor	624	-0.7560969757915192	0.027717391304347826
+tumor	normal	1165	-0.7560969757915192	0.027717391304347826
+tumor	tumor	51	-0.7560969757915192	0.027717391304347826

@@ -1,0 +1,5 @@
+endpoint	definition	high_minus_low_effect	exact_two_sided_p	high_low_permutations	ordinal_spearman_rho	ordinal_exact_two_sided_p	ordinal_permutations
+p7_high_fraction	primary_lineage_or_cycling	0.1241525691	0.1	10	0.6789347398	0.1666666667	60
+p7_high_fraction	scevan_tumor_only	0.1206705911	0.1	10	0.5554920599	0.2666666667	60
+mean_p7_usage	primary_lineage_or_cycling	0.0492021994	0.1	10	0.9258200998	0.03333333333	60
+mean_p7_usage	scevan_tumor_only	0.04564861301	0.1	10	0.9258200998	0.03333333333	60

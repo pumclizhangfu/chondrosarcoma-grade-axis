@@ -1,0 +1,2 @@
+accession	official_file_count	named_raw_pointer	pointer_present_in_official_files	processed_segment_or_gene_matrix_present	core12_gene_level_cnv_status	reason
+E-MTAB-8213	2	CART_SNP_FinalReport_NE.txt	FALSE	FALSE	NOT_EVALUABLE_BY_CONTRACT	BioStudies exposes only IDF and SDRF; named SNP final report is absent

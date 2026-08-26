@@ -1,0 +1,67 @@
+{
+  "release": "wave65_stage5_journal_neutral_v1",
+  "stage": "5",
+  "format_scope": "journal-neutral",
+  "scientific_content_changed": false,
+  "qc_status": "PASS",
+  "qc_checks": 15,
+  "main_figures": 6,
+  "main_panels": 30,
+  "supplementary_figures": 24,
+  "references": 50,
+  "citation_contexts": 61,
+  "docx_outputs": {
+    "Main_Manuscript_Clean.docx": {
+      "paragraphs": 196,
+      "tables": 0
+    },
+    "Main_Manuscript_Blinded.docx": {
+      "paragraphs": 196,
+      "tables": 0
+    },
+    "Title_Page.docx": {
+      "paragraphs": 10,
+      "tables": 0
+    },
+    "Main_Tables.docx": {
+      "paragraphs": 5,
+      "tables": 3
+    },
+    "Figure_Legends.docx": {
+      "paragraphs": 16,
+      "tables": 0
+    },
+    "Supplementary_Material.docx": {
+      "paragraphs": 189,
+      "tables": 18
+    },
+    "Submission_Combined_Clean.docx": {
+      "paragraphs": 219,
+      "tables": 3
+    },
+    "Submission_Combined_Blinded.docx": {
+      "paragraphs": 219,
+      "tables": 3
+    },
+    "Bilingual_Abstract.docx": {
+      "paragraphs": 17,
+      "tables": 1
+    }
+  },
+  "source_main_sha256": "e8a85d77ecc13c0575781d23bc380c60da85605d024606b5ed93260be5ed97d6",
+  "clean_main_sha256": "97184fdc63af714355925560e7c1834d07b2a8fb8388d51da4863061f3314f56",
+  "manifest_entries": 46,
+  "created_utc": "2026-08-25T13:04:08.325686+00:00",
+  "pending": [
+    "author and affiliation completion",
+    "funding, competing interest, ethics and consent confirmation",
+    "public repository URL/DOI",
+    "target journal selection and target-specific formatting",
+    "author-controlled cover-letter approval",
+    "final portal-generated PDF inspection"
+  ],
+  "zip_path": "${PROJECT_ROOT}/release/wave65_stage5_journal_neutral_v1.zip",
+  "zip_sha256": "ce2ce32c90c9acc602f04949eb50bb3e90e2705210ff30600b71fb3ab3f0f190",
+  "zip_bytes": 43167825,
+  "files": 47
+}

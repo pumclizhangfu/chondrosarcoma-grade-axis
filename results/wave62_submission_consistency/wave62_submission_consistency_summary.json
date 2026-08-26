@@ -1,0 +1,15 @@
+{
+  "release_state": "Wave61 main figures + Wave62 supplementary figures",
+  "main_figures": 6,
+  "main_panels": 31,
+  "supplementary_figures": 23,
+  "supplementary_panels": 124,
+  "main_review_pdf_pages": 6,
+  "supplementary_review_pdf_pages": 58,
+  "checks_passed": 39,
+  "checks_total": 39,
+  "all_checks_pass": true,
+  "failed_checks": [],
+  "active_registry_sha256": "989edb8c3d885e476ddccc68169a6d6bea75d1cbb65cab15f712cd4bb8a0abc6",
+  "audit_sha256": "d434b0d4cdc35dc31bf258cb80e29f09cfb7f6f86811bab8b19ca80b56651e62"
+}

@@ -1,0 +1,24 @@
+{
+  "legend_sections": 22,
+  "locked_panels": 123,
+  "panels_covered": 123,
+  "panels_missing_legend_text": 0,
+  "sources_present": 123,
+  "prohibited_term_hits": {
+    "provisional": 0,
+    "placeholder": 0,
+    "tbd": 0,
+    "todo": 0
+  },
+  "scientific_checks": {
+    "S3 selected K=7 stated": true,
+    "S3 LOPO pass sequence stated": true,
+    "S3 alternate minimum cosine stated": true,
+    "S3 alternate minimum Jaccard stated": true,
+    "S3 patient K sequence stated": true,
+    "S3 patient programs stated": true,
+    "S3 meta-programs stated": true,
+    "S3 zero shared nontechnical conclusion stated": true
+  },
+  "all_checks_pass": true
+}

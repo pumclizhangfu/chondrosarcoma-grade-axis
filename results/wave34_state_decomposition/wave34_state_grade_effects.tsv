@@ -1,0 +1,5 @@
+signature	state	high_minus_low_effect	exact_two_sided_p	permutations	attenuation_after_p7_high_removal
+model30	all_malignant	1.414580562	0.1	10	NA
+model30	p7_non_high	0.1775522119	0.3	10	0.8744841992
+core12_post_external	all_malignant	1.812747014	0.1	10	NA
+core12_post_external	p7_non_high	0.06988598423	0.7	10	0.9614474697

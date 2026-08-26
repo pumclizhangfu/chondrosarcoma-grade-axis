@@ -1,0 +1,2 @@
+status	decision	n_primary_cells	n_scevan_only_cells	n_added_cells	n_patients	all_three_signature_directions_preserved	gate7_model30_replay_max_abs_error	interpretation
+COMPLETE_POST_EXTERNAL_SENSITIVITY	ROBUST_DIRECTIONALLY	10108	10988	880	6	True	5.551115123e-17	Six-patient patient-level sensitivity; not independent validation or temporal progression evidence

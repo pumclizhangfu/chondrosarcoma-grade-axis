@@ -1,0 +1,27 @@
+figure	panel	source_asset	published_prototype	wave63_change	statistics_changed
+2	A	figures/jtm_main_figure2_wave39/panels/Figure_2A_113_workflow_split_Xu2026_Fig5A.pdf	Xu et al. 2026 Figure 5A complete workflow heatmap/bar grammar	Retain all 113 workflows; reduce vertical dominance and add a separate no-superiority takeaway	False
+2	B	figures/jtm_main_figure2_wave39/panels/Figure_2B_frozen30_Xu2026_Fig5B.pdf	Xu et al. 2026 Figure 5B coefficient bar grammar	Smaller supporting slot	False
+2	C	figures/jtm_main_figure2_wave39/panels/Figure_2C_ROC_Xu2026_Fig5D.pdf	Xu et al. 2026 Figure 5D ROC grammar	No form change	False
+2	D	figures/jtm_main_figure2_wave39/panels/Figure_2D_permutation_histogram_neutral.pdf	Published permutation-AUROC histogram grammar	No form change	False
+2	E	figures/jtm_main_figure2_wave40/panels/Figure_2E_grouped_sensitivity_Nicolle2019_Fig4f.pdf	Nicolle et al. 2019 Figure 4f table-forest grammar	Wider supporting slot	False
+3	A	figures/jtm_main_figure3_wave42/panels/Figure_3A_external_probability_Guler_Xu_deepbrick.pdf	Published patient-probability box/point grammar	No form change	False
+3	B	figures/jtm_main_figure3_wave42/panels/Figure_3B_external_ROC_Bock2024_Fig2_target.pdf	Bock et al. external ROC grammar	No form change	False
+3	C	figures/jtm_main_figure3_wave42/panels/Figure_3C_teal_confusion_matrix.pdf	Published confusion-matrix grammar	No form change	False
+3	D	figures/jtm_main_figure3_wave42/panels/Figure_3D_rank_score_ROC_Xu2026_target.pdf	Xu et al. ROC sensitivity grammar	Add POST-HOC SENSITIVITY evidence badge	False
+3	E	figures/jtm_main_figure3_wave42/panels/Figure_3E_open_grouped_forest.pdf	Nicolle/Cochrane open table-forest grammar	No form change	False
+4	A	figures/jtm_main_figure4_wave48/panels/Figure_4A_P7_high_malignant_UMAP.pdf	Barkley/Su UMAP state-localization grammar	Slightly smaller supporting slot	False
+4	B	figures/jtm_main_figure4_wave48/panels/Figure_4B_patient_P7_usage_ridges.pdf	Durante/Kinker ridge-distribution grammar	Slightly smaller supporting slot	False
+4	C	figures/jtm_main_figure4_wave48/panels/Figure_4C_sorted_cell_expression_heatmap.pdf	Jerby-Arnon/Tyler sorted-cell heatmap grammar	No form change	False
+4	D	figures/jtm_main_figure4_wave48/panels/Figure_4D_absolute_effect_decomposition.pdf	Published absolute component-decomposition grammar	Largest lower-row slot	False
+4	E	figures/jtm_main_figure4_wave48/panels/Figure_4E_filled_resampling_violins.pdf	Barkley filled-violin grammar	Smaller slot plus deterministic-draw qualifier	False
+5	A	figures/jtm_main_figure5_wave51/panels/Figure_5A_FOXM1_patient_violins_Barkley_Nicolle.pdf	Barkley/Nicolle filled patient-distribution grammar	No form change	False
+5	B	figures/jtm_main_figure5_wave50/panels/Figure_5B_pathway_bubble_Xu2026_vik.pdf	Xu et al. activity bubble-matrix grammar	No form change	False
+5	C	figures/jtm_main_figure5_wave51/panels/Figure_5C_TF_core_circular_network_Xu2026.pdf	Xu et al. circular regulatory-network grammar	Shrink and label INFERRED NOMINATION	False
+5	D	figures/jtm_main_figure5_wave51/panels/Figure_5D_SIDISH_Figure9k_facsimile.pdf	SIDISH/Systema perturbation-embedding grammar	Shrink and label IN SILICO PERTURBATION	False
+5	E	figures/jtm_main_figure5_wave51/panels/Figure_5E_Kim2020_exact_BroadGSEA_facsimile.pdf	Kim et al. three-tier Broad-GSEA grammar	Full-width dominant slot and real-perturbation headline	False
+6	A	figures/jtm_main_figure6_wave60/panels/Figure_6A_narrative_compact_v1.pdf	Ao et al. GeoMx heatmap grammar	Compressed descriptive slot	False
+6	B	figures/jtm_main_figure6_wave60/panels/Figure_6B_unified_signed_heatmap_v1.pdf	Published patient-level signed heatmap grammar	Compressed descriptive slot	False
+6	C	figures/jtm_main_figure6_wave60/panels/Figure_6C_compact_Ao2026_Fig1C_v1.pdf	Ao et al. regional volcano grammar	Compressed descriptive slot	False
+6	D	figures/jtm_main_figure6_wave60/panels/Figure_6D_compact_Bailey2023_Fig1c_v1.pdf	Bailey et al. pan-cancer dependency-distribution grammar	Full-width prominent slot	False
+6	E	figures/jtm_main_figure6_wave60/panels/Figure_6E_narrative_Sharifnia2019_v1.pdf	Sharifnia et al. compound-screen heatmap grammar	Retain frozen Top-20 without cherry-picking	False
+6	F	figures/jtm_main_figure6_wave60/panels/Figure_6F_narrative_Li2025_v1.pdf	Li et al. categorical evidence-matrix grammar	Larger slot plus tested-support/tested-no-support/not-evaluable headline	False

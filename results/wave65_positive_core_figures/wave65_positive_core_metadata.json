@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "review_copy": "figures/jtm_main_figures_wave65_positive_core_candidate/JTM_Main_Figures_1_to_6_wave65_positive_core_v2_review_copy.pdf",
+  "review_copy_sha256": "44a87ccd89dff6fbce91ff607781b3ac6af72bb77fd0747b0c63aee30b9b784a",
+  "statistics_refit": false,
+  "prototype_lock": "config/wave65_positive_core_figure_lock.tsv",
+  "wave64_overwritten": false,
+  "promoted_evidence": [
+    "CHROME patient tracks",
+    "WGCNA module preservation",
+    "overall survival",
+    "LIANA recurrence",
+    "CAL-78 dependency"
+  ],
+  "moved_from_main_canvas": [
+    "three-cohort heterogeneity forest",
+    "virtual perturbation",
+    "GeoMx",
+    "GDSC/PRISM",
+    "MR/colocalization"
+  ]
+}

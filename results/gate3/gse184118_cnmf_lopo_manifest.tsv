@@ -1,0 +1,7 @@
+fold_index	held_out_patient	analysis_name	training_cells	training_patients	input_path	hvg_file	selected_k	nmf_replicates	random_seed	grade_labels_used
+0	High_L31	GSE184118_LOPO_without_High_L31	4445	5	data/interim/GSE184118/gate3_lopo/GSE184118_LOPO_without_High_L31_counts.h5ad	results/gate3/cnmf/GSE184118_balanced/GSE184118_balanced.overdispersed_genes.txt	7	50	20260824	False
+1	High_L44	GSE184118_LOPO_without_High_L44	4445	5	data/interim/GSE184118/gate3_lopo/GSE184118_LOPO_without_High_L44_counts.h5ad	results/gate3/cnmf/GSE184118_balanced/GSE184118_balanced.overdispersed_genes.txt	7	50	20260825	False
+2	Low_L07	GSE184118_LOPO_without_Low_L07	4801	5	data/interim/GSE184118/gate3_lopo/GSE184118_LOPO_without_Low_L07_counts.h5ad	results/gate3/cnmf/GSE184118_balanced/GSE184118_balanced.overdispersed_genes.txt	7	50	20260826	False
+3	Low_L28	GSE184118_LOPO_without_Low_L28	4445	5	data/interim/GSE184118/gate3_lopo/GSE184118_LOPO_without_Low_L28_counts.h5ad	results/gate3/cnmf/GSE184118_balanced/GSE184118_balanced.overdispersed_genes.txt	7	50	20260827	False
+4	Low_L81	GSE184118_LOPO_without_Low_L81	4644	5	data/interim/GSE184118/gate3_lopo/GSE184118_LOPO_without_Low_L81_counts.h5ad	results/gate3/cnmf/GSE184118_balanced/GSE184118_balanced.overdispersed_genes.txt	7	50	20260828	False
+5	Med_L63	GSE184118_LOPO_without_Med_L63	4445	5	data/interim/GSE184118/gate3_lopo/GSE184118_LOPO_without_Med_L63_counts.h5ad	results/gate3/cnmf/GSE184118_balanced/GSE184118_balanced.overdispersed_genes.txt	7	50	20260829	False

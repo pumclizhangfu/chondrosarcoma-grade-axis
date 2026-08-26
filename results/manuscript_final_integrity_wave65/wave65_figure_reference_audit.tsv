@@ -1,0 +1,28 @@
+reference	section	supplementary	figure	panels	valid
+Figure 5E	Third-cohort trend, disease-matched perturbation and regulatory-module preservation	False	5	E	True
+Figure 1A	Patient-aware single-cell mapping localized the grade axis to a proliferative malignant-cell state	False	1	A	True
+Figure 1B	Patient-aware single-cell mapping localized the grade axis to a proliferative malignant-cell state	False	1	B	True
+Figure 1E	Patient-aware single-cell mapping localized the grade axis to a proliferative malignant-cell state	False	1	E	True
+Figure 1D	Patient-aware single-cell mapping localized the grade axis to a proliferative malignant-cell state	False	1	D	True
+Figure 2A	Nested benchmarking confirmed a nonrandom grade signal and retained the parsimonious model	False	2	A	True
+Figure 2C	Nested benchmarking confirmed a nonrandom grade signal and retained the parsimonious model	False	2	C	True
+Figure 2A	Nested benchmarking confirmed a nonrandom grade signal and retained the parsimonious model	False	2	A	True
+Figure 2D	Nested benchmarking confirmed a nonrandom grade signal and retained the parsimonious model	False	2	D	True
+Figure 2E	Nested benchmarking confirmed a nonrandom grade signal and retained the parsimonious model	False	2	E	True
+Figure 3A	Locked external evaluation retained grade ranking and revealed paired cross-omic convergence	False	3	A	True
+Figure 3A	Locked external evaluation retained grade ranking and revealed paired cross-omic convergence	False	3	A	True
+Figure 3C	Locked external evaluation retained grade ranking and revealed paired cross-omic convergence	False	3	C	True
+Figure 3D	Locked external evaluation retained grade ranking and revealed paired cross-omic convergence	False	3	D	True
+Figure 4D	Bulk and single-cell decompositions converged on proliferative-state dominance	False	4	D	True
+Figure 4A	Bulk and single-cell decompositions converged on proliferative-state dominance	False	4	A	True
+Figure 4C	Bulk and single-cell decompositions converged on proliferative-state dominance	False	4	C	True
+Figure 4D	Bulk and single-cell decompositions converged on proliferative-state dominance	False	4	D	True
+Figure 4E	Bulk and single-cell decompositions converged on proliferative-state dominance	False	4	E	True
+Figure 6A	Core12 was associated with overall survival in the development cohort but lacked prognostic validation	False	6	A	True
+Figure 5D	Cross-platform module structure and FOXM1–E2F/G2M activity recurred across the two main cohorts	False	5	D	True
+Figure 5A	Cross-platform module structure and FOXM1–E2F/G2M activity recurred across the two main cohorts	False	5	A	True
+Figure 5C	Cross-platform module structure and FOXM1–E2F/G2M activity recurred across the two main cohorts	False	5	C	True
+Figure 5E	Cross-platform module structure and FOXM1–E2F/G2M activity recurred across the two main cohorts	False	5	E	True
+Figure S16A	Patient-recurrent microenvironmental contrasts provided ecological context	True	16	A	True
+Figure 6C	Patient-recurrent microenvironmental contrasts provided ecological context	False	6	C	True
+Figure 6D	Mitotic dependencies and context-specific drug responses nominated functional hypotheses	False	6	D	True

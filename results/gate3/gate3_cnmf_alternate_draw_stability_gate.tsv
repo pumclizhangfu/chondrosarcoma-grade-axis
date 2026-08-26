@@ -1,0 +1,8 @@
+check	observed	expected	status
+alternate draws	5	5	PASS
+50 nonempty NMF spectra per draw	True	True	PASS
+alignment rows	35	35	PASS
+one-to-one matches per draw	7	7	PASS
+summary rows	7	7	PASS
+similarity metrics finite	True	True	PASS
+grade labels used	False	False	PASS

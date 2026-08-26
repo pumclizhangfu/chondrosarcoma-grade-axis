@@ -1,0 +1,12 @@
+item	value
+gate_status	COMPLETE_PRIMARY_META_NOT_SUPPORTED
+development_n	56
+external_n	47
+features_tested	14
+primary_dev_g	1.43760467723718
+primary_external_g	0.773229577284711
+primary_reml_g	1.10021000835383
+primary_hk_ci_low	-3.12011442241149
+primary_hk_ci_high	5.32053443911915
+primary_I2_percent	54.6251017608683
+primary_supported	FALSE

@@ -1,0 +1,7 @@
+check	observed	expected	status
+cells annotated	43467	43467	PASS
+all 16 clusters mapped	16	16	PASS
+myeloid marker cluster	myeloid	myeloid	PASS
+endothelial marker cluster	endothelial	endothelial	PASS
+pericyte marker cluster	pericyte	pericyte	PASS
+unresolved cells retained	17	17	PASS

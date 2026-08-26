@@ -1,0 +1,35 @@
+{
+  "analysis": "Gate 8 TF expression gate",
+  "h5ad_sha256": "8930b8169022bcfc2b90e3ec816a21a1fb258e6454e4492aab10ec341cd99993",
+  "prior_sha256": "05bce7e06a317d5405e92256c4685d1ffca2ed0c83af383af779be155c12e20e",
+  "primary_malignant_cell_n": 10108,
+  "patient_n": 6,
+  "patient_cell_n": {
+    "High_L31": 2211,
+    "High_L44": 1562,
+    "Low_L07": 644,
+    "Low_L28": 3477,
+    "Low_L81": 980,
+    "Med_L63": 1234
+  },
+  "candidate_tf_n": 14,
+  "candidate_tf_present_n": 14,
+  "candidate_tf_missing": [],
+  "expression_gate": "detected_fraction >= 0.01 in >= 3 of 6 patients",
+  "expression_gate_pass_n": 13,
+  "expression_gate_pass_tfs": [
+    "E2F4",
+    "FOXM1",
+    "NFYA",
+    "NFYB",
+    "CHD1",
+    "MYC",
+    "YY1",
+    "CREB1",
+    "SOX2",
+    "AR",
+    "NFE2L2",
+    "SPI1",
+    "STAT3"
+  ]
+}

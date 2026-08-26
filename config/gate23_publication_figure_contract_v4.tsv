@@ -1,0 +1,7 @@
+panel	published_layout_reference	published_color_reference	color_role	data_change
+G23_F01	Xu et al. Journal of Translational Medicine 2026 Fig.5A numeric heatmap	Quan et al. Environment International 2026 Fig.8B; ColorBrewer RdBu-11	Signed Hedges g; deep navy negative, warm off-white zero, burgundy positive	None
+G23_F02	Xu et al. Journal of Translational Medicine 2026 Fig.3C-F enrichment bubble plot	Quan et al. Environment International 2026 Fig.8B; ColorBrewer RdBu-11	Signed Hedges g on bubble fill	None
+G23_F03	Standard WGCNA preservation summary panels used in published module-preservation studies	Quan et al. Environment International 2026 Fig.8B; ColorBrewer RdBu-11	Development and external directions use muted blue and burgundy	None
+G23_F04	Nicolle et al. Nature Communications 2019 Fig.4f table-forest grammar	Quan et al. Environment International 2026 Fig.8B; ColorBrewer RdBu-11	Study glyphs use muted blue; neutral rows use published gray	None
+G23_F05_main	Quan et al. Environment International 2026 Fig.8B annotated activity heatmap	Quan et al. Environment International 2026 Fig.8B; full ColorBrewer RdBu-11	Main pattern matrix; pale annotation tracks and neutral family strips	None
+G23_F05_supplement	Xu et al. Journal of Translational Medicine 2026 Fig.5A numeric matrix	Quan et al. Environment International 2026 Fig.8B; full ColorBrewer RdBu-11	Exact numeric companion to the uncluttered main panel	None

@@ -1,0 +1,8 @@
+phase	assets	unit	output
+PRE-LOCKED	GSE184118, E-MTAB-7264	6 + 56 patients	"Patient-aware discovery
+Nested 113-workflow evaluation"
+LOCKED EXTERNAL	GSE299759	47 patients	"Sealed PCA5+Ridge and threshold
+One-time external evaluation"
+POST-EXTERNAL	"GSE303334, GeoMx, perturbation
+and genetic assets"	patient-level explanatory analyses	"core12 and state decomposition
+Spatial and translational boundaries"

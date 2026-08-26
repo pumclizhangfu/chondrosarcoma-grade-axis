@@ -1,0 +1,15 @@
+check_id	status	description	observed
+V01	PASS	Frozen exposure universe contains 27 unique genes	rows=27; unique=27
+V02	PASS	Instrument screen is exhaustive over frozen universe	total=27; evaluable=13; unavailable=14
+V03	PASS	Every retained sentinel satisfies frozen strength filters	P<5e-8; F>=10; N>=10000 for all 13
+V04	PASS	Wald screen has one row per evaluable gene	rows=13
+V05	PASS	BH values independently reproduce	max_absolute_delta=0
+V06	PASS	Only PLK1 and FLT1 are nominal; no FDR signal	nominal=FLT1,PLK1; FDR=none
+V07	PASS	FinnGen outcome windows cover all evaluable genes	windows=13; range=6582-9532
+V08	PASS	Coloc matrix has all 13x2 frozen gene-tissue pairs	pairs=26
+V09	PASS	Every evaluated coloc pair meets the >=100-overlap rule	evaluated=20; unevaluated=6
+V10	PASS	Coloc posterior probabilities sum to one	max_absolute_sum_deviation=1.11e-15
+V11	PASS	No pair passes both frozen coloc thresholds	passes=0; max_PP.H4=0.085041; max_ratio=0.413503
+V12	PASS	No gene qualifies for causal upgrade	Wald_FDR=0; coloc_pass=0
+V13	PASS	Required published-prototype figures exist and are nonempty	master_files=3/3; regional_pngs=20
+V14	PASS	Invalid single-SNP sensitivity figures were not generated	G14_F02/F03/F04 absent and contract-flagged

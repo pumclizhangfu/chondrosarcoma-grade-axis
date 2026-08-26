@@ -1,0 +1,13 @@
+definition	patient_id	grade	n_cells	n_p7_high	p7_high_fraction	mean_p7_usage	median_p7_usage
+primary_lineage_or_cycling	Low_L07	low	644	0	0	0.004838109948	0
+primary_lineage_or_cycling	Low_L28	low	3477	26	0.00747771067	0.009726019576	0
+primary_lineage_or_cycling	Low_L81	low	980	6	0.00612244898	0.01009323541	1.835172014e-07
+primary_lineage_or_cycling	Med_L63	intermediate	1234	2	0.001620745543	0.01187736727	0.005184280686
+primary_lineage_or_cycling	High_L31	high	2211	126	0.05698778833	0.02289852127	0
+primary_lineage_or_cycling	High_L44	high	1562	313	0.2003841229	0.09194412082	0.0241709426
+scevan_tumor_only	Low_L07	low	675	15	0.02222222222	0.00906275399	0
+scevan_tumor_only	Low_L28	low	3508	26	0.007411630559	0.009905342013	0
+scevan_tumor_only	Low_L81	low	987	6	0.006079027356	0.01039883215	0.00013478451
+scevan_tumor_only	Med_L63	intermediate	1236	2	0.001618122977	0.01187602337	0.005184280686
+scevan_tumor_only	High_L31	high	2674	126	0.04712041885	0.0217625089	0.0004438308824
+scevan_tumor_only	High_L44	high	1908	416	0.2180293501	0.08911266923	0.03406312317

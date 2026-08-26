@@ -1,0 +1,2 @@
+figure_id	source_table	published_visual_prototype	palette_rule	review_action	ci_rule
+G16_F04	results/gate16_review/G16_F04_correlation_forest_source.tsv	Nicolle et al. Nature Communications 2019 Fig.4f coefficient-forest grammar	Nicolle Fig.4 frozen blue #1F78B4, ink #231F20 and missing gray #C8C7C7 from config/gate16_published_palette.tsv	Replaces 12 main-text scatter facets with one complete effect-size summary; original scatters remain supplementary	2,000 paired-patient bootstrap replicates, seed 160019; point estimates and BH q unchanged from frozen Gate 16

@@ -1,0 +1,4 @@
+gene_set	top_n	background_genes	observable_p7_genes	overlap	odds_ratio	hypergeometric_p	overlap_genes	bh_fdr	coverage_gate_pass
+Gate3_P7_top50	50	1779	17	0	0	1		1	True
+Gate3_P7_top50	100	1779	17	0	0	1		1	True
+Gate3_P7_top50	200	1779	17	1	0.4908919598	0.8696016923	BIRC5	1	True

@@ -1,0 +1,22 @@
+check	pass
+G6 external AUROC	True
+G6 external sensitivity	True
+G15 core12 HR	True
+G15 events	True
+G21 core12 tau	True
+G21 core12 P	True
+G23 four Zsummary values	True
+W32 core12 delta	True
+W32 P7 delta	True
+W64 model30 rho	True
+W64 model30 permutation P	True
+W64 core12 BH q	True
+W64 paired DFS n/events	True
+W64 model30 DFS HR	True
+W63 malignant cell counts	True
+W63 three directions retained	True
+W63 effect ratios	True
+W34 model30 attenuation	True
+W34 core12 attenuation	True
+W34 200-draw residual direction	True
+G20 overlap-free four effects >=50%	True

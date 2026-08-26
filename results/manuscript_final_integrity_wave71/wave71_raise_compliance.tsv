@@ -1,0 +1,7 @@
+principle	status	evidence	required_follow_up
+Human oversight	PASS_WITH_AUTHOR_ACTION	Frozen gates, manual citation-context review, negative results and claim boundaries are visible.	Authors verify final wording, contributions, ethics, funding and journal-specific AI disclosure.
+Transparency	PASS	Dataset roles, overlap constraints, post-hoc analyses, uncertainty, failures and the restricted non-independent CNV layer are labeled.	Do not remove evidence-boundary language during journal formatting.
+Reproducibility	PASS_WITH_DEPOSIT_ACTION	Scripts, hashes, seeds, parameter locks, result tables, reference trails and published-figure prototype locks are present.	Deposit the author-approved code/data manifest and replace repository/DOI placeholders.
+Fit for purpose	PASS_WITH_BOUNDARY	The work is framed as retrospective biological mapping and research-classifier evaluation, not prospective diagnosis, prognosis or treatment selection.	Preserve research-use-only language in abstract, cover letter and highlights.
+Systematic-review compliance	NOT_APPLICABLE	This is a primary public-data bioinformatics study, not a systematic review.	No PRISMA-trAIce output is required.
+Self-overlap screen	DEFERRED_AUTHOR_ACTION	Author names remain placeholders, so an author-bibliography comparison cannot yet be executed.	After author names are inserted, screen author publications before upload; this is an upload-readiness task, not a current scientific-integrity failure.

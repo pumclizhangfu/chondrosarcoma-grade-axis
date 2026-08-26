@@ -1,0 +1,5 @@
+family	feature	patient_direction	axes_passed	passing_axes	perturbation_recurrence
+Hallmark	E2F_overlap_free	1	0		FALSE
+Hallmark	G2M_overlap_free	1	0		FALSE
+PROGENy	p53	-1	0		FALSE
+TF	FOXM1	1	0		FALSE

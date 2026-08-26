@@ -1,0 +1,17 @@
+figure	panel	source_pdf	annotation_strip_removed	slot_x_mm	slot_y_mm	slot_width_mm	slot_height_mm	fitted_width_mm	fitted_height_mm
+4	A	figures/jtm_main_figure4_wave48/panels/Figure_4A_P7_high_malignant_UMAP.pdf	True	5	4	75	59	72.5409793389582	58.99999999999999
+4	B	figures/jtm_main_figure4_wave48/panels/Figure_4B_patient_P7_usage_ridges.pdf	True	85	4	80	59	72.5409793389582	58.99999999999999
+4	C	figures/jtm_main_figure4_wave48/panels/Figure_4C_sorted_cell_expression_heatmap.pdf	True	5	64	160	76	159.99999603360726	76.0
+4	D	figures/jtm_main_figure4_wave48/panels/Figure_4D_absolute_effect_decomposition.pdf	True	5	142	102	78	102.0	61.40816063547948
+4	E	figures/jtm_main_figure4_wave48/panels/Figure_4E_filled_resampling_violins.pdf	True	110	142	55	78	55.0	56.9298262927655
+5	A	figures/jtm_main_figure5_wave51/panels/Figure_5A_FOXM1_patient_violins_Barkley_Nicolle.pdf	True	5	4	75	58	75.0	55.01522658064442
+5	B	figures/jtm_main_figure5_wave50/panels/Figure_5B_pathway_bubble_Xu2026_vik.pdf	True	85	4	80	58	64.88119087076647	58.0
+5	C	figures/jtm_main_figure5_wave51/panels/Figure_5C_TF_core_circular_network_Xu2026.pdf	True	5	64	53	62	53.00000000000001	56.99837789007672
+5	D	figures/jtm_main_figure5_wave51/panels/Figure_5D_SIDISH_Figure9k_facsimile.pdf	True	64	64	101	62	101.0	58.459740860779704
+5	E	figures/jtm_main_figure5_wave51/panels/Figure_5E_Kim2020_exact_BroadGSEA_facsimile.pdf	True	5	128	160	92	160.0	65.83095786005465
+6	A	figures/jtm_main_figure6_wave60/panels/Figure_6A_narrative_compact_v1.pdf	True	5	4	160	43	118.67999574100072	42.99999999999999
+6	B	figures/jtm_main_figure6_wave60/panels/Figure_6B_unified_signed_heatmap_v1.pdf	True	5	49	78	40	78.0	39.0
+6	C	figures/jtm_main_figure6_wave60/panels/Figure_6C_compact_Ao2026_Fig1C_v1.pdf	True	87	49	78	40	78.0	39.0
+6	D	figures/jtm_main_figure6_wave60/panels/Figure_6D_compact_Bailey2023_Fig1c_v1.pdf	True	5	91	160	51	160.0	32.405063636145606
+6	E	figures/jtm_main_figure6_wave60/panels/Figure_6E_narrative_Sharifnia2019_v1.pdf	True	5	145	92	75	83.92857463271538	75.0
+6	F	figures/jtm_main_figure6_wave60/panels/Figure_6F_narrative_Li2025_v1.pdf	True	101	145	64	75	54.46428891842967	75.0

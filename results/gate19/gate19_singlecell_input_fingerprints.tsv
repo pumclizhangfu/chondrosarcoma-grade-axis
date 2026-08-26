@@ -1,0 +1,4 @@
+file	bytes	sha256
+${PROJECT_ROOT}/data/processed/GSE184118/GSE184118_gate3_programs_final.h5ad	624374256	8930b8169022bcfc2b90e3ec816a21a1fb258e6454e4492aab10ec341cd99993
+${PROJECT_ROOT}/config/gate19_tme_lock.tsv	2192	f8ff3cf36761c1e13fafacf8e48bad749cae433cc59cb5e432fd65bf73eac8d5
+${PROJECT_ROOT}/config/gate19_published_palette.tsv	1705	45febea7dbd2a8addf151fee72b33c807fe3456f6508de11f18a9f2f23d5ace0

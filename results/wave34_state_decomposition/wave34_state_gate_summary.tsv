@@ -1,0 +1,2 @@
+status	overall_decision	composition_dominant_criterion	within_state_retained_criterion	p7_high_fraction_high_minus_low	p7_high_fraction_exact_p	p7_high_evaluable_patients_20_cells	gate7_model30_replay_max_abs_error	interpretation
+COMPLETE_POST_EXTERNAL_EXPLANATORY	MIXED_COMPOSITION_AND_WITHIN_STATE	True	True	0.1241525691	0.1	3	5.551115123e-17	Exploratory six-patient decomposition; no causal mediation claim

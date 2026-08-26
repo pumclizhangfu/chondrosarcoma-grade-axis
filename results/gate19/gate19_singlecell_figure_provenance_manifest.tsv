@@ -1,0 +1,5 @@
+figure_id	file	plot_type	published_source	source_table	status	palette_file
+G19_F03	G19_F03_liana_recurrent_dotplot.png	ligand-receptor dot plot	Dimitrov et al. Nature Communications 2022 LIANA consensus figures	results/gate19/gate19_liana_dotplot_source.tsv	GENERATED_BY_LOCKED_CONTRACT	config/gate19_published_palette.tsv
+G19_F03	G19_F03_liana_recurrent_dotplot.pdf	ligand-receptor dot plot	Dimitrov et al. Nature Communications 2022 LIANA consensus figures	results/gate19/gate19_liana_dotplot_source.tsv	GENERATED_BY_LOCKED_CONTRACT	config/gate19_published_palette.tsv
+G19_F04	G19_F04_cellchat_standard_circle.png	directed circle communication network	Jin et al. Nature Communications 2021 CellChat Fig.4b-c	results/gate19/gate19_cellchat_circle_source.tsv	GENERATED_BY_LOCKED_CONTRACT	config/gate19_published_palette.tsv
+G19_F04	G19_F04_cellchat_standard_circle.pdf	directed circle communication network	Jin et al. Nature Communications 2021 CellChat Fig.4b-c	results/gate19/gate19_cellchat_circle_source.tsv	GENERATED_BY_LOCKED_CONTRACT	config/gate19_published_palette.tsv

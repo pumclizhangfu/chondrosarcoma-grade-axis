@@ -1,0 +1,12 @@
+fallacy	severity	detail
+Simpson's paradox	CAUTION	Pooled and center-specific directions are both reported; heterogeneity must not be hidden by the pooled estimate.
+Ecological fallacy	PASS	Inference remains at the patient level; center summaries are sensitivity strata.
+Berkson's paradox	CAUTION	The retrospective surgical cohort is selected and may not represent all conventional central chondrosarcoma.
+Collider bias	NOTE	No outcome-driven covariate adjustment is used in this discrimination analysis.
+Base rate neglect	CAUTION	AUROC is accompanied by Brier and AUPRC; no PPV/NPV or screening claim is made.
+Regression to the mean	PASS	No extreme-score pre/post comparison is performed.
+Survivorship bias	CAUTION	Only available profiled tumors enter the retrospective cohort.
+Look-elsewhere effect	CAUTION	Nested selection and the separately locked 200-label permutation audit address the 113-workflow search burden.
+Garden of forking paths	NOTE	NY006 and eligible-center rules were frozen before sensitivity outcomes were calculated.
+Correlation is not causation	CAUTION	Discrimination estimates do not support causal or therapeutic claims.
+Reverse causality	PASS	No directional causal relation between expression and grade is asserted.

@@ -1,0 +1,25 @@
+{
+  "status": "WAVE79_COMPLETE_POST_EXTERNAL_CELL_CYCLE_ABLATION",
+  "decision": "MIXED",
+  "main_figure_eligible": false,
+  "conditional_main_figure": false,
+  "original_model_AUROC": 0.6954022988505747,
+  "E2F_G2M_2score_AUROC": 0.6704980842911876,
+  "CycleOnly_AUROC": 0.6915708812260537,
+  "NonCycle_AUROC": 0.7241379310344828,
+  "NonCycle_AUROC_CI": [
+    0.5632183908045977,
+    0.867816091954023
+  ],
+  "selected_C": {
+    "CycleOnly_PCA5_Ridge": 0.01,
+    "E2F_G2M_2score_Ridge": 0.1,
+    "NonCycle_PCA5_Ridge": 0.01,
+    "Original_Model30": 0.01
+  },
+  "original_OOF_replay_max_abs_difference": 4.558575739110893e-13,
+  "original_external_raw_replay_max_abs_difference": 3.885780586188048e-16,
+  "original_external_calibrated_replay_max_abs_difference": 5.551115123125783e-16,
+  "external_bootstraps": 5000,
+  "claim_limit": "Post-external ablation audit; non-significant differences do not establish equivalence or cell-cycle sufficiency."
+}

@@ -1,0 +1,4 @@
+candidate	evaluable_conditions	passing_conditions	concordant_conflict	reversal_status	median_reversal_score
+Sepantronium bromide	0	0	FALSE	NOT_EVALUABLE_QUERY_COVERAGE	NA
+Foretinib	0	0	FALSE	NOT_EVALUABLE_QUERY_COVERAGE	NA
+Sangivamycin	1	0	FALSE	NOT_SUPPORTED	1.27360467610202

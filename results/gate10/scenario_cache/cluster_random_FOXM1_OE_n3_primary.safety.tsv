@@ -1,0 +1,2 @@
+scenario_id	finite_delta	outside_reference_range_values_after_clip	max_abs_delta	mean_abs_delta	elapsed_seconds
+cluster_random_FOXM1_OE_n3_primary	True	0	0.3367977751062272	0.002627147130332619	8.15178394317627

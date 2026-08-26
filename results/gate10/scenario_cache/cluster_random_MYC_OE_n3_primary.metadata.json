@@ -1,0 +1,17 @@
+{
+  "scenario_id": "cluster_random_MYC_OE_n3_primary",
+  "candidate": "MYC",
+  "direction": "OE",
+  "grn_unit": "cluster",
+  "randomized": true,
+  "n_propagation": 3,
+  "dose_policy": "primary",
+  "perturb_value": 2.5170577307964908,
+  "celloracle_version": "0.20.0",
+  "cells": 5624,
+  "genes": 2000,
+  "random_seed": 20261020,
+  "clip_delta_X": true,
+  "completed": true,
+  "elapsed_seconds": 10.073163032531738
+}

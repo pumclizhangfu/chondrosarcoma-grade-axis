@@ -1,0 +1,41 @@
+section	parameter	frozen_value	rationale	prohibited_change
+status	freeze_date	2026-08-26	Rules recorded before any Wave80 outcome model was fit or externally evaluated	No performance-guided redefinition
+scope	analysis_role	Post-external mechanistic-boundary audit using a comprehensive published cell-cycle/proliferation union	Wave79 showed that Hallmark exclusion still retained obvious mitotic genes	No prospective or confirmatory wording
+scope	development	E-MTAB-7264 G2=39 G3=17 n=56; original Gate5 20x5 outer split assignments	Exact reuse of leakage-controlled patient splits	No regenerated folds
+scope	external	GSE299759 G2=29 G3=18 n=47; exact Gate17 expression matrix and Gate6 labels	Same frozen external patients for every paired comparison	No deletion or relabeling
+gene_sets	database	MSigDB 2026.1.Hs official release archive; MD5 512ba99c6827141a9d471972b812d4ac	Versioned published source with checksum	No library-version substitution
+gene_sets	GO	GOBP_CELL_CYCLE; GO:0007049; 1754 unique official symbols	Top-level Gene Ontology cell-cycle definition	No descendant or keyword search after results
+gene_sets	Reactome	REACTOME_CELL_CYCLE; R-HSA-1640170; 688 unique official symbols	Curated human Cell Cycle pathway	No child-pathway cherry-picking
+gene_sets	Hallmark	HALLMARK_E2F_TARGETS 200 genes plus HALLMARK_G2M_CHECKPOINT 200 genes	Preserves the Wave79 reference definition	No set deletion
+gene_sets	proliferation_metagene	BENPORATH_PROLIFERATION; 147 genes; PMID 18443585	Independent published Proliferation Cluster	No project-derived proliferation set
+gene_sets	extended_union	Union of the five frozen sets; 2196 unique official symbols	Comprehensive outcome-independent nuisance/reference definition	No result-guided additions or deletions
+gene_sets	measurable_extended_cycle	2070 development symbols measurable in both locked matrices after the frozen one-to-one alias bridge	Ensures every candidate final gene is externally evaluable	No missing-gene replacement
+gene_universe	shared_external_evaluable	23584 development symbols measurable in the external matrix by exact symbol or the frozen SACK1D-to-FAM83D same-gene bridge	Prevents a result-time missing-gene hard stop	No outcome-guided symbol mapping
+gene_universe	extended_cycle_excluded	21514 shared evaluable development genes outside the 2196-gene extended union	Tests transport of signal beyond the broad published union	No residual cycle-gene rescue
+models	M0_Original_Model30	Immutable Gate5 PCA5+Ridge C=0.01 and Gate6 probabilities	Primary manuscript comparator	No refitting or recalibration
+models	M1_HallmarkExcluded_Wave79	Immutable Wave79 Hallmark-E2F/G2M-excluded PCA5+Ridge C=0.01 OOF calibration and external probabilities	Shows whether expanding exclusion attenuates the earlier apparent signal	No refitting
+models	M2_ExtendedCycleOnly	Restrict to 2070 measurable extended-cycle genes; fold-local variance top2000 then absolute-SMD top30; StandardScaler; PCA5; Ridge	Tests the broad proliferation/cycle axis under the original grammar	No genes outside the union
+models	M3_ExtendedCycleExcluded	Restrict to 21514 shared evaluable genes outside the extended union; fold-local variance top2000 then absolute-SMD top30; StandardScaler; PCA5; Ridge	Tests whether a broad-cycle-excluded signal transports	No genes inside the union
+tuning	C_grid	0.001;0.01;0.1;1;10;100;1000	Exact Gate5 grid	No expanded search
+tuning	selection	Patient-mean raw repeated-OOF AUROC descending; Brier ascending; AUPRC descending; C ascending	Development-only frozen selection	No external-guided tuning
+resampling	OOF	All 100 frozen outer folds; exactly 20 predictions per patient	Patient-level repeated OOF estimate	No apparent fitted metric
+resampling	fold_screen	Training partition only; finite positive variance; top2000 variance; top30 absolute standardized mean difference	Matches Gate5 and prevents fold leakage	No full-development screen inside OOF
+calibration	new_models	Fit one Platt intercept and slope on selected-C 56-patient mean OOF probabilities; apply unchanged externally	Development-only calibration	No external recalibration
+external_transform	PCA_models	For final selected genes z-score within the locked 47-sample external cohort with ddof=0 without labels; project through development PCA and Ridge	Exact Gate6 cross-platform grammar	No pooled batch correction
+external_missing	gene_rule	Every new-model candidate gene is pre-restricted to the shared externally evaluable universe; frozen one-to-one alias bridge only; zero external variance set to z=0 and disclosed	Prevents post-selection substitution	No ad hoc mapping or next-ranked replacement
+metrics	primary	External AUROC	Primary discrimination measure	No threshold optimization
+metrics	secondary	External AUPRC and Brier; selected-C development patient-mean OOF metrics are descriptive	Captures prevalence-sensitive ranking and probability quality	No accuracy promotion
+uncertainty	external	5000 shared grade-stratified patient bootstrap samples; seed 800026	Paired uncertainty over identical patients	No pseudo-replication
+paired_comparisons	family	Original minus ExtendedCycleOnly; Original minus ExtendedCycleExcluded; HallmarkExcluded_Wave79 minus ExtendedCycleExcluded	Finite mechanistic family	No favorable-only omission
+paired_comparisons	direction	AUROC and AUPRC reference-minus-comparator; Brier comparator-minus-reference; positive favors the named reference	Common interpretation direction	No sign reversal
+multiplicity	family	BH across the three comparisons separately for AUROC AUPRC and Brier bootstrap two-sided P values	Controls the finite post-external family	No nominal-only superiority claim
+decision	BOTH_BROAD_AXES_TRANSPORT	ExtendedCycleOnly and ExtendedCycleExcluded external AUROC bootstrap 95% CI lower bounds both exceed 0.5	Both broad cycle and excluded components show external discrimination	No claim that the axes are causal or independent
+decision	BROAD_EXCLUDED_SIGNAL_TRANSPORT	ExtendedCycleExcluded AUROC CI lower bound exceeds 0.5 while ExtendedCycleOnly CI includes 0.5	Evidence of transport outside the frozen broad union	No cell-cycle-independent causal wording
+decision	BROAD_CYCLE_DOMINANT	ExtendedCycleOnly AUROC CI lower bound exceeds 0.5; ExtendedCycleExcluded CI includes 0.5; HallmarkExcluded-minus-ExtendedExcluded AUROC CI lower bound exceeds 0	Expansion of exclusion removes the earlier apparent discrimination	No equivalence claim
+decision	NO_STABLE_EXTENDED_SIGNAL	Both new-model AUROC CIs include 0.5	No stable discrimination in either partition	No equivalence or absence-of-biology claim
+decision	MIXED	All other patterns	Prevents forced binary interpretation	No threshold changes
+decision	model30_increment	Separate flag only if Original-minus-ExtendedCycleOnly AUROC and Brier-improvement CI lower bounds both exceed 0	Requires discrimination and probability-quality improvement	No point-estimate claim
+promotion	figure_gate	No automatic main-figure promotion because the same external cohort motivated this post-external audit; positive results may support a conventional supplementary effect forest or reviewer response	Protects evidence hierarchy	No workload-based main-figure insertion
+reporting	claim_limit	The extended union is comprehensive but not exhaustive; non-significant differences do not prove equivalence; prediction does not establish causal biology	Prevents overinterpretation	No diagnostic therapeutic or causal claim
+reporting	figures	No figure until numeric gate; if made use only a conventional published ROC or paired effect-forest grammar already allowed by the Gate5 figure contract	Follows published article forms	No invented process graphic or calibration plot
+reporting	fallacy_scan	Check all 11 experiment-agent statistical fallacies and retain internally	Explicit integrity review	No checklist inside submission figures

@@ -1,0 +1,8 @@
+program	program_label	top_gene_set_size	signature_size	overlap_count	overlap_genes	hypergeometric_p	BH_FDR
+P1	Translation-hypoxia/stress	50	30	0		1.0	1.0
+P2	PRRX1-VCAN mesenchymal	50	30	0		1.0	1.0
+P3	Ribosomal-collagen remodeling	50	30	0		1.0	1.0
+P4	FRZB-CYTL1 stromal differentiation	50	30	0		1.0	1.0
+P5	ACAN-MATN cartilage matrix	50	30	0		1.0	1.0
+P6	AP-1/ECM stress response	50	30	0		1.0	1.0
+P7	Cell cycle/proliferation	50	30	12	ASPM;CCNA2;CDCA8;CENPE;CENPF;CKAP2L;DEPDC1;KIF20A;NUSAP1;PLK1;SGO1;TOP2A	3.8755810876303345e-24	2.712906761341234e-23

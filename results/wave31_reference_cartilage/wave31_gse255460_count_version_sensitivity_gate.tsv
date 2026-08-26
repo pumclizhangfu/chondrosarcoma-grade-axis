@@ -1,0 +1,7 @@
+score	spearman_rho	maximum_absolute_cell_difference	maximum_absolute_sample_celltype_median_difference	rho_gate_ge_0.999	cell_difference_gate_le_0.01	group_median_gate_le_0.005	all_gates_pass
+core12_score	0.9970232460221254	0.1246900796313041	0.007343289677099435	False	False	False	False
+p7_top30_score	0.9996728476456591	0.06628746998026219	0.003150492469542736	True	False	True	False
+overlapfree_e2f_score	0.999985290618383	0.01017226036502726	0.001257243947170264	True	False	True	False
+overlapfree_g2m_score	0.9999806095938593	0.02149602921463145	0.0014915016822888427	True	False	True	False
+cartilage_context_score	0.9999999994465069	0.0001604293673249102	2.187673190792716e-05	True	True	True	True
+model30_rank_score	0.999194992705641	0.09516697289727662	0.026819257984008027	True	False	False	False

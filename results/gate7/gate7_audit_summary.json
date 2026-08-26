@@ -1,0 +1,51 @@
+{
+  "status": "COMPLETE",
+  "model_revision_performed": false,
+  "external_GSE299759_used_for_revision": false,
+  "input_h5ad": "data/processed/GSE184118/GSE184118_gate3_programs_final.h5ad",
+  "input_h5ad_sha256": "8930b8169022bcfc2b90e3ec816a21a1fb258e6454e4492aab10ec341cd99993",
+  "lock_sha256": "7a99040f37ae9f909b75706445ac2ef5906b02cd92ac5a083ba96873525d6efa",
+  "figure_lock_sha256": "0c0df9360eb0dd36e282e3e94c4d0e95c061c1ed01375e2caf0dfd05d6086a21",
+  "parameter_file_sha256": "11848eb22a96664ef8a4c46640a2db4390b6129ab4d40a3a8f167a77cf7f89a5",
+  "n_all_cells": 43467,
+  "n_strict_central_cells": 22863,
+  "n_strict_central_patients": 6,
+  "n_primary_malignant_cells": 10108,
+  "signature_coverage": 30,
+  "counts_nonnegative_integer": true,
+  "X_noninteger_log_normalized": true,
+  "cell_cycle_reference_overlap_count": 7,
+  "cell_cycle_reference_overlap_genes": [
+    "CENPE",
+    "CENPF",
+    "KIF11",
+    "KIF20A",
+    "NUSAP1",
+    "PLK1",
+    "TOP2A"
+  ],
+  "spatial_status": "NOT_EVALUABLE_NO_DISEASE_MATCHED_LOCAL_ASSET",
+  "spatial_excluded_asset": "GSE293065_osteosarcoma",
+  "primary_high_minus_low": {
+    "effect_high_minus_low": 1.4145805616913905,
+    "exact_two_sided_p": 0.1,
+    "permutations": 10
+  },
+  "ordinal_grade_sensitivity": {
+    "spearman_rho": 0.6789347398332045,
+    "exact_two_sided_p": 0.16666666666666666,
+    "permutations": 60
+  },
+  "patient_score_vs_P7": {
+    "spearman_rho": 0.5428571428571429,
+    "exact_two_sided_p": 0.2972222222222222,
+    "permutations": 720
+  },
+  "resampling": {
+    "draws": 200,
+    "fraction_positive_high_minus_low": 1.0,
+    "median_high_minus_low": 1.4051278595097276,
+    "min_high_minus_low": 1.1901575702000766,
+    "max_high_minus_low": 1.4987852269573247
+  }
+}

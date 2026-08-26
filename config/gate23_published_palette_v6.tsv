@@ -1,0 +1,15 @@
+role	hex	published_source	panel	provenance
+effect_negative	#6239FE	Wu et al. Nature Genetics 2021	Fig.8a cell-type fraction z-score legend	Exact RGB sampled from official 1200-pixel Springer Nature PNG
+effect_negative_soft	#B591F9	Wu et al. Nature Genetics 2021	Fig.8a z-score legend	Exact RGB sampled from official legend
+effect_zero	#FFFFFF	Wu et al. Nature Genetics 2021; scientific diverging-map convention	Fig.8a zero region	Pure-white zero anchor
+effect_positive_soft	#FFAD97	Wu et al. Nature Genetics 2021	Fig.8a z-score legend	Exact RGB sampled from official legend
+effect_positive	#FF1509	Wu et al. Nature Genetics 2021	Fig.8a z-score legend	Exact RGB sampled from official legend
+mode_knockdown	#89D9D8	Wu et al. Nature Genetics 2021	Fig.8 annotation palette	Dominant exact RGB from official PNG
+mode_overexpression	#D780C4	Wu et al. Nature Genetics 2021	Fig.8 tumor-ecotype annotation	Dominant exact RGB from official PNG
+mode_drug	#DFC969	Wu et al. Nature Genetics 2021	Fig.8 tumor-ecotype annotation	Dominant exact RGB from official PNG
+expected_reversal	#8BA0D4	Wu et al. Nature Genetics 2021	Fig.8 major-cell-type annotation	Dominant exact RGB from official PNG
+expected_concordance	#D97260	Wu et al. Nature Genetics 2021	Fig.8 major-cell-type annotation	Dominant exact RGB from official PNG
+family_neutral	#BEBEBE	Nicolle et al. Nature Communications 2019	Fig.4b neutral annotation	Exact published neutral
+missing	#EDEDED	Nicolle et al. Nature Communications 2019	Fig.4f neutral row	Exact published neutral
+ink	#000000	Nicolle et al. Nature Communications 2019	Fig.4 axes and labels	Exact published ink
+paper	#FFFFFF	Nicolle et al. Nature Communications 2019	Fig.4 background	Exact published paper

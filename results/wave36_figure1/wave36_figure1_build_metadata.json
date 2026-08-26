@@ -1,0 +1,28 @@
+{
+  "width_mm": 170.0,
+  "height_mm": 225.0,
+  "panel_count": 5,
+  "statistics_refit": false,
+  "chronology_moved_out_of_main_figure": true,
+  "redundant_global_patient_umap_omitted": true,
+  "minimum_embedded_text_pt": 3.8495798110961914,
+  "checks": {
+    "width_170mm": true,
+    "height_225mm": true,
+    "panel_letters_A_to_E": true,
+    "zero_text_spans_outside": true,
+    "all_fonts_embedded": true,
+    "zero_forbidden_markers": true,
+    "all_outputs_exist": true,
+    "grayscale_check_exists": true,
+    "membership_grid_complete_210": true,
+    "membership_total_12": true,
+    "prototype_lock_exists": true,
+    "wave34_not_overwritten": true
+  },
+  "outputs": [
+    "figures/jtm_main_figure1_wave36/Figure_1_170x225mm_JTM_wave36_literature_locked_v1.pdf",
+    "figures/jtm_main_figure1_wave36/Figure_1_170x225mm_JTM_wave36_literature_locked_v1.png",
+    "figures/jtm_main_figure1_wave36/Figure_1_170x225mm_JTM_wave36_literature_locked_v1.tiff"
+  ]
+}

@@ -1,0 +1,25 @@
+palette_id	role	hex	published_source	figure_panel	page	locked_use
+AU2026_canvas	canvas	#FFFFFF	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	All referenced panels	3, 5, 8, 13	Figure background only
+AU2026_text	text_and_axes	#000000	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	All referenced panels	3, 5, 8, 13	Text, axes, and outlines only
+AU2026_expr_zero	expression_zero	#D3D3D3	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.1B	3	UMAP background and zero expression
+AU2026_expr_high	expression_high	#D87370	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.1B	3	TF expression UMAP high end
+AU2026_dot_low	dotplot_low	#2C0A7A	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.1C	3	Dot-plot low expression
+AU2026_dot_mid	dotplot_mid	#3FAE54	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.1C	3	Dot-plot middle expression
+AU2026_dot_high	dotplot_high	#FFD92F	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.1C	3	Dot-plot high expression
+AU2026_venn_salmon	venn_set_1	#E8A0A0	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.3A-B and Fig.8A	5 and 13	Two-set Venn first set only
+AU2026_venn_blue	venn_set_2	#79B7D3	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.3A-B and Fig.8A	5 and 13	Two-set Venn second set only
+AU2026_enrich_low	enrichment_low	#67A9CF	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.3C-F	5	Low -log10 adjusted P
+AU2026_enrich_mid	enrichment_mid	#B8B8B8	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.3C-F	5	Middle -log10 adjusted P
+AU2026_enrich_high	enrichment_high	#D6604D	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.3C-F	5	High -log10 adjusted P
+AU2026_heat_low	heatmap_low	#2C7FB8	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.5A	8	Low standardized value
+AU2026_heat_mid	heatmap_mid	#F7F7F7	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.5A	8	Midpoint standardized value
+AU2026_heat_high	heatmap_high	#D6604D	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.5A	8	High standardized value
+AU2026_bar	importance_bar	#CC6C6C	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.5B	8	Ranked TF or perturbation bar plots
+AU2026_chord_ribbon	chord_ribbon	#E7B6B6	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.5C	8	TF-core chord ribbons
+AU2026_network_low	network_low	#FFE680	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.8C-E	13	Low network centrality or perturbation distance
+AU2026_network_mid	network_mid	#F4A340	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.8C-E	13	Middle network centrality or perturbation distance
+AU2026_network_high	network_high	#A63C1C	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.8C-E	13	High network centrality or perturbation distance
+AU2026_network_edge	network_edge	#808080	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.8C-E	13	Network edges
+AU2026_grade_low	grade_low	#4E9AC6	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.3 and Fig.5 heatmap low end	5 and 8	Low-grade patient annotations
+AU2026_grade_intermediate	grade_intermediate	#B8B8B8	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.3 neutral midpoint	5	Intermediate-grade patient annotations
+AU2026_grade_high	grade_high	#D6604D	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.3 and Fig.5 heatmap high end	5 and 8	High-grade patient annotations

@@ -1,0 +1,6 @@
+analysis	estimate	p_value	n_units	interpretation
+pseudobulk_high_minus_low	1.4145805616913905	0.1	5	exploratory exact patient-label permutation
+pseudobulk_ordinal_grade	0.6789347398332045	0.16666666666666666	6	exploratory exact multiset permutation
+pseudobulk_score_vs_mean_P7	0.5428571428571429	0.2972222222222222	6	patient-level exact Spearman permutation
+malignant_minus_other_sign	0.0	0.6875	6	paired patient median difference; exact sign test
+within_patient_score_P7_median_rho	-0.029223038805630708		6	descriptive median of patient-specific cell-level correlations

@@ -1,0 +1,16 @@
+role	hex	published_source	panel	provenance
+effect_negative_1	#416BB3	Moding et al. Nature Cancer 2024	Fig.2b signed log2 fold-change heatmaps	Dominant exact RGB from official 1200-pixel Springer Nature PNG
+effect_negative_2	#3753A4	Moding et al. Nature Cancer 2024	Fig.2b heatmap legend	Exact RGB sampled from official legend
+effect_zero	#161225	Moding et al. Nature Cancer 2024	Fig.2b heatmap legend midpoint	Exact near-black violet RGB sampled from official legend
+effect_positive_1	#7E953B	Moding et al. Nature Cancer 2024	Fig.2b heatmap legend	Exact RGB sampled from official legend
+effect_positive_2	#CADB2B	Moding et al. Nature Cancer 2024	Fig.2b heatmap legend	Dominant exact RGB from official PNG
+effect_positive_3	#F0E91D	Moding et al. Nature Cancer 2024	Fig.2b heatmap legend endpoint	Dominant exact RGB from official PNG
+family_tf	#E31E72	Moding et al. Nature Cancer 2024	Fig.2 state S01	Dominant exact RGB from official PNG
+family_progeny	#389EB8	Moding et al. Nature Cancer 2024	Fig.2 state S02	Dominant exact RGB from official PNG
+family_hallmark	#5CAF49	Moding et al. Nature Cancer 2024	Fig.2 state S03	Dominant exact RGB from official PNG
+mode_knockdown	#58C1AE	Moding et al. Nature Cancer 2024	Fig.2 histology LMS	Dominant exact RGB from official PNG
+mode_overexpression	#E490BC	Moding et al. Nature Cancer 2024	Fig.2 histology SS	Dominant exact RGB from official PNG
+mode_drug	#985EA5	Moding et al. Nature Cancer 2024	Fig.2 state or histology annotation	Dominant exact RGB from official PNG
+missing	#EDEDED	Nicolle et al. Nature Communications 2019	Fig.4f neutral row	Exact published neutral
+ink	#000000	Nicolle et al. Nature Communications 2019	Fig.4 axes and labels	Exact published ink
+paper	#FFFFFF	Nicolle et al. Nature Communications 2019	Fig.4 background	Exact published paper

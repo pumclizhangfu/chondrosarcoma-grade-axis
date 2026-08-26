@@ -1,0 +1,11 @@
+{
+  "status": "PASS_COMPLETE",
+  "analysis_role": "paired_same_patient_cross_omic_not_independent_validation",
+  "n_paired": 44,
+  "n_dfs_events": 12,
+  "primary_spearman_rho": 0.325158562368,
+  "primary_permutation_p": 0.0329896701033,
+  "main_figure_gate": true,
+  "full_pipeline_bootstrap": "NOT_RUN",
+  "seed": 640135
+}

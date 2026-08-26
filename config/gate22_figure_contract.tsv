@@ -1,0 +1,6 @@
+figure_id	published_prototype	locked_geometry	palette_source	width_mm	height_mm	role
+G22_F01	Xu et al. 2026 Fig.5A	gene-by-contrast heatmap with fixed rows and all contrasts	config/gate8_published_palette.tsv blue-white-red	170	105	core12 direction overview
+G22_F02	Xu et al. 2026 Fig.1C	bubble plot; x=contrast, y=frozen signature arm, color=NES, size=-log10 global BH	Gate13 Xu Fig.1C purple-green-yellow sampled palette	170	92	primary bidirectional enrichment
+G22_F03	Xu et al. 2026 Fig.3C-F	bubble plot; x=contrast, y=published technical-control pathway, color=NES, size=-log10 BH	Gate13 Xu Fig.3C-F blue-gray-red sampled palette	170	82	technical positive controls
+G22_F04	Wang et al. 2026 Fig.2I / Cochrane forest	forest plot with square effect and 95% CI; zero reference line	config/gate8_published_palette.tsv forest colors	105	125	program-score effect sizes
+G22_F05	Xu et al. 2026 Fig.5B	horizontal ranked direction bars with zero line	config/gate8_published_palette.tsv bar colors	170	92	real perturbation and frozen virtual-evidence direction summary

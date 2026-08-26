@@ -1,0 +1,2 @@
+scenario_id	finite_delta	outside_reference_range_values_after_clip	max_abs_delta	mean_abs_delta	elapsed_seconds
+whole_real_FOXM1_OE_n3_primary	True	0	0.4496065504730069	0.027541317725827123	12.271395206451416

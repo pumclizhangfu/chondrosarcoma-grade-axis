@@ -1,0 +1,9 @@
+{
+  "status": "CANDIDATE_NOT_ACTIVATED",
+  "figure": "figures/jtm_main_figure3_wave64_chrome_candidate/Figure_3_170x225mm_JTM_wave64_CHROME_candidate_v2.pdf",
+  "prototype_lock": "config/wave64_figure3_chrome_candidate_lock.tsv",
+  "replacement": "Figure 3C confusion matrix -> paired model30-CHROME scatter",
+  "statistics_refit_during_assembly": false,
+  "active_release_changed": false,
+  "qc": "PASS"
+}

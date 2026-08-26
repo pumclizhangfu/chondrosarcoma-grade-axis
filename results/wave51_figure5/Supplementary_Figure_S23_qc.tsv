@@ -1,0 +1,10 @@
+check	pass
+single_page	True
+width_170mm	True
+height_75mm	True
+panel_A_present	True
+zero_text_spans_outside	True
+all_fonts_embedded	True
+minimum_text_at_least_4pt	True
+zero_forbidden_markers	True
+all_outputs_exist	True

@@ -1,0 +1,2 @@
+sample_id	sample_label	input_cells	classified_cells	normal_reference_cells	tumor_cells	normal_cells	filtered_cells	tumor_fraction_of_input
+GSM5578182	Low_L28	5289	5289	61	3508	1777	4	0.663263376819815

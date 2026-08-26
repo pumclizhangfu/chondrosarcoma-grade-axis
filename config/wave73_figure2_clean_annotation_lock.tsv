@@ -1,0 +1,6 @@
+figure	panel	source_asset	published_prototype	wave73_action	statistics_changed	palette_changed	panel_grammar_changed
+2	A	figures/jtm_main_figure2_wave39/panels/Figure_2A_113_workflow_split_Xu2026_Fig5A.pdf	Xu et al. 2026 Figure 5A complete workflow heatmap/bar grammar	Retain all 113 workflows; enlarge the locked vector panel after removing the separate narrative strip	False	False	False
+2	B	figures/jtm_main_figure2_wave39/panels/Figure_2B_frozen30_Xu2026_Fig5B.pdf	Xu et al. 2026 Figure 5B coefficient-bar grammar	Retain and slightly enlarge the locked vector panel	False	False	False
+2	C	figures/jtm_main_figure2_wave39/panels/Figure_2C_ROC_Xu2026_Fig5D.pdf	Xu et al. 2026 Figure 5D ROC grammar	Retain and slightly enlarge the locked vector panel	False	False	False
+2	D	figures/jtm_main_figure2_wave39/panels/Figure_2D_permutation_histogram_neutral.pdf	Published permutation-AUROC histogram grammar	Retain and slightly enlarge the locked vector panel	False	False	False
+2	E	figures/jtm_main_figure2_wave40/panels/Figure_2E_grouped_sensitivity_Nicolle2019_Fig4f.pdf	Nicolle et al. 2019 Figure 4f ruled table-forest grammar	Retain and slightly enlarge the locked vector panel	False	False	False

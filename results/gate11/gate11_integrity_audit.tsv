@@ -1,0 +1,19 @@
+check	pass	detail
+official_blob_match::counts raw chondrosarcoma.xlsx	True	fa473ed31cd39bfa3a5ed56a1b74155c3603c764
+sha256_match::counts raw chondrosarcoma.xlsx	True	cb06d5c281656c258c624fa8807a0c217af01790c8362df33b458fae55e2b265
+official_blob_match::normalized raw chondrosarcoma.xlsx	True	6a1c9bc88feea042bd86bc76c5ee3468ef879692
+sha256_match::normalized raw chondrosarcoma.xlsx	True	7c0567592f57670f42e00be3a09e051bf2ad7c3a34c1d6f500b132950e08648d
+case_count_is_4	True	4
+roi_count_is_68	True	68
+aoi_count_is_141	True	141
+regions_exact	True	peritumor,tumor
+q3_all_positive	True	0.16215540430729874
+normalization_is_multiplicative	True	Q3 = target_geomean * NormalizationFactor
+core_coverage_exact_4	True	4
+full_signature_not_misclassified	True	NOT_EVALUABLE_PANEL_COVERAGE_4_OF_12
+all_fixed_genes_present	True	CCNA2,CENPF,PLK1,TOP2A,FOXM1,MYC
+patient_effects_have_4_cases	True	4
+partial_score_has_141_aoi	True	141
+no_pooled_aoi_pvalues	True	No AOI-level inferential p value computed
+palette_exact	True	"{""bar"": ""#CC6C6C"", ""canvas"": ""#FFFFFF"", ""dot_high"": ""#FFD92F"", ""dot_low"": ""#2C0A7A"", ""dot_mid"": ""#3FAE54"", ""enrich_high"": ""#D6604D"", ""enrich_low"": ""#67A9CF"", ""enrich_mid"": ""#B8B8B8"", ""heat_high"": ""#D6604D"", ""heat_low"": ""#2C7FB8"", ""heat_mid"": ""#F7F7F7"", ""text"": ""#000000""}"
+required_figures_generated	True	8

@@ -1,0 +1,40 @@
+check	pass	detail
+required_files_present	True	missing=0
+wave61_manifest_has_figures_1_to_6	True	6
+wave61_manifest_has_31_panels	True	31
+wave61_release_qc_all_pass	True	[{'check': 'six_unique_main_figures', 'pass': True}, {'check': 'all_individual_figure_qc_pass', 'pass': True}, {'check': 'all_release_copies_match_sources', 'pass': True}, {'check': 'all_three_formats_exist', 'pass': True}, {'check': 'combined_review_pdf_has_six_pages', 'pass': True}, {'check': 'contact_sheet_exists', 'pass': True}, {'check': 'figure5_is_wave51_v10', 'pass': True}, {'check': 'no_analysis_refit', 'pass': True}]
+wave61_combined_main_pdf_has_6_pages	True	6
+active_main_panel_registry_has_31_rows	True	31
+active_main_panel_registry_all_sources_exist	True	[]
+active_main_registry_has_no_figure7	True	6
+main_legend_headings_are_exactly_1_to_6	True	[1, 2, 3, 4, 5, 6]
+main_legend_panel_sets_match_release	True	{1: {'A', 'B', 'D', 'C', 'E'}, 2: {'A', 'B', 'D', 'C', 'E'}, 3: {'A', 'B', 'D', 'C', 'E'}, 4: {'A', 'B', 'D', 'C', 'E'}, 5: {'A', 'B', 'D', 'C', 'E'}, 6: {'F', 'A', 'B', 'D', 'C', 'E'}}
+main_text_and_legends_reference_only_figures_1_to_6	True	[1, 2, 3, 4, 5, 6]
+no_stale_figure7_in_main_text_or_legends	True	
+claims_map_has_no_stale_figure7	True	
+wave62_supplementary_pdf_has_58_pages	True	58
+wave62_supplementary_lock_has_124_rows	True	124
+wave62_supplementary_lock_has_s1_to_s23	True	[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+supplementary_legend_headings_are_exactly_s1_to_s23	True	[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+supplementary_legend_panel_sets_match_source_lock	True	legend=124; lock=124
+all_referenced_supplementary_figures_exist	True	[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+all_explicit_supplementary_panel_references_exist	True	[]
+supplementary_table_s13_is_present	True	
+figure6_has_panels_A_to_F	True	
+figure6_reports_4_of_12_spatial_coverage	True	
+figure6_reports_1965_spatial_genes	True	
+figure6_reports_1178_depmap_models	True	
+figure6_reports_198_of_200_gdsc_values	True	
+figure6_reports_13_frozen_mr_targets	True	
+figure6_reports_zero_of_13_joint_upgrades	True	
+figure6_reports_coloc_threshold	True	
+main_text_names_PLK1_and_FLT1_as_nominal_only	True	
+main_text_reports_PLK1_FLT1_FDR	True	
+main_text_reports_20_of_26_colocalizations	True	
+supplementary_s19_reports_20_evaluable_pairs	True	
+figure6_maps_overlapfree_spatial_to_table_s13	True	
+figure6_maps_tme_to_s16	True	
+figure6_maps_dependency_drug_detail_to_s11	True	
+figure6_maps_mr_coloc_detail_to_s19	True	
+former_core12_gsea_is_assigned_to_s23	True	
+no_provisional_tbd_todo_in_scientific_documents	True	

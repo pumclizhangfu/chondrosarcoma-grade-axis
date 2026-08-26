@@ -1,0 +1,5 @@
+family	feature	display_label	selection_basis
+TF	FOXM1	FOXM1	Passed the complete 14-TF family in both main patient cohorts
+Hallmark	E2F_overlap_free	E2F targets (overlap-free)	Positive and family-adjusted in both main patient cohorts after core12 removal
+Hallmark	G2M_overlap_free	G2M checkpoint (overlap-free)	Positive and family-adjusted in both main patient cohorts after core12 removal
+PROGENy	p53	p53	Negative in both main patient cohorts and family-adjusted in development

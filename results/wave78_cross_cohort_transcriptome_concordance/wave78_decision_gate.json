@@ -1,0 +1,17 @@
+{
+  "status": "WAVE78_COMPLETE_POST_EXTERNAL_TRANSCRIPTOME_AUDIT",
+  "decision": "NO_DEMONSTRATED_CONCORDANCE",
+  "main_figure_eligible": false,
+  "frozen_universe_n": 14530,
+  "cycle_union_n": 308,
+  "all_gene_spearman": 0.177557868433106,
+  "all_gene_spearman_bootstrap_ci": [-0.0695460184375431, 0.305299024953907],
+  "all_gene_same_direction_fraction": 0.5712319339298,
+  "full_rrho_same_direction_empirical_p": 0.192807192807193,
+  "noncycle_spearman": 0.162511152416326,
+  "noncycle_spearman_bootstrap_ci": [-0.081246114267149, 0.295354689743619],
+  "noncycle_rrho_same_direction_empirical_p": 0.207792207792208,
+  "permutations": 1000,
+  "external_patient_bootstraps": 2000,
+  "claim_limit": "Post-external cross-platform association; no causal, direct-CIN, diagnostic or clinical-utility claim."
+}

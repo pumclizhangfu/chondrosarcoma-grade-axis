@@ -1,0 +1,24 @@
+{
+  "celloracle_version": "0.20.0",
+  "python": "3.9.6 (default, Feb  3 2024, 15:58:27) \n[Clang 15.0.0 (clang-1500.3.9.4)]",
+  "platform": "macOS-14.3-arm64-arm-64bit",
+  "cells": 5624,
+  "genes": 2000,
+  "patients": [
+    "Low_L07",
+    "Low_L28",
+    "Low_L81",
+    "Med_L63",
+    "High_L31",
+    "High_L44"
+  ],
+  "pca_components": 50,
+  "knn_k": 140,
+  "knn_b_sight": 1120,
+  "knn_b_maxl": 560,
+  "ridge_alpha": 10,
+  "oracle_checkpoint": "data/processed/GSE184118/gate10_celloracle/gate10_patient_grn.celloracle.oracle",
+  "oracle_checkpoint_sha256": "0091cf95f958a3f38386c7e83f340ef72f781a6cdb971501600b85c206940cfd",
+  "elapsed_seconds": 58.242307901382446,
+  "perturbation_calls_in_this_script": 0
+}

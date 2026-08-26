@@ -1,0 +1,2 @@
+single_page	width_mm	height_mm	dimension_pass	panel_letters_present	out_of_bounds_text_count	unembedded_fonts	minimum_text_pt	complete_registry_exception_pass	removed_narrative_token_count	forbidden_marker_count	pdf_sha256
+True	170.00000237358938	225.00000440809458	True	True	0		2.6500000953674316	True	0	0	d7ff1a490d64bec7a8fea2b0c43e1110975dbe636af91d7859a8cbdc16ef8888

@@ -1,0 +1,32 @@
+{
+  "A": {
+    "x_mm": 5.0,
+    "y_mm": 6.0,
+    "width_mm": 160.0,
+    "height_mm": 61.0
+  },
+  "B": {
+    "x_mm": 5.0,
+    "y_mm": 75.0,
+    "width_mm": 78.0,
+    "height_mm": 62.0
+  },
+  "C": {
+    "x_mm": 87.0,
+    "y_mm": 75.0,
+    "width_mm": 78.0,
+    "height_mm": 62.0
+  },
+  "D": {
+    "x_mm": 5.0,
+    "y_mm": 146.0,
+    "width_mm": 78.0,
+    "height_mm": 72.0
+  },
+  "E": {
+    "x_mm": 87.0,
+    "y_mm": 146.0,
+    "width_mm": 78.0,
+    "height_mm": 72.0
+  }
+}

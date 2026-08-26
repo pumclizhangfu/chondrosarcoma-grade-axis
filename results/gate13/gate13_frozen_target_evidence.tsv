@@ -1,0 +1,11 @@
+candidate	source	evidence_type	token	gene_symbol
+Sepantronium bromide	GDSC_GATE12	released_target_annotation	BIRC5	BIRC5
+Foretinib	GDSC_GATE12	released_target_annotation	MET	MET
+Foretinib	GDSC_GATE12	released_target_annotation	KDR	KDR
+Foretinib	GDSC_GATE12	released_target_annotation	FLT4	FLT4
+Foretinib	GDSC_GATE12	released_target_annotation	FGFR1	FGFR1
+Foretinib	GDSC_GATE12	released_target_annotation	EGFR	EGFR
+Foretinib	GDSC_GATE12	released_target_annotation	TIE2	TEK
+Foretinib	GDSC_GATE12	released_target_annotation	VEGFR3	FLT4
+Foretinib	GDSC_GATE12	released_target_annotation	RON	MST1R
+Foretinib	GDSC_GATE12	released_target_annotation	PDGFR	PDGFRB

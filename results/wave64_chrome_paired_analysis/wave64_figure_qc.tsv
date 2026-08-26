@@ -1,0 +1,13 @@
+check	observed	expected	status
+single_page	1	1	PASS
+width_mm	170.00000237358938	170.0	PASS
+height_mm	153.99999923706054	154.0	PASS
+panel_letters_and_required_text	True	True	PASS
+out_of_bounds_text_count	0	0	PASS
+unembedded_fonts			PASS
+minimum_text_pt	4.25	>=4.0	PASS
+forbidden_marker_count	0	0	PASS
+png_600dpi_dimensions	4015x3637	approximately 4016x3638	PASS
+tiff_dimensions_match_png	4015x3637	4015x3637	PASS
+prototype_lock_present	True	True	PASS
+active_release_unchanged	True	True	PASS

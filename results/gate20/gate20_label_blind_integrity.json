@@ -1,0 +1,12 @@
+{
+  "stage": "LABEL_BLIND_COMPLETE_BEFORE_GRADE_MERGE",
+  "samples": 103,
+  "development_samples": 56,
+  "external_samples": 47,
+  "score_columns": ["sample_id", "cohort", "core12_score", "original_cell_cycle", "original_residual_core12", "leave_core12_out_cell_cycle", "leave_core12_out_residual_core12", "leave_model30_out_cell_cycle", "leave_model30_out_residual_core12", "single_sample_rank_score"],
+  "grade_columns_present": false,
+  "score_file_sha256": "9de482479f4235d7088121c17c79a10a1072bc42b4214c755352905a03aefdd4",
+  "external_rank_score_sha256": "65d8b2c3fb45ce8d12cb8b261fe9f03ebf36ff84eae30762ea3e0cc2d3da6d97",
+  "model_weight_source_sha256": "11848eb22a96664ef8a4c46640a2db4390b6129ab4d40a3a8f167a77cf7f89a5",
+  "lock_sha256": "f549d7c91569edddbcf9a922f5c756cb3234ff3e42364ad81e6bccf63128488f"
+}

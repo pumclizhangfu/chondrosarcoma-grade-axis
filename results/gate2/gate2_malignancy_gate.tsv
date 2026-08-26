@@ -1,0 +1,6 @@
+check	observed	expected	status
+strict-central SCEVAN calls	22863	22863	PASS
+strict-central samples	6	6	PASS
+all strict cells assigned consensus	22863	22863	PASS
+primary malignant cells present in all patients	6	6	PASS
+nonnegative consensus counts	True	True	PASS

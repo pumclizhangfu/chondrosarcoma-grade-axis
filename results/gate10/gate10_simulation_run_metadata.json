@@ -1,0 +1,10 @@
+{
+  "celloracle_version": "0.20.0",
+  "scenario_n": 24,
+  "cluster_scenario_n": 20,
+  "whole_scenario_n": 4,
+  "randomized_seed": 20261020,
+  "foxm1_primary_pass": false,
+  "myc_secondary_pass": false,
+  "elapsed_seconds": 13.366349935531616
+}

@@ -1,0 +1,8 @@
+item	locked_choice	published_source	rationale
+plot_grammar	Grouped ruled table-forest with aligned estimate and 95% CI columns	Nicolle et al. Nature Communications 2019 Fig.4f; doi:10.1038/s41467-019-12525-7	Retains an established clinical coefficient-forest form
+row_structure	Each prespecified analysis spans the two model rows; alternate complete analysis blocks, not individual rows	Nicolle et al. 2019 Fig.4f ruled-row hierarchy	Makes the three sensitivity analyses the primary grouping unit
+neutral_palette	paper #FFFFFF; ink #111111; group band #E8E8E8; context ink #6F6F6F	config/nicolle2019_fig4f_table_forest_palette.tsv sampled from Nicolle et al. Fig.4f	No new neutral colors introduced
+model_palette	Nested 113 #B2182B; PCA5+Ridge #2166AC	Wave39 Figure 2 locked model identity	Color is restricted to small model keys and square estimates
+reference	Dashed AUROC=0.5 chance line	Standard discrimination forest convention	The 0.5 axis tick identifies the reference without an extra annotation
+content	FULL, NO_NY006 and LOCO_POOLED; both prespecified models; patient n and bootstrap 95% CI retained	Frozen Gate 5 sensitivity source	No filtering, refitting or value change
+composite	Replace Figure 2E only in the Wave39 composite	Wave39 literature-locked Figure 2	Panels A-D remain unchanged

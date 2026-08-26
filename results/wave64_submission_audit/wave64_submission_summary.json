@@ -1,0 +1,11 @@
+{
+  "status": "CONDITIONAL_PASS_AUTHOR_METADATA_AND_PUBLIC_IDENTIFIERS",
+  "checks_total": 26,
+  "scientific_or_display_p0_failures": [],
+  "author_actions": [
+    "W64-026"
+  ],
+  "full_pipeline_bootstrap_run": false,
+  "main_figure_review_sha256": "48478d851445ccb08c844176f6f8ae994b7f1df7180c294ee2a3f8e59e59e83a",
+  "supplementary_pdf_sha256": "34111635a35f60137c286fe01ed7167a5d35a2413e6692ab9b75b433c286050f"
+}

@@ -1,0 +1,2 @@
+selected_k	unconstrained_elbow_k	selected_k_silhouette	selected_k_prediction_error	stability_floor	used_no_eligible_k_fallback	decision_rule	grade_labels_used
+7	7	0.8655989988223863	12508624.063951286	0.8	False	closest stability-eligible K to deterministic log-error elbow; smaller-K tie break	False

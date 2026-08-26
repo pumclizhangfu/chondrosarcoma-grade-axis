@@ -1,0 +1,5 @@
+figure_id	file	plot_type	published_source	palette_file	source_table	status
+G19_F01	G19_F01_bulk_tme_grade_boxplots.png	immune/stromal score boxplots	Nicolle et al. Nature Communications 2019 Fig.4c-d	config/gate19_published_palette.tsv	results/gate19/gate19_bulk_boxplot_source.tsv	GENERATED_BY_LOCKED_CONTRACT
+G19_F01	G19_F01_bulk_tme_grade_boxplots.pdf	immune/stromal score boxplots	Nicolle et al. Nature Communications 2019 Fig.4c-d	config/gate19_published_palette.tsv	results/gate19/gate19_bulk_boxplot_source.tsv	GENERATED_BY_LOCKED_CONTRACT
+G19_F02	G19_F02_bulk_tme_consensus_heatmap.png	method-by-cohort effect heatmap	Nicolle et al. Nature Communications 2019 Fig.4b	config/gate19_published_palette.tsv	results/gate19/gate19_bulk_consensus_heatmap_source.tsv	GENERATED_BY_LOCKED_CONTRACT
+G19_F02	G19_F02_bulk_tme_consensus_heatmap.pdf	method-by-cohort effect heatmap	Nicolle et al. Nature Communications 2019 Fig.4b	config/gate19_published_palette.tsv	results/gate19/gate19_bulk_consensus_heatmap_source.tsv	GENERATED_BY_LOCKED_CONTRACT

@@ -1,0 +1,39 @@
+old_figure	old_panel	old_content	disposition	new_location	reason
+1	A	Broad-cell-type and patient UMAP	REDRAW_RETAIN	Figure 1B	Core disease-context panel; typography and layout require Wave34 unification
+1	B	model30 score UMAP	REDRAW_RETAIN	Figure 1E	Key cross-scale localization; retain signed zero-centered score grammar
+1	C	model30 by cNMF membership	REDRAW_RETAIN	Figure 1F	Required to disclose that core12 is post-external derived
+1	D	Patient UMAP facets and lineage composition	REDRAW_RETAIN	Figure 1C	Patient heterogeneity is central to inference limits
+1	E	cNMF top-gene heatmap	REDRAW_RETAIN	Figure 1D	P7 biological definition retained; patient-anchor caveat preserved
+2	A	Full 113-workflow heatmap	MOVE_TO_SUPPLEMENT	Figure S5	Complete audit retained, but the full matrix overweights algorithm count in the main narrative
+2	B	Frozen model30 weights	REDRAW_RETAIN	Figure 2B	Defines the locked model
+2	C	Development ROC comparison	REDRAW_RETAIN	Figure 2C	Shows no stable superiority over PCA5+Ridge
+2	D	Permutation null	REDRAW_RETAIN	Figure 2D	Supports that the development signal exceeds label permutation
+2	E	Internal sensitivity forest	REDRAW_RETAIN	Figure 2E	Center dependence is a main limitation
+3	A	External probability distribution	REDRAW_RETAIN	Figure 3A	Primary locked external result with all patients visible
+3	B	External ROC	REDRAW_RETAIN	Figure 3B	Primary locked external discrimination
+3	C	External precision-recall curve	MOVE_TO_SUPPLEMENT	Figure S6	AUPRC is secondary and visually redundant with the locked discrimination panel
+3	D	WGCNA preservation	MOVE_TO_SUPPLEMENT	Figure S21	Structural preservation is supportive but does not resolve transportability or proliferation dominance
+3	E	Cross-cohort module-effect forest	REDRAW_RETAIN	Figure 3E	Directly displays heterogeneity and the third-cohort boundary
+4	A	Kaplan-Meier association	MOVE_TO_SUPPLEMENT	Figure S13	Only 12 deaths; exploratory survival is not central to the revised JTM claim
+4	B	Univariable Cox forest	MOVE_TO_SUPPLEMENT	Figure S13	No adjusted or external prognostic validation
+4	C	Clinical/genomic tracks	MOVE_TO_SUPPLEMENT	Figure S13	Descriptive molecular context; limited linked covariates
+4	D	Expression-methylation heatmap	MOVE_TO_SUPPLEMENT	Figure S14	Negative epigenetic audit is not a main mechanistic result
+4	E	Methylation-expression forest	MOVE_TO_SUPPLEMENT	Figure S14	Complete negative result retained for audit, but demoted
+4	F	IDH methylation positive control	MOVE_TO_SUPPLEMENT	Figure S14	Assay positive control belongs with the epigenetic supplement
+5	A	GRN recurrence heatmap	MOVE_TO_SUPPLEMENT	Figure S8	Expression-inferred network nomination is not direct regulation
+5	B	TF activity	REDRAW_RETAIN	Figure 5A	Strongest compact association-level regulator evidence
+5	C	Pathway bubble matrix	REDRAW_RETAIN	Figure 5B	Overlap-free proliferation context retained with explicit association boundary
+5	D	CellOracle virtual perturbation	MOVE_TO_SUPPLEMENT	Figure S9	Failed in-silico gate; retain complete audit without consuming main-figure space
+5	E	Real perturbation activity matrix	REDRAW_RETAIN	Figure 5C	Strict negative transfer boundary is central to the mechanism claim ceiling
+5	F	Disease-matched core12 perturbation forest	REDRAW_RETAIN	Figure 5D	Directly demonstrates heterogeneous experimental direction
+6	A	GeoMx patient-region gene heatmap	REDRAW_RETAIN	Figure 6A	Assay validity and coverage limit are essential spatial context
+6	B	Six observable genes by four cases	REDRAW_MERGE	Figure 6B	Merge with patient-level partial-score effects into one case-level effect panel
+6	C	AOI-level partial-core facets	MOVE_TO_SUPPLEMENT	Figure S10	AOIs are nested; retain raw audit but avoid main-figure pseudoreplication appearance
+6	D	Region-compartment dot plot	MOVE_TO_SUPPLEMENT	Figure S10	Assay detail is secondary to patient-level spatial effects
+6	E	TME evidence heatmap	REDRAW_RETAIN	Figure 6D	Compact replicated-null boundary retained
+6	F	LIANA recurrent interactions	MOVE_TO_SUPPLEMENT	Figure S16	Expression-based communication hypotheses are exploratory and unvalidated
+7	A	CAL-78 dependencies	REDRAW_REASSIGN	Figure 6E	Limited single-cell-line support retained as translational context
+7	B	Cross-platform drug sensitivity	REDRAW_MERGE	Figure 6F	Collapse to a count-based translational evidence ceiling
+7	C	Bidirectional signature reversal	REDRAW_MERGE	Figure 6F	Collapse to a count-based translational evidence ceiling; remove NE glyphs
+7	D	cis-MR forest	REDRAW_MERGE	Figure 6F	Collapse corrected-null result without implying causal support
+7	E	MR-colocalization matrix	REDRAW_MERGE	Figure 6F	Collapse to evaluable/pass counts; remove hollow/missing symbol burden

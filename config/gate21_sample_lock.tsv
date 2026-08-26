@@ -1,0 +1,30 @@
+sample_id	patient_label	tissue	grade_label	grade_numeric	idh_status	primary_ordinal	context_role
+GSM9123687	Patient 2	Chondrosarcoma	G2	2	IDH1 R132L	TRUE	primary
+GSM9123688	Patient 3	Chondrosarcoma	G2	2	WT	TRUE	primary
+GSM9123689	Patient 4	Chondrosarcoma	G1	1	IDH1 R132C	TRUE	primary
+GSM9123690	Patient 5	Chondrosarcoma	G1	1	WT	TRUE	primary
+GSM9123691	Patient 6	Chondrosarcoma	G2	2	WT	TRUE	primary
+GSM9123692	Patient 7	Chondrosarcoma	G2	2	IDH1 R132L	TRUE	primary
+GSM9123693	Patient 8	Chondrosarcoma	G1	1	IDH1 R132C	TRUE	primary
+GSM9123694	Patient 10	Chondrosarcoma	G2	2	WT	TRUE	primary
+GSM9123695	Patient 11	Enchondroma	Enchondroma	NA	NA	FALSE	context_enchondroma
+GSM9123696	Patient 12	Chondrosarcoma	G2	2	IDH1 R132C	TRUE	primary
+GSM9123697	Patient 13	Chondrosarcoma	DDCS	NA	IDH1 R132L	FALSE	context_ddcs
+GSM9123698	Patient 14	Chondrosarcoma	G2	2	IDH1 R132C	TRUE	primary
+GSM9123699	Patient 15	Chondrosarcoma	G2	2	WT	TRUE	primary
+GSM9123700	Patient 16	Enchondroma	Enchondroma	NA	NA	FALSE	context_enchondroma
+GSM9123701	Patient 17	Chondrosarcoma	G1	1	WT	TRUE	primary
+GSM9123702	Patient 19	Chondrosarcoma	G2	2	IDH1 R132C	TRUE	primary
+GSM9123703	Patient 21	Chondrosarcoma	G2	2	WT	TRUE	primary
+GSM9123704	Patient 22	Chondrosarcoma	G2	2	IDH2 R172M	TRUE	primary
+GSM9123705	Patient 24	Chondrosarcoma	G2	2	WT	TRUE	primary
+GSM9123706	Patient 25	Chondrosarcoma	G1	1	IDH1 R132C	TRUE	primary
+GSM9123707	Patient 26	Chondrosarcoma	G3	3	IDH1 R132S	TRUE	primary
+GSM9123708	Patient 27	Chondrosarcoma	DDCS	NA	IDH2 R172S	FALSE	context_ddcs
+GSM9123709	Patient 28	Chondrosarcoma	G3	3	WT	TRUE	primary
+GSM9123710	Patient 30	Enchondroma	Enchondroma	NA	NA	FALSE	context_enchondroma
+GSM9123711	Patient 32	Enchondroma	Enchondroma	NA	NA	FALSE	context_enchondroma
+GSM9123712	Patient 35	Chondrosarcoma	G1	1	IDH1 R132C	TRUE	primary
+GSM9123713	Patient 37	Chondrosarcoma	G2	2	IDH1 R132C	TRUE	primary
+GSM9123714	Patient 38	Chondrosarcoma	G2	2	IDH1 R132C	TRUE	primary
+GSM9123715	Patient 40	Chondrosarcoma	DDCS	NA	IDH2 R172S	FALSE	context_ddcs

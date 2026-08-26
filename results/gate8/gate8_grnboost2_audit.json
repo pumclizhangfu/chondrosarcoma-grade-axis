@@ -1,0 +1,58 @@
+{
+  "analysis": "Gate 8 patient-aware target-centred GRNBoost2",
+  "input_sha256": "2a3ab7b07a619d2f6310c3735c6554c3ed5738076e8c08fed69d064d431fd30f",
+  "prior_sha256": "05bce7e06a317d5405e92256c4685d1ffca2ed0c83af383af779be155c12e20e",
+  "python": "3.12.13",
+  "arboreto": "0.1.6 package metadata",
+  "dask": "2026.7.1",
+  "sklearn": "1.9.0",
+  "regressor_type": "GBM",
+  "regressor_kwargs": {
+    "learning_rate": 0.01,
+    "n_estimators": 5000,
+    "max_features": 0.1,
+    "subsample": 0.9
+  },
+  "early_stop_window_length": 25,
+  "pooled_sample_seed": 20260820,
+  "pooled_sample_n_by_patient": {
+    "High_L31": 1000,
+    "High_L44": 1000,
+    "Low_L07": 644,
+    "Low_L28": 1000,
+    "Low_L81": 980,
+    "Med_L63": 1000
+  },
+  "pooled_total_cell_n": 5624,
+  "pooled_network_seeds": [
+    20260820,
+    20260821,
+    20260822,
+    20260823,
+    20260824,
+    20260825,
+    20260826,
+    20260827,
+    20260828,
+    20260829
+  ],
+  "patient_network_seeds": [
+    20260830,
+    20260831,
+    20260832,
+    20260833,
+    20260834
+  ],
+  "top_k": 5,
+  "expected_fit_n": 480,
+  "failed_fit_n": 15,
+  "candidate_gate_pass_n": 2,
+  "candidate_gate_pass_tfs": [
+    "FOXM1",
+    "MYC"
+  ],
+  "virtualko_candidates": [
+    "FOXM1",
+    "MYC"
+  ]
+}

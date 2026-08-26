@@ -1,0 +1,11 @@
+{
+  "release": "wave61",
+  "figure6_source": "wave60_v1",
+  "checks": 32,
+  "passed": 32,
+  "failed": 0,
+  "all_pass": true,
+  "statistics_refit": false,
+  "wave52_preserved": true,
+  "failed_checks": []
+}

@@ -1,0 +1,4 @@
+candidate_id	display_name	locked_synonyms	inchi_key	pubchem_cid	known_chembl_id	gate12_basis
+YM155	Sepantronium bromide	Sepantronium bromide;sepantronium;YM-155;YM155	OTSOOHRUMBRSHZ-UHFFFAOYSA-N	10126189	CHEMBL2110734	GDSC1 and GDSC2 recurrent top-decile sensitivity
+FORETINIB	Foretinib	Foretinib;foretinib;GSK1363089;GSK-1363089;XL880;XL-880	CXQHYVUVSFXTMY-UHFFFAOYSA-N	42642645	CHEMBL1230609	GDSC1 and GDSC2 recurrent top-decile sensitivity
+SANGIVAMYCIN	Sangivamycin	Sangivamycin;sangivamycin;7-Deazaadenosine-7-carboxamide;NSC-65346	OBZJZDHRXBKKTJ-JTFADIMSSA-N	14978	CHEMBL101892	PRISM top-decile in both SW1353 and CAL-78

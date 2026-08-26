@@ -1,0 +1,12 @@
+{
+  "status": "CONDITIONAL_PASS_EXTERNAL_IDENTIFIERS_AND_AUTHOR_METADATA",
+  "checks_total": 22,
+  "scientific_p0_failures": [],
+  "external_or_author_actions": [
+    "P0-19",
+    "P0-20",
+    "P0-22"
+  ],
+  "conditional_dataset_paths_released": true,
+  "full_pipeline_bootstrap_run": false
+}

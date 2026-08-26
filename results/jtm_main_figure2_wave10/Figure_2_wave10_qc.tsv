@@ -1,0 +1,16 @@
+check	pass	observed
+A_all_113_workflows	True	113
+A_four_repeat_blocks_plus_merged_auc	True	5
+A_workflow_label_to_heatmap_gap_at_least_1.2mm	True	1.4792461102803511
+B_all_30_frozen_genes	True	30
+B_relative_contribution_sums_100	True	100.0
+C_three_prespecified_ROC_curves	True	3
+D_all_200_complete_permutations	True	200
+E_six_sensitivity_rows	True	6
+E_three_prespecified_analyses	True	3
+all_panel_tags_A_to_E	True	ABCDE
+A_all_four_repeat_block_labels_visible	True	R01-R05;R06-R10;R11-R15;R16-R20
+composite_width_170mm	True	170.00000237358938
+composite_height_225mm	True	225.00000440809458
+non_panel_A_minimum_declared_text_at_least_6pt	True	6.0
+all_18_outputs_exist	True	18

@@ -1,0 +1,12 @@
+sample_id	grade	central_conventional_field	article_level_histology	strict_conventional_central_grade_label	eligibility_reason
+S10-479	3	central	conventional	PASS_LABEL_ONLY	central explicitly labelled and grade present; signature coverage gate still fails
+S14-11208	3	central	conventional	PASS_LABEL_ONLY	central explicitly labelled and grade present; signature coverage gate still fails
+S15-16380	2	central	conventional	PASS_LABEL_ONLY	central explicitly labelled and grade present; signature coverage gate still fails
+S14-9996	3	central	conventional	PASS_LABEL_ONLY	central explicitly labelled and grade present; signature coverage gate still fails
+S17-4703	2	conventional	conventional	FAIL_ORIGIN_UNRESOLVED	field does not explicitly verify central origin
+NMS22-28934	3	conventional	conventional	FAIL_ORIGIN_UNRESOLVED	field does not explicitly verify central origin
+S08-25548	NA	conventional	conventional	FAIL_GRADE_AND_ORIGIN	grade missing and central origin unresolved
+NMS22-13453	2	NA	conventional	FAIL_ORIGIN_MISSING	central origin missing
+NMS23-471	2	conventional	conventional	FAIL_ORIGIN_UNRESOLVED	field does not explicitly verify central origin
+NMS23-1947	3	conventional	conventional	FAIL_ORIGIN_UNRESOLVED	field does not explicitly verify central origin
+S18-6943	2	conventional	conventional	FAIL_ORIGIN_UNRESOLVED	field does not explicitly verify central origin

@@ -1,0 +1,12 @@
+{
+  "release": "wave62",
+  "supplementary_figures": 23,
+  "registered_panels": 124,
+  "review_pdf_pages": 58,
+  "s23_min_text_pt": 4.373669624328613,
+  "release_pdf_sha256": "eb7cd73a0dc9e62ef6c32905e2d252af4a5cdd125957c31d32ff20b8f1d3c090",
+  "source_lock_sha256": "f04135ea9c25edf1cc626dac579f06c0b826770116aa1b6fa189ccfc5d12bfcb",
+  "checks_passed": 12,
+  "checks_total": 12,
+  "all_checks_pass": true
+}

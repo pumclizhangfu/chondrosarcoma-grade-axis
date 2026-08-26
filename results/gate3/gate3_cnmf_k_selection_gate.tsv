@@ -1,0 +1,6 @@
+check	observed	expected	status
+candidate K grid complete	[4, 5, 6, 7, 8, 9, 10, 11, 12]	[4, 5, 6, 7, 8, 9, 10, 11, 12]	PASS
+all statistics finite	True	True	PASS
+selected K meets stability floor	True	True	PASS
+selected K equals unconstrained elbow when elbow eligible	7	7	PASS
+grade labels used	False	False	PASS

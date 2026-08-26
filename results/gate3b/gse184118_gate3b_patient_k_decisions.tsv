@@ -1,0 +1,7 @@
+patient_model_id	patient_id	analysis_name	selected_k	unconstrained_elbow_k	selected_k_silhouette	selected_k_prediction_error	stability_floor	used_no_eligible_k_fallback	decision_rule	boundary_extension_required	boundary_extension_k	grade_labels_used
+P01	High_L31	GSE184118_gate3b_P01	5	5	0.9978675032559725	5501911.988978293	0.8	False	closest stability-eligible K to deterministic log-error elbow; smaller-K tie break	False		False
+P02	High_L44	GSE184118_gate3b_P02	6	6	0.9974666618264312	3717444.3478929913	0.8	False	closest stability-eligible K to deterministic log-error elbow; smaller-K tie break	False		False
+P03	Low_L07	GSE184118_gate3b_P03	5	5	0.9944498412737706	1514380.0866884894	0.8	False	closest stability-eligible K to deterministic log-error elbow; smaller-K tie break	False		False
+P04	Low_L28	GSE184118_gate3b_P04	5	5	0.9988702461443258	8675942.56715501	0.8	False	closest stability-eligible K to deterministic log-error elbow; smaller-K tie break	False		False
+P05	Low_L81	GSE184118_gate3b_P05	5	5	0.8506266748584013	1867191.0326115352	0.8	False	closest stability-eligible K to deterministic log-error elbow; smaller-K tie break	False		False
+P06	Med_L63	GSE184118_gate3b_P06	4	4	0.9989256902826033	2889947.309884366	0.8	False	closest stability-eligible K to deterministic log-error elbow; smaller-K tie break	False		False

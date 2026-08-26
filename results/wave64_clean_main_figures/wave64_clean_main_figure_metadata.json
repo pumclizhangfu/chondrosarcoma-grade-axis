@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "review_copy": "figures/jtm_main_figures_wave64_clean_candidate/JTM_Main_Figures_1_to_6_wave64_clean_v2_review_copy.pdf",
+  "review_copy_sha256": "48478d851445ccb08c844176f6f8ae994b7f1df7180c294ee2a3f8e59e59e83a",
+  "figures_1_to_3_byte_identical": true,
+  "figures_4_to_6_statistics_refit": false,
+  "figures_4_to_6_palette_changed": false,
+  "figures_4_to_6_panel_grammar_changed": false,
+  "audit_strips_removed": true,
+  "prototype_lock": "config/wave64_clean_figure_annotation_lock.tsv"
+}

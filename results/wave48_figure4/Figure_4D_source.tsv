@@ -1,0 +1,9 @@
+evidence	label	before	after	attenuation_pct	effect_unit
+Bulk	E-MTAB-7264 · Original	1.25795482972489	0.435383706529352	65.3895596056841	standardized beta
+Bulk	E-MTAB-7264 · No Core12 overlap	1.25795482972489	0.455189358320397	63.8151269374319	standardized beta
+Bulk	E-MTAB-7264 · No model30 overlap	1.25795482972489	0.46523402022972	63.016635475578695	standardized beta
+Bulk	GSE299759 · Original	0.740585726656873	0.245863247094767	66.8015142278484	standardized beta
+Bulk	GSE299759 · No Core12 overlap	0.740585726656873	0.257829073650446	65.1857895217168	standardized beta
+Bulk	GSE299759 · No model30 overlap	0.740585726656873	0.255187467560106	65.5424809883841	standardized beta
+scRNA	model30	1.414580562	0.1775522119	87.44841991999999	patient-level score difference
+scRNA	Core12 · post-external	1.812747014	0.06988598423	96.14474697	patient-level score difference

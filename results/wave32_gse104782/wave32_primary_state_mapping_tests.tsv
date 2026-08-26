@@ -1,0 +1,3 @@
+score	n_evaluable_patients	mean_patient_delta	median_patient_delta	minimum_patient_delta	maximum_patient_delta	n_positive_patient_deltas	exact_one_sided_signflip_p	bh_q_two_targets	midrank_null_percentile	above_null_95th_percentile
+core12_score	8	-0.03559681556591879	-0.024349977228501657	-0.18064196805968016	0.08291083735127953	3	0.8671875	0.8671875	0.078	False
+p7_top30_score	8	-0.020231006869894895	-0.010266396957491222	-0.13773614339537826	0.06742877252751804	3	0.81640625	0.8671875	0.027	False

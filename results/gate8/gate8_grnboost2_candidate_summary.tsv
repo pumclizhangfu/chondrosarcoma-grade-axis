@@ -1,0 +1,14 @@
+TF	prior_rank	pooled_stable_target_n	median_normalized_importance	patient_recurrence_n	union_patient_stable_targets	union_core_target_n	candidate_gate_pass	candidate_final_rank
+FOXM1	2	12	0.6691267355536651	5	12	12	True	1.0
+MYC	6	7	0.04232317092460525	3	9	11	True	2.0
+YY1	7	2	0.060656524462976154	5	11	12	False	
+NFYB	4	1	0.03701729287422898	5	10	11	False	
+CHD1	5	0	0.0	5	6	10	False	
+NFE2L2	12	0	0.0	4	9	11	False	
+STAT3	14	0	0.0	4	8	11	False	
+E2F4	1	0	0.0	4	3	7	False	
+CREB1	8	0	0.0	3	6	8	False	
+AR	10	3	0.06810782816873528	2	4	8	False	
+NFYA	3	0	0.0	2	3	5	False	
+SOX2	9	0	0.0	1	7	8	False	
+SPI1	13	0	0.0	0	1	2	False	

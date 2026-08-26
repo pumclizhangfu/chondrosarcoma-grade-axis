@@ -1,0 +1,16 @@
+figure	panel	source_pdf	slot_x_mm	slot_y_mm	slot_width_mm	slot_height_mm	fitted_width_mm	fitted_height_mm
+3	A	figures/jtm_main_figure3_wave42/panels/Figure_3A_external_probability_Guler_Xu_deepbrick.pdf	5	4	76	62	76.00000000000001	61.99999886674493
+3	B	figures/jtm_main_figure3_wave42/panels/Figure_3B_external_ROC_Bock2024_Fig2_target.pdf	86	4	79	62	76.00000138915141	61.99999999999999
+3	C	figures/jtm_supplement_wave64_chrome_candidate/panels/Figure_3C_model30_CHROME_scatter_main_candidate.pdf	5	70	76	55	76.00000000000001	52.00000113325507
+3	D	figures/jtm_main_figure3_wave42/panels/Figure_3D_rank_score_ROC_Xu2026_target.pdf	86	70	79	55	79.0	49.894734486127625
+3	E	figures/jtm_main_figures_wave65_positive_core_candidate/panels/Figure_3E_CHROME_patient_tracks_Cardoso2026.pdf	5	130	160	90	160.0	82.00000174946257
+5	A	figures/jtm_main_figure5_wave51/panels/Figure_5A_FOXM1_patient_violins_Barkley_Nicolle.pdf	5	4	75	58	75.0	55.01522658064442
+5	B	figures/jtm_main_figure5_wave50/panels/Figure_5B_pathway_bubble_Xu2026_vik.pdf	85	4	80	58	64.88119087076647	58.0
+5	C	figures/jtm_main_figure5_wave51/panels/Figure_5C_TF_core_circular_network_Xu2026.pdf	5	65	53	55	51.141806274236004	54.99999999999999
+5	D	figures/gate23/publication_v10/G23_F03_WGCNA_preservation_dotmatrix_v10.pdf	62	65	103	55	98.33333333333334	54.99999999999999
+5	E	figures/jtm_main_figure5_wave51/panels/Figure_5E_Kim2020_exact_BroadGSEA_facsimile.pdf	5	124	160	96	160.0	65.83095786005465
+6	A	figures/jtm_main_figures_wave65_positive_core_candidate/panels/Figure_6A_Core12_KM_Nicolle_landscape.pdf	5	4	76	58	75.99999888628382	58.0
+6	B	figures/gate15/G15_F02C_separate_univariable_cox_forest.pdf	86	4	79	58	79.0	48.47173657380321
+6	C	figures/jtm_main_figures_wave65_positive_core_candidate/panels/Figure_6C_LIANA_landscape_protocol_Fig4.pdf	5	65	160	74	160.0	71.99999838511148
+6	D	figures/jtm_main_figure6_wave53/panels/Figure_6E_CAL78_dependency_probability_Bailey2023_grammar.pdf	5	143	77	45	77.0	44.36188088706307
+6	E	figures/jtm_main_figures_wave65_positive_core_candidate/panels/Figure_6E_CAL78_core12_ranked_bar_Xu2026.pdf	88	143	77	77	77.00000000000001	77.00000000000001

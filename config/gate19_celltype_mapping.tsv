@@ -1,0 +1,22 @@
+consensus_population	method	native_population	mapping_scope
+B cells	MCPcounter	B lineage	locked broad-cell mapping
+B cells	xCell	B-cells	locked broad-cell mapping
+B cells	EPIC	Bcells	locked broad-cell mapping
+CD8 T cells	MCPcounter	CD8 T cells	locked broad-cell mapping
+CD8 T cells	xCell	CD8+ T-cells	locked broad-cell mapping
+CD8 T cells	EPIC	CD8_Tcells	locked broad-cell mapping
+T-cell compartment	MCPcounter	T cells	broad T-cell proxy
+T-cell compartment	xCell	CD4+ T-cells	broad T-cell proxy
+T-cell compartment	EPIC	CD4_Tcells	broad T-cell proxy
+NK cells	MCPcounter	NK cells	locked broad-cell mapping
+NK cells	xCell	NK cells	locked broad-cell mapping
+NK cells	EPIC	NKcells	locked broad-cell mapping
+Monocyte/macrophage	MCPcounter	Monocytic lineage	locked broad-cell mapping
+Monocyte/macrophage	xCell	Macrophages	locked broad-cell mapping
+Monocyte/macrophage	EPIC	Macrophages	locked broad-cell mapping
+Endothelial	MCPcounter	Endothelial cells	locked broad-cell mapping
+Endothelial	xCell	Endothelial cells	locked broad-cell mapping
+Endothelial	EPIC	Endothelial	locked broad-cell mapping
+Fibroblast	MCPcounter	Fibroblasts	locked broad-cell mapping
+Fibroblast	xCell	Fibroblasts	locked broad-cell mapping
+Fibroblast	EPIC	CAFs	locked broad-cell mapping

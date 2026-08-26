@@ -1,0 +1,6 @@
+check	observed	expected	status
+raw count columns	True	True	PASS
+raw count sample number	6	6	PASS
+features greater than 1000	True	True	PASS
+negative count values	0	0	PASS
+non-integer count values	0	0	PASS

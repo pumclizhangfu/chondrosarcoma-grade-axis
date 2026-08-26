@@ -1,0 +1,15 @@
+comparison	metric	value
+GSE280135	repository_samples	69
+GSE280135	ACT_or_G1	20
+GSE280135	G2	30
+GSE280135	G3	19
+GSE280135_vs_GSE299759	exact_normalized_patient_overlap	47
+GSE280135_vs_GSE299759	strict_G2_G3_overlap	44
+GSE280135_vs_GSE320217	exact_basename_overlap	68
+GSE280135_vs_EMTAB	exact_identifier_overlap	0
+GSE320217	repository_samples	169
+GSE320217	G2_G3_chondrosarcoma_total	84
+GSE320217	non_CHROME_G2	13
+GSE320217	non_CHROME_G3	23
+GSE320217	non_CHROME_non_SWE_G2	6
+GSE320217	non_CHROME_non_SWE_G3	7

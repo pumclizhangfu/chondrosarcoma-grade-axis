@@ -1,0 +1,37 @@
+check	observed	expected	status
+bulk_mapped_rows	2163	2163	PASS
+bulk_cohort_sample_counts	[47, 56]	[47, 56]	PASS
+bulk_three_methods	['EPIC', 'MCPcounter', 'xCell']	['EPIC', 'MCPcounter', 'xCell']	PASS
+bulk_seven_populations	7	7	PASS
+bulk_association_tests	84	84	PASS
+bulk_all_models_evaluable	84	84	PASS
+bulk_BH_replay_max_error	1.4432899320127035e-15	<=1e-12	PASS
+bulk_consensus_exact_replay	True	True	PASS
+bulk_grade_directional_consensus	6	6	PASS
+bulk_core12_directional_consensus	5	5	PASS
+EPIC_platform_limitation_locked	True	True	PASS
+MCPcounter_version	1.2.0	1.2.0	PASS
+xCell_version	1.1.0	1.1.0	PASS
+EPIC_version	1.1.0	1.1.0	PASS
+bulk_exact_commits	3	3	PASS
+singlecell_six_strict_patients	6	6	PASS
+singlecell_six_patient_runs	6	6	PASS
+singlecell_state_min_cells	215	>=20	PASS
+LIANA_consensus_resource_pairs	4624	4624	PASS
+LIANA_only_locked_pairs	True	True	PASS
+patient_difference_unique_keys	0	0	PASS
+patient_difference_no_pseudoreplicate_pvalue	False	False	PASS
+LIANA_patient_recurrence_exact_replay	True	True	PASS
+LIANA_recurrent_set_exact	True	True	PASS
+LIANA_recurrent_interactions	287	287	PASS
+LIANA_recurrent_min_patients	3	>=3	PASS
+LIANA_version	1.8.1	1.8.1	PASS
+LIANA_permutations	1000	1000	PASS
+strict_patient_list_replay	['High_L31', 'High_L44', 'Low_L07', 'Low_L28', 'Low_L81', 'Med_L63']	['High_L31', 'High_L44', 'Low_L07', 'Low_L28', 'Low_L81', 'Med_L63']	PASS
+singlecell_no_grade_inference	False	False	PASS
+eight_published_figure_files	8	8	PASS
+all_figure_files_nonempty	True	True	PASS
+all_figures_named_published_source	True	True	PASS
+all_figures_use_locked_palette	True	True	PASS
+LIANA_dotplot_top30	30	30	PASS
+all_input_fingerprints_replay	True	True	PASS

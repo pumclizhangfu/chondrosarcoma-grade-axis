@@ -1,0 +1,16 @@
+check	observed	expected	status
+GSE184118 total	11	11	PASS
+GSE184118 strict central	6	6	PASS
+GSE184118 central low/intermediate/high	3/1/2	3/1/2	PASS
+E-MTAB mRNA rows	164	164	PASS
+E-MTAB recorded-grade core	102	102	PASS
+E-MTAB core four-way paired	102	102	PASS
+E-MTAB G2/G3	39/17	39/17	PASS
+GSE299759 total	54	54	PASS
+GSE299759 G2/G3	29/18	29/18	PASS
+GeoMx cases/ROIs/AOIs	4/68/141	4/68/141	PASS
+GeoMx tumor/peritumor AOIs	30/111	30/111	PASS
+GeoMx targets	1965	1965	PASS
+GSE156565 samples	9	9	PASS
+GSE248490 samples	6	6	PASS
+GSE289237 samples	6	6	PASS

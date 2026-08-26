@@ -1,0 +1,211 @@
+program	gene_symbol	overlap_membership	program_label	overlap_count	BH_FDR	gene_rank
+P1	KIF18A	0	Translation-hypoxia/stress	0	1.0	1
+P1	KIF20A	0	Translation-hypoxia/stress	0	1.0	2
+P1	ASPM	0	Translation-hypoxia/stress	0	1.0	3
+P1	NCAPG	0	Translation-hypoxia/stress	0	1.0	4
+P1	KIF15	0	Translation-hypoxia/stress	0	1.0	5
+P1	PARM1	0	Translation-hypoxia/stress	0	1.0	6
+P1	CENPF	0	Translation-hypoxia/stress	0	1.0	7
+P1	SKA3	0	Translation-hypoxia/stress	0	1.0	8
+P1	SHCBP1	0	Translation-hypoxia/stress	0	1.0	9
+P1	ZNF229	0	Translation-hypoxia/stress	0	1.0	10
+P1	PLK1	0	Translation-hypoxia/stress	0	1.0	11
+P1	DLGAP5	0	Translation-hypoxia/stress	0	1.0	12
+P1	KIF11	0	Translation-hypoxia/stress	0	1.0	13
+P1	CENPI	0	Translation-hypoxia/stress	0	1.0	14
+P1	NCAPH	0	Translation-hypoxia/stress	0	1.0	15
+P1	DEPDC1	0	Translation-hypoxia/stress	0	1.0	16
+P1	ANLN	0	Translation-hypoxia/stress	0	1.0	17
+P1	CCNA2	0	Translation-hypoxia/stress	0	1.0	18
+P1	ARHGAP11A	0	Translation-hypoxia/stress	0	1.0	19
+P1	TOP2A	0	Translation-hypoxia/stress	0	1.0	20
+P1	CD55	0	Translation-hypoxia/stress	0	1.0	21
+P1	CENPE	0	Translation-hypoxia/stress	0	1.0	22
+P1	CKAP2L	0	Translation-hypoxia/stress	0	1.0	23
+P1	SGO1	0	Translation-hypoxia/stress	0	1.0	24
+P1	KNL1	0	Translation-hypoxia/stress	0	1.0	25
+P1	CDCA8	0	Translation-hypoxia/stress	0	1.0	26
+P1	TK1	0	Translation-hypoxia/stress	0	1.0	27
+P1	TICRR	0	Translation-hypoxia/stress	0	1.0	28
+P1	NUSAP1	0	Translation-hypoxia/stress	0	1.0	29
+P1	FABP4	0	Translation-hypoxia/stress	0	1.0	30
+P2	KIF18A	0	PRRX1-VCAN mesenchymal	0	1.0	1
+P2	KIF20A	0	PRRX1-VCAN mesenchymal	0	1.0	2
+P2	ASPM	0	PRRX1-VCAN mesenchymal	0	1.0	3
+P2	NCAPG	0	PRRX1-VCAN mesenchymal	0	1.0	4
+P2	KIF15	0	PRRX1-VCAN mesenchymal	0	1.0	5
+P2	PARM1	0	PRRX1-VCAN mesenchymal	0	1.0	6
+P2	CENPF	0	PRRX1-VCAN mesenchymal	0	1.0	7
+P2	SKA3	0	PRRX1-VCAN mesenchymal	0	1.0	8
+P2	SHCBP1	0	PRRX1-VCAN mesenchymal	0	1.0	9
+P2	ZNF229	0	PRRX1-VCAN mesenchymal	0	1.0	10
+P2	PLK1	0	PRRX1-VCAN mesenchymal	0	1.0	11
+P2	DLGAP5	0	PRRX1-VCAN mesenchymal	0	1.0	12
+P2	KIF11	0	PRRX1-VCAN mesenchymal	0	1.0	13
+P2	CENPI	0	PRRX1-VCAN mesenchymal	0	1.0	14
+P2	NCAPH	0	PRRX1-VCAN mesenchymal	0	1.0	15
+P2	DEPDC1	0	PRRX1-VCAN mesenchymal	0	1.0	16
+P2	ANLN	0	PRRX1-VCAN mesenchymal	0	1.0	17
+P2	CCNA2	0	PRRX1-VCAN mesenchymal	0	1.0	18
+P2	ARHGAP11A	0	PRRX1-VCAN mesenchymal	0	1.0	19
+P2	TOP2A	0	PRRX1-VCAN mesenchymal	0	1.0	20
+P2	CD55	0	PRRX1-VCAN mesenchymal	0	1.0	21
+P2	CENPE	0	PRRX1-VCAN mesenchymal	0	1.0	22
+P2	CKAP2L	0	PRRX1-VCAN mesenchymal	0	1.0	23
+P2	SGO1	0	PRRX1-VCAN mesenchymal	0	1.0	24
+P2	KNL1	0	PRRX1-VCAN mesenchymal	0	1.0	25
+P2	CDCA8	0	PRRX1-VCAN mesenchymal	0	1.0	26
+P2	TK1	0	PRRX1-VCAN mesenchymal	0	1.0	27
+P2	TICRR	0	PRRX1-VCAN mesenchymal	0	1.0	28
+P2	NUSAP1	0	PRRX1-VCAN mesenchymal	0	1.0	29
+P2	FABP4	0	PRRX1-VCAN mesenchymal	0	1.0	30
+P3	KIF18A	0	Ribosomal-collagen remodeling	0	1.0	1
+P3	KIF20A	0	Ribosomal-collagen remodeling	0	1.0	2
+P3	ASPM	0	Ribosomal-collagen remodeling	0	1.0	3
+P3	NCAPG	0	Ribosomal-collagen remodeling	0	1.0	4
+P3	KIF15	0	Ribosomal-collagen remodeling	0	1.0	5
+P3	PARM1	0	Ribosomal-collagen remodeling	0	1.0	6
+P3	CENPF	0	Ribosomal-collagen remodeling	0	1.0	7
+P3	SKA3	0	Ribosomal-collagen remodeling	0	1.0	8
+P3	SHCBP1	0	Ribosomal-collagen remodeling	0	1.0	9
+P3	ZNF229	0	Ribosomal-collagen remodeling	0	1.0	10
+P3	PLK1	0	Ribosomal-collagen remodeling	0	1.0	11
+P3	DLGAP5	0	Ribosomal-collagen remodeling	0	1.0	12
+P3	KIF11	0	Ribosomal-collagen remodeling	0	1.0	13
+P3	CENPI	0	Ribosomal-collagen remodeling	0	1.0	14
+P3	NCAPH	0	Ribosomal-collagen remodeling	0	1.0	15
+P3	DEPDC1	0	Ribosomal-collagen remodeling	0	1.0	16
+P3	ANLN	0	Ribosomal-collagen remodeling	0	1.0	17
+P3	CCNA2	0	Ribosomal-collagen remodeling	0	1.0	18
+P3	ARHGAP11A	0	Ribosomal-collagen remodeling	0	1.0	19
+P3	TOP2A	0	Ribosomal-collagen remodeling	0	1.0	20
+P3	CD55	0	Ribosomal-collagen remodeling	0	1.0	21
+P3	CENPE	0	Ribosomal-collagen remodeling	0	1.0	22
+P3	CKAP2L	0	Ribosomal-collagen remodeling	0	1.0	23
+P3	SGO1	0	Ribosomal-collagen remodeling	0	1.0	24
+P3	KNL1	0	Ribosomal-collagen remodeling	0	1.0	25
+P3	CDCA8	0	Ribosomal-collagen remodeling	0	1.0	26
+P3	TK1	0	Ribosomal-collagen remodeling	0	1.0	27
+P3	TICRR	0	Ribosomal-collagen remodeling	0	1.0	28
+P3	NUSAP1	0	Ribosomal-collagen remodeling	0	1.0	29
+P3	FABP4	0	Ribosomal-collagen remodeling	0	1.0	30
+P4	KIF18A	0	FRZB-CYTL1 stromal differentiation	0	1.0	1
+P4	KIF20A	0	FRZB-CYTL1 stromal differentiation	0	1.0	2
+P4	ASPM	0	FRZB-CYTL1 stromal differentiation	0	1.0	3
+P4	NCAPG	0	FRZB-CYTL1 stromal differentiation	0	1.0	4
+P4	KIF15	0	FRZB-CYTL1 stromal differentiation	0	1.0	5
+P4	PARM1	0	FRZB-CYTL1 stromal differentiation	0	1.0	6
+P4	CENPF	0	FRZB-CYTL1 stromal differentiation	0	1.0	7
+P4	SKA3	0	FRZB-CYTL1 stromal differentiation	0	1.0	8
+P4	SHCBP1	0	FRZB-CYTL1 stromal differentiation	0	1.0	9
+P4	ZNF229	0	FRZB-CYTL1 stromal differentiation	0	1.0	10
+P4	PLK1	0	FRZB-CYTL1 stromal differentiation	0	1.0	11
+P4	DLGAP5	0	FRZB-CYTL1 stromal differentiation	0	1.0	12
+P4	KIF11	0	FRZB-CYTL1 stromal differentiation	0	1.0	13
+P4	CENPI	0	FRZB-CYTL1 stromal differentiation	0	1.0	14
+P4	NCAPH	0	FRZB-CYTL1 stromal differentiation	0	1.0	15
+P4	DEPDC1	0	FRZB-CYTL1 stromal differentiation	0	1.0	16
+P4	ANLN	0	FRZB-CYTL1 stromal differentiation	0	1.0	17
+P4	CCNA2	0	FRZB-CYTL1 stromal differentiation	0	1.0	18
+P4	ARHGAP11A	0	FRZB-CYTL1 stromal differentiation	0	1.0	19
+P4	TOP2A	0	FRZB-CYTL1 stromal differentiation	0	1.0	20
+P4	CD55	0	FRZB-CYTL1 stromal differentiation	0	1.0	21
+P4	CENPE	0	FRZB-CYTL1 stromal differentiation	0	1.0	22
+P4	CKAP2L	0	FRZB-CYTL1 stromal differentiation	0	1.0	23
+P4	SGO1	0	FRZB-CYTL1 stromal differentiation	0	1.0	24
+P4	KNL1	0	FRZB-CYTL1 stromal differentiation	0	1.0	25
+P4	CDCA8	0	FRZB-CYTL1 stromal differentiation	0	1.0	26
+P4	TK1	0	FRZB-CYTL1 stromal differentiation	0	1.0	27
+P4	TICRR	0	FRZB-CYTL1 stromal differentiation	0	1.0	28
+P4	NUSAP1	0	FRZB-CYTL1 stromal differentiation	0	1.0	29
+P4	FABP4	0	FRZB-CYTL1 stromal differentiation	0	1.0	30
+P5	KIF18A	0	ACAN-MATN cartilage matrix	0	1.0	1
+P5	KIF20A	0	ACAN-MATN cartilage matrix	0	1.0	2
+P5	ASPM	0	ACAN-MATN cartilage matrix	0	1.0	3
+P5	NCAPG	0	ACAN-MATN cartilage matrix	0	1.0	4
+P5	KIF15	0	ACAN-MATN cartilage matrix	0	1.0	5
+P5	PARM1	0	ACAN-MATN cartilage matrix	0	1.0	6
+P5	CENPF	0	ACAN-MATN cartilage matrix	0	1.0	7
+P5	SKA3	0	ACAN-MATN cartilage matrix	0	1.0	8
+P5	SHCBP1	0	ACAN-MATN cartilage matrix	0	1.0	9
+P5	ZNF229	0	ACAN-MATN cartilage matrix	0	1.0	10
+P5	PLK1	0	ACAN-MATN cartilage matrix	0	1.0	11
+P5	DLGAP5	0	ACAN-MATN cartilage matrix	0	1.0	12
+P5	KIF11	0	ACAN-MATN cartilage matrix	0	1.0	13
+P5	CENPI	0	ACAN-MATN cartilage matrix	0	1.0	14
+P5	NCAPH	0	ACAN-MATN cartilage matrix	0	1.0	15
+P5	DEPDC1	0	ACAN-MATN cartilage matrix	0	1.0	16
+P5	ANLN	0	ACAN-MATN cartilage matrix	0	1.0	17
+P5	CCNA2	0	ACAN-MATN cartilage matrix	0	1.0	18
+P5	ARHGAP11A	0	ACAN-MATN cartilage matrix	0	1.0	19
+P5	TOP2A	0	ACAN-MATN cartilage matrix	0	1.0	20
+P5	CD55	0	ACAN-MATN cartilage matrix	0	1.0	21
+P5	CENPE	0	ACAN-MATN cartilage matrix	0	1.0	22
+P5	CKAP2L	0	ACAN-MATN cartilage matrix	0	1.0	23
+P5	SGO1	0	ACAN-MATN cartilage matrix	0	1.0	24
+P5	KNL1	0	ACAN-MATN cartilage matrix	0	1.0	25
+P5	CDCA8	0	ACAN-MATN cartilage matrix	0	1.0	26
+P5	TK1	0	ACAN-MATN cartilage matrix	0	1.0	27
+P5	TICRR	0	ACAN-MATN cartilage matrix	0	1.0	28
+P5	NUSAP1	0	ACAN-MATN cartilage matrix	0	1.0	29
+P5	FABP4	0	ACAN-MATN cartilage matrix	0	1.0	30
+P6	KIF18A	0	AP-1/ECM stress response	0	1.0	1
+P6	KIF20A	0	AP-1/ECM stress response	0	1.0	2
+P6	ASPM	0	AP-1/ECM stress response	0	1.0	3
+P6	NCAPG	0	AP-1/ECM stress response	0	1.0	4
+P6	KIF15	0	AP-1/ECM stress response	0	1.0	5
+P6	PARM1	0	AP-1/ECM stress response	0	1.0	6
+P6	CENPF	0	AP-1/ECM stress response	0	1.0	7
+P6	SKA3	0	AP-1/ECM stress response	0	1.0	8
+P6	SHCBP1	0	AP-1/ECM stress response	0	1.0	9
+P6	ZNF229	0	AP-1/ECM stress response	0	1.0	10
+P6	PLK1	0	AP-1/ECM stress response	0	1.0	11
+P6	DLGAP5	0	AP-1/ECM stress response	0	1.0	12
+P6	KIF11	0	AP-1/ECM stress response	0	1.0	13
+P6	CENPI	0	AP-1/ECM stress response	0	1.0	14
+P6	NCAPH	0	AP-1/ECM stress response	0	1.0	15
+P6	DEPDC1	0	AP-1/ECM stress response	0	1.0	16
+P6	ANLN	0	AP-1/ECM stress response	0	1.0	17
+P6	CCNA2	0	AP-1/ECM stress response	0	1.0	18
+P6	ARHGAP11A	0	AP-1/ECM stress response	0	1.0	19
+P6	TOP2A	0	AP-1/ECM stress response	0	1.0	20
+P6	CD55	0	AP-1/ECM stress response	0	1.0	21
+P6	CENPE	0	AP-1/ECM stress response	0	1.0	22
+P6	CKAP2L	0	AP-1/ECM stress response	0	1.0	23
+P6	SGO1	0	AP-1/ECM stress response	0	1.0	24
+P6	KNL1	0	AP-1/ECM stress response	0	1.0	25
+P6	CDCA8	0	AP-1/ECM stress response	0	1.0	26
+P6	TK1	0	AP-1/ECM stress response	0	1.0	27
+P6	TICRR	0	AP-1/ECM stress response	0	1.0	28
+P6	NUSAP1	0	AP-1/ECM stress response	0	1.0	29
+P6	FABP4	0	AP-1/ECM stress response	0	1.0	30
+P7	KIF18A	0	Cell cycle/proliferation	12	2.712906761341234e-23	1
+P7	KIF20A	1	Cell cycle/proliferation	12	2.712906761341234e-23	2
+P7	ASPM	1	Cell cycle/proliferation	12	2.712906761341234e-23	3
+P7	NCAPG	0	Cell cycle/proliferation	12	2.712906761341234e-23	4
+P7	KIF15	0	Cell cycle/proliferation	12	2.712906761341234e-23	5
+P7	PARM1	0	Cell cycle/proliferation	12	2.712906761341234e-23	6
+P7	CENPF	1	Cell cycle/proliferation	12	2.712906761341234e-23	7
+P7	SKA3	0	Cell cycle/proliferation	12	2.712906761341234e-23	8
+P7	SHCBP1	0	Cell cycle/proliferation	12	2.712906761341234e-23	9
+P7	ZNF229	0	Cell cycle/proliferation	12	2.712906761341234e-23	10
+P7	PLK1	1	Cell cycle/proliferation	12	2.712906761341234e-23	11
+P7	DLGAP5	0	Cell cycle/proliferation	12	2.712906761341234e-23	12
+P7	KIF11	0	Cell cycle/proliferation	12	2.712906761341234e-23	13
+P7	CENPI	0	Cell cycle/proliferation	12	2.712906761341234e-23	14
+P7	NCAPH	0	Cell cycle/proliferation	12	2.712906761341234e-23	15
+P7	DEPDC1	1	Cell cycle/proliferation	12	2.712906761341234e-23	16
+P7	ANLN	0	Cell cycle/proliferation	12	2.712906761341234e-23	17
+P7	CCNA2	1	Cell cycle/proliferation	12	2.712906761341234e-23	18
+P7	ARHGAP11A	0	Cell cycle/proliferation	12	2.712906761341234e-23	19
+P7	TOP2A	1	Cell cycle/proliferation	12	2.712906761341234e-23	20
+P7	CD55	0	Cell cycle/proliferation	12	2.712906761341234e-23	21
+P7	CENPE	1	Cell cycle/proliferation	12	2.712906761341234e-23	22
+P7	CKAP2L	1	Cell cycle/proliferation	12	2.712906761341234e-23	23
+P7	SGO1	1	Cell cycle/proliferation	12	2.712906761341234e-23	24
+P7	KNL1	0	Cell cycle/proliferation	12	2.712906761341234e-23	25
+P7	CDCA8	1	Cell cycle/proliferation	12	2.712906761341234e-23	26
+P7	TK1	0	Cell cycle/proliferation	12	2.712906761341234e-23	27
+P7	TICRR	0	Cell cycle/proliferation	12	2.712906761341234e-23	28
+P7	NUSAP1	1	Cell cycle/proliferation	12	2.712906761341234e-23	29
+P7	FABP4	0	Cell cycle/proliferation	12	2.712906761341234e-23	30

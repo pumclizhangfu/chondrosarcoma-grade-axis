@@ -1,0 +1,2 @@
+figure_id	plot_type	published_source	palette	content	review_boundary
+G16_F04	12-row coefficient forest	Nicolle et al. Nature Communications 2019 Fig.4f	Frozen Gate 16 Nicolle blue/ink/missing-gray roles	All 12 core genes; raw Spearman rho, paired-patient bootstrap 95% CI and frozen family BH q	No omitted null gene; SGO1 shown as NE; no mechanistic convergence claim

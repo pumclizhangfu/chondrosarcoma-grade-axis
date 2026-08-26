@@ -1,0 +1,5 @@
+cohort	analysis_role	metric	estimate	bootstrap_ci_low	bootstrap_ci_high	valid_bootstrap_replicates
+E-MTAB-7264	development_apparent_only	AUROC	0.85972850678733	0.739064856711916	0.96078431372549	2000
+E-MTAB-7264	development_apparent_only	AUPRC	0.806278178209125	0.66249669299106	0.934754289827819	2000
+GSE299759	external_posthoc_single_sample_sensitivity	AUROC	0.683908045977011	0.521072796934866	0.829549808429119	2000
+GSE299759	external_posthoc_single_sample_sensitivity	AUPRC	0.609879790145707	0.461629392631422	0.789624475617834	2000

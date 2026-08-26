@@ -1,0 +1,8 @@
+mode	failure_mode	status	evidence
+1	Implementation bug passing self-review	CLEAR_WITH_DISCLOSED_ENGINE_BOUNDARY	Independent replays cover the established central analyses; Wave69 added an implementation-independent 12/12 CNV replay. The WGCNA permutation engine was not independently reimplemented and remains disclosed.
+2	Hallucinated citation	CLEAR	51/51 references matched fresh authority metadata; 62/62 sentence-level contexts and all hidden DOI links passed; no retraction/correction flag was detected.
+3	Hallucinated experimental or computational result	CLEAR	26/26 claims have present sources and manuscript anchors; 21/21 direct source groups and 78/78 cross-file contracts passed.
+4	Shortcut reliance	CLEAR_WITH_LIMITATIONS	The full 113-workflow registry, nested selection, 200 matched permutations, frozen external evaluation, complete fit failures and all negative upgrade gates remain visible. The restricted CNV reconstruction was not promoted after its P=0.516 result.
+5	Negative result reframed as discovery	CLEAR	Third-cohort discordance, adjusted CHROME non-support, paired DFS failure, 0/7 perturbation endpoints, spatial non-support, drug nonconvergence, genetic failures and nonconfirmatory CNV inference remain explicit.
+6	Methodology fabrication	CLEAR	Methods map to versioned scripts, locks, result tables and reports. Virtual perturbation is labeled in silico; no wet-lab overexpression, docking or molecular dynamics is represented as performed.
+7	Early frame lock or confirmation-only narrative	CLEAR	The positive-core narrative retains contradictory evidence and rejects a universal signature, independent prognostic biomarker, transferable driver, deployable clinical test and actionable target.

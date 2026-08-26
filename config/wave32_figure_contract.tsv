@@ -1,0 +1,5 @@
+panel	result_role	published_prototype	prototype_element	allowed_if	prohibited
+W32_SF_A	author state landscape	Ji et al. Ann Rheum Dis 2019 Figure 2A	t-SNE colored by the seven author chondrocyte states using the paper's categorical grammar	Only if exact author cell coordinates and labels are publicly recoverable	No recomputed embedding presented as author embedding
+W32_SF_B	program localization by state	Swahn et al. Ann Rheum Dis 2023 Figure 3E	cluster-stratified module-score violin grammar	Wave32 full success criterion and donor-resolved source table complete	No cell-level P values or novel palette
+W32_SF_C	donor-resolved localization	Ji et al. Ann Rheum Dis 2019 Figure 4B	compact state-specific boxplot grammar	At least 6 evaluable patients and exact paired values shown	No bar chart or hidden donor values
+W32_SF_D	matched-null calibration	No exact prototype currently locked	None	Never until a primary published exact localization-null prototype is documented	No invented null graphic

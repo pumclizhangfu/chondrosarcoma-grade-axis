@@ -1,0 +1,4 @@
+figure_id	plot_type	published_source	palette	content	review_boundary
+G8_F07B	standard enrichment bubble	Xu et al. 2026 Fig.3C-F	Exact frozen AU2026 enrichment palette	Unchanged pooled/patient virtual-KO enrichment with in-panel IN SILICO label	Do not call validated; broad top-500 support only
+G10_F02B	horizontal ranked bar	Xu et al. 2026 Fig.5B	Exact frozen AU2026 bar palette	Unchanged patient-median directional effects plus random-GRN status	In-panel IN SILICO and NOT PASSED required
+G9_F05	standard enrichment bubble	Xu et al. 2026 Fig.3C-F	Exact frozen AU2026 enrichment palette	All nonredundant accession/signature units; exact duplicate GSE59819/GSE66789 collapsed and labeled	Do not count identical signatures as two independent support units

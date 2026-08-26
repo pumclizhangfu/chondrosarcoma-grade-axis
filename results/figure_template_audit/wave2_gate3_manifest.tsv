@@ -1,0 +1,2 @@
+figure_id	pdf	png	exact_prototype	selected_programs	other_programs	scaling	clustering	top_gene_source_sha256	spectra_source_sha256
+F1C	figures/gate3/published_template_wave2/G3_F21_cNMF_Kotliar2019_Fig3de.pdf	figures/gate3/published_template_wave2/G3_F21_cNMF_Kotliar2019_Fig3de.png	Kotliar et al. 2019 eLife Figure 3d/e	P2;P6;P7	P1;P3;P4;P5	gene-wise z-score across seven programs; clipped to +/-3	none; prespecified order	49cabd11996fe2caf3421202c83451b9abdc50e35c32897ff5c400bcfc1b86f5	2731c3dd5cc8a1498996209c85d80bc94006cd2f2f33fa50403025f15206b811

@@ -1,0 +1,6 @@
+permutation_id	outer_split_id	selected_workflow_id	selected_label	selected_inner_auc	selected_inner_brier	selected_inner_auprc	selected_inner_feature_count	selected_inner_feature_stability	best_parameter_json	outer_final_feature_count	calibration_intercept	calibration_slope	outer_fit_warning_count	higher_ranked_outer_failures	higher_ranked_outer_failure_messages
+P188	P188_F1	ML112	Stepglm (both)+XGBoost	0.6588089330024813	0.1931099439818289	0.5434496182638597	3.0	0.041666666666666664	"{""learning_rate"":0.03,""max_depth"":1,""n_estimators"":100,""subsample"":1.0}"	5	-0.08054790525769522	0.6786528514588207	0	0	
+P188	P188_F2	ML063	glmBoost+Enet (alpha=0.7)	0.5483870967741935	0.21878430552665198	0.3392693836427852	5.5	0.0	"{""C"":0.01}"	10	-0.3482813815093469	0.9737960640676258	0	0	
+P188	P188_F3	ML020	GBM	0.6751152073732719	0.3322498107958362	0.46438274250614403	30.0	0.132987382987383	"{""learning_rate"":0.1,""max_depth"":2,""min_samples_leaf"":2,""n_estimators"":100}"	30	-0.569090788763838	0.06727833714055224	0	0	
+P188	P188_F4	ML076	Stepglm (backward)+Lasso	0.5483870967741935	0.21744300742401781	0.3392693836427852	6.5	0.0	"{""C"":0.001}"	7	-0.36897611224433396	0.8478596908605164	0	0	
+P188	P188_F5	ML017	LDA	0.5841346153846154	0.28116524057460307	0.41020152552761247	30.0	0.08654084118208132	"{""shrinkage"":0.1}"	30	-0.6602503368821406	0.05043094081634134	0	0	

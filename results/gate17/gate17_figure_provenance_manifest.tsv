@@ -1,0 +1,5 @@
+figure_id	file	plot_type	published_source	palette_file	source_table	status
+G17_F01	G17_F01_two_cohort_meta_forest.png	Cochrane forest plot	Cochrane Review Manager standard forest layout	config/gate17_published_palette.tsv	results/gate17/gate17_forest_plot_source.tsv	GENERATED_BY_LOCKED_CONTRACT
+G17_F01	G17_F01_two_cohort_meta_forest.pdf	Cochrane forest plot	Cochrane Review Manager standard forest layout	config/gate17_published_palette.tsv	results/gate17/gate17_forest_plot_source.tsv	GENERATED_BY_LOCKED_CONTRACT
+G17_F02	G17_F02_cohort_feature_effect_heatmap.png	published annotated heatmap	Nicolle et al. Nature Communications 2019 Fig.4b	config/gate17_published_palette.tsv	results/gate17/gate17_effect_heatmap_source.tsv	GENERATED_BY_LOCKED_CONTRACT
+G17_F02	G17_F02_cohort_feature_effect_heatmap.pdf	published annotated heatmap	Nicolle et al. Nature Communications 2019 Fig.4b	config/gate17_published_palette.tsv	results/gate17/gate17_effect_heatmap_source.tsv	GENERATED_BY_LOCKED_CONTRACT

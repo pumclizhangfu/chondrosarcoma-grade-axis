@@ -1,0 +1,20 @@
+{
+  "input": "data/interim/GSE184118/GSE184118_raw_prefilter.h5ad",
+  "random_seed": 20260817,
+  "absolute_gene_floor": 200,
+  "low_quality_mad": 3.0,
+  "upper_outlier_mad": 3.0,
+  "mitochondrial_mad": 3.0,
+  "mitochondrial_floor_percent": 10.0,
+  "mitochondrial_cap_percent": 25.0,
+  "doublet_primary": "scDblFinder per sample; executed separately in R",
+  "doublet_sensitivity": "Scrublet per sample",
+  "versions": {
+    "python": "3.12.13 (main, Aug  7 2026, 02:15:23) [Clang 22.1.3 ]",
+    "anndata": "0.12.16",
+    "scanpy": "1.12.3",
+    "scrublet": "0.2.3",
+    "numpy": "2.5.2",
+    "scipy": "1.18.0"
+  }
+}

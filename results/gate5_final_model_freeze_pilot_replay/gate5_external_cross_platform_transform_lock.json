@@ -1,0 +1,14 @@
+{
+  "primary_external_dataset": "GSE299759",
+  "primary_external_samples": "47 pre-locked conventional-central G2/G3 tumors",
+  "external_matrix_status_during_this_script": "NOT_OPENED",
+  "external_gene_mapping": "exact HGNC symbol after deterministic duplicate-symbol sum; any missing frozen gene is a hard stop",
+  "external_count_transform": "library-size CPM across all mapped genes, then log2(CPM+1)",
+  "cross_platform_transform": "within the frozen 47-sample external cohort, gene-wise mean/SD z-score with ddof=0, performed once without grade labels",
+  "joint_batch_correction": "forbidden",
+  "external_feature_selection_tuning_calibration_threshold_revision": "forbidden",
+  "primary_external_metric": "AUROC",
+  "external_calibration_status": "exploratory because microarray-to-RNA-seq cohort standardization is transductive and platform-shifted",
+  "zero_external_variance_rule": "set standardized value to 0 for that gene and flag; do not replace the gene",
+  "missing_gene_rule": "abort evaluation; do not replace or refit after labels are visible"
+}

@@ -1,0 +1,6 @@
+permutation_id	outer_split_id	selected_workflow_id	selected_label	selected_inner_auc	selected_inner_brier	selected_inner_auprc	selected_inner_feature_count	selected_inner_feature_stability	best_parameter_json	outer_final_feature_count	calibration_intercept	calibration_slope	outer_fit_warning_count	higher_ranked_outer_failures	higher_ranked_outer_failure_messages
+P174	P174_F1	ML016	glmBoost	0.5707196029776676	0.20691165499735717	0.34770446828128027	4.5	0.1130952380952381	"{""learning_rate"":0.05,""mstop"":50}"	5	-0.23957425139691646	0.773885016946142	0	0	
+P174	P174_F2	ML046	RF+Stepglm (backward)	0.5552884615384615	0.35662008543508694	0.3300457050457051	5.0	0.03472222222222222	{}	4	-0.810691134104112	0.015904447172856554	0	0	
+P174	P174_F3	ML069	glmBoost+SVM	0.5760368663594471	0.22117435823956894	0.4269183056023874	7.5	0.108000333000333	"{""C"":10.0,""gamma"":""scale""}"	8	-0.3169712201233565	0.3679210816419611	3	0	
+P174	P174_F4	ML069	glmBoost+SVM	0.7027649769585254	0.20421945641423803	0.4720877701142268	6.5	0.07241647241647241	"{""C"":10.0,""gamma"":0.01}"	8	-0.14793089767093434	0.6973990371954992	3	0	
+P174	P174_F5	ML032	Lasso+XGBoost	0.6002304147465438	0.21245433974729874	0.4636426819274136	9.5	0.01918859649122807	"{""learning_rate"":0.03,""max_depth"":2,""n_estimators"":50,""subsample"":1.0}"	10	-0.1412645710882226	0.5696727502110773	0	0	

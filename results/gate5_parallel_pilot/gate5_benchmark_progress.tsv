@@ -1,0 +1,3 @@
+decision	outer_split_id	prediction_rows	runtime_seconds	test_n	workflow_passed	workflow_rows
+PASS	R01_F1	1356	58.96379716700176	12	113	113
+PASS	R01_F2	1243	59.39916462497786	11	113	113

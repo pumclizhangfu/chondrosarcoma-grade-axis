@@ -1,0 +1,5 @@
+module	direction	module_size	Zsummary	medianRank	primary_direction	direction_label	x_display	module_color	value_vjust
+Core12	E-MTAB-7264_to_GSE299759	12	6.82134463099007	1	TRUE	Development to external	11.6	#2166AC	1.75
+P7_top30	E-MTAB-7264_to_GSE299759	30	8.07603481226753	1	TRUE	Development to external	29.6	#B2182B	1.75
+Core12	GSE299759_to_E-MTAB-7264	12	7.47120629380907	1	FALSE	External to development	12.4	#2166AC	-1.05
+P7_top30	GSE299759_to_E-MTAB-7264	30	10.2876897252603	1	FALSE	External to development	30.4	#B2182B	-1.05

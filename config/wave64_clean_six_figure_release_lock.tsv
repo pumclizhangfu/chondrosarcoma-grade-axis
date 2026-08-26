@@ -1,0 +1,7 @@
+figure	clean_v2_source	change_from_wave64_v1	statistics_changed	palette_changed	panel_grammar_changed
+1	figures/jtm_main_figures_wave64_clean_candidate/Figure_1_170x225mm_JTM_wave64_clean_v2.pdf	Byte-identical copy	False	False	False
+2	figures/jtm_main_figures_wave64_clean_candidate/Figure_2_170x225mm_JTM_wave64_clean_v2.pdf	Byte-identical copy	False	False	False
+3	figures/jtm_main_figures_wave64_clean_candidate/Figure_3_170x225mm_JTM_wave64_clean_v2.pdf	Byte-identical copy	False	False	False
+4	figures/jtm_main_figures_wave64_clean_candidate/Figure_4_170x225mm_JTM_wave64_clean_v2.pdf	Removed audit banner and deterministic-draw evidence badge; enlarged/repositioned locked panels	False	False	False
+5	figures/jtm_main_figures_wave64_clean_candidate/Figure_5_170x225mm_JTM_wave64_clean_v2.pdf	Removed two evidence badges and evidence-ceiling banner; enlarged/repositioned locked panels	False	False	False
+6	figures/jtm_main_figures_wave64_clean_candidate/Figure_6_170x225mm_JTM_wave64_clean_v2.pdf	Removed spatial-audit banner, pan-cancer subtitle and E/F evidence badges; enlarged/repositioned locked panels	False	False	False

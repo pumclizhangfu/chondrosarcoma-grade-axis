@@ -1,0 +1,3 @@
+grade	n	median	q1	q3	mann_whitney_u	two_sided_asymptotic_p	interpretation
+G2	29	0.1976372596002963	0.1388161432703979	0.2943907115302607	159.0	0.02633287203491681	descriptive_same_ranking_information_as_external_AUROC
+G3	18	0.33679572578331424	0.22368429911867965	0.5766043888348542	159.0	0.02633287203491681	descriptive_same_ranking_information_as_external_AUROC

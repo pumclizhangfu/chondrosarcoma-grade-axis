@@ -1,0 +1,7 @@
+role	hex	source
+G2_fill	#C1C1C1	Guler et al. Nature Communications 2020 Figure 4c neutral box
+G3_fill	#E60006	Guler et al. Nature Communications 2020 Figure 4c PDAC box
+point	#404040	Guler et al. Nature Communications 2020 Figure 4c patient points
+ink	#000000	Guler et al. Nature Communications 2020 Figure 4 axes and summaries
+threshold	#BFBFBF	Guler et al. Nature Communications 2020 Figure 4b/f dashed threshold
+paper	#FFFFFF	Guler et al. Nature Communications 2020 canvas

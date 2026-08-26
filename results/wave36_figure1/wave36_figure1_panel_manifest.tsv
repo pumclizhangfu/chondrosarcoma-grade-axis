@@ -1,0 +1,6 @@
+panel	source_pdf	source_sha256	published_source	doi	exact_source_panel	analysis_values_changed
+A	figures/gate2/published_template_wave2/G2_F21_atlas_Su2024_Fig1a.pdf	c1f4feab8abc4979fdad6253a7ecf999e4ea1a3bbd131819d90040a0622ec4df	Su et al. A single-cell atlas of conventional central chondrosarcoma reveals the role of endoplasmic reticulum stress in malignant transformation. Communications Biology 2024	10.1038/s42003-024-05790-w	Figure 1a	False
+B	figures/gate7/published_template_wave2/G7_F23_localization_Heming2025_Fig3b.pdf	b93dbfec10a92c9d99a3e1ee99cddf529597b61b370f6ea5dbd831b20195be81	Heming et al. Nature Communications 2025	10.1038/s41467-025-62964-8	Figure 3b	False
+C	figures/gate2/published_template_wave2/G2_F22_patient_split_Su2024_Fig1b.pdf	42884be1c857f5a775d8d00a45ceac3d0732f743cb2b31d1d90c06b773b81ee3	Su et al. Communications Biology 2024	10.1038/s42003-024-05790-w	Figure 1b	False
+D	figures/gate3/published_template_wave2/G3_F21_cNMF_Kotliar2019_Fig3de.pdf	87c3c8c5210ca8f5814ce7c7d3d3a023494e602025ccedd90c4cc73a0263db83	Kotliar et al. eLife 2019	10.7554/eLife.43803	Figure 3d-e	False
+E	figures/jtm_main_figure1_wave36/panels/Figure_1E_membership_Kotliar2019_clean.pdf	3e8a583c803abd31a625992f97443302e48305535abb33eff7baa5bc407d05f8	Kotliar et al. eLife 2019	10.7554/eLife.43803	Figure 3d-e	False

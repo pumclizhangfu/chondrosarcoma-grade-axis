@@ -1,0 +1,16 @@
+role	hex	published_source	panel	provenance
+negative_4	#053061	Quan et al. Environment International 2026; ColorBrewer RdBu-11	Fig.8B heatmap legend	ColorBrewer RdBu-11 endpoint matching the enlarged local PDF legend
+negative_3	#2166AC	Quan et al. Environment International 2026; ColorBrewer RdBu-11	Fig.8B heatmap and response annotation	ColorBrewer RdBu-11
+negative_2	#4393C3	Quan et al. Environment International 2026; ColorBrewer RdBu-11	Fig.8B heatmap	ColorBrewer RdBu-11
+negative_1b	#92C5DE	Quan et al. Environment International 2026; ColorBrewer RdBu-11	Fig.8B heatmap	ColorBrewer RdBu-11
+negative_1a	#D1E5F0	Quan et al. Environment International 2026; ColorBrewer RdBu-11	Fig.8B heatmap	ColorBrewer RdBu-11
+midpoint	#F7F7F7	Quan et al. Environment International 2026; ColorBrewer RdBu-11	Fig.8B heatmap midpoint	ColorBrewer RdBu-11
+positive_1a	#FDDBC7	Quan et al. Environment International 2026; ColorBrewer RdBu-11	Fig.8B heatmap	ColorBrewer RdBu-11
+positive_1b	#F4A582	Quan et al. Environment International 2026; ColorBrewer RdBu-11	Fig.8B heatmap	ColorBrewer RdBu-11
+positive_2	#D6604D	Quan et al. Environment International 2026; ColorBrewer RdBu-11	Fig.8B heatmap	ColorBrewer RdBu-11
+positive_3	#B2182B	Quan et al. Environment International 2026; ColorBrewer RdBu-11	Fig.8B heatmap and response annotation	ColorBrewer RdBu-11
+positive_4	#67001F	Quan et al. Environment International 2026; ColorBrewer RdBu-11	Fig.8B heatmap legend	ColorBrewer RdBu-11 endpoint matching the enlarged local PDF legend
+missing	#EDEDED	Nicolle et al. Nature Communications 2019	Fig.4f alternating neutral	Exact published neutral
+annotation_neutral	#BEBEBE	Nicolle et al. Nature Communications 2019	Fig.4b missing or neutral annotation	Exact published neutral
+ink	#000000	Nicolle et al. Nature Communications 2019	Fig.4 axes and labels	Exact published ink
+paper	#FFFFFF	Nicolle et al. Nature Communications 2019	Fig.4 background	Exact published paper

@@ -1,0 +1,3 @@
+panel	published_source	doi	exact_source_panel	locked_grammar	wave37_adaptation	forbidden_addition
+D	Kotliar et al. eLife 2019	10.7554/eLife.43803	Figure 3d-e	fixed-order selected-program heatmap with grouped genes	exact-size rerender; unchanged matrix/order; symmetric muted deep-blue-white-deep-red scale; larger matrix and labels	no clustering; no row/column reordering; no annotation track; no changed values
+E	Kotliar et al. eLife 2019	10.7554/eLife.43803	Figure 3d-e	fixed-order binary membership heatmap with separate count bar	exact-size rerender; unchanged 7-by-30 matrix/order; near-white zero cells; P7-only positive count bar; compact enrichment label	no bubble plot; no lollipop; no hidden zero rows; no changed values

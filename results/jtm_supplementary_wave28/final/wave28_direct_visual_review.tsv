@@ -1,0 +1,7 @@
+scope	panels_or_pages	review_basis	finding	adjudication
+Complete package	57 pages; review boards 01-10	Original-resolution 300-dpi sheet previews and ten global review boards	All 123 locked panels are present once; no composed-page clipping, overlap, missing label, or unintended blank panel was observed	PASS
+Figure S4	A-H	Four final-size continuation sheets	All 102 samples and the complete QC and correlation matrices are retained; sparse identifier ticks are readable and do not obscure the data	PASS
+Figure S5	A-C	Two final-size continuation sheets	All 113 machine-learning workflow names and all performance rows are retained; effective minimum text is 4.729-4.800 pt and is readable at original resolution	PASS
+Figure S16	A	One full-width final-size sheet	All six cohort-method columns, seven immune or stromal rows, grade labels, boxes, and patient points are legible without crowding	PASS
+Figure S19	B-U	Five final-size continuation sheets	All 20 regional association panels retain the frozen order, overlap counts, titles, statistics, paired regional plots, and published palette; the long FinnGen strip label is line-wrapped without abbreviation; effective minimum text is 5.025 pt	PASS
+Unchanged locked sources	91 panels	Ten global review boards	Legacy dense panels remain scientifically and visually intact; source-level technical warnings are disclosed in the panel audit, while the composed pages have zero text spans outside the page	PASS

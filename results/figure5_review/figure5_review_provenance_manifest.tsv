@@ -1,0 +1,4 @@
+figure_id	source_table	published_prototype	plot_type	palette_rule	review_action
+G8_F07B	results/figure5_review/G8_F07B_source.tsv	Xu et al. 2026 Fig.3C-F	standard enrichment bubble	Exact frozen AU2026 enrichment palette	IN SILICO label added inside panel; no data or cutoff change
+G10_F02B	results/figure5_review/G10_F02B_source.tsv	Xu et al. 2026 Fig.5B	horizontal ranked bar	Exact frozen AU2026 bar palette	IN SILICO and NOT PASSED labels plus random-GRN status added inside panel
+G9_F05	results/figure5_review/G9_F05_source.tsv	Xu et al. 2026 Fig.3C-F	standard enrichment bubble	Exact frozen AU2026 enrichment palette	Four small multiples compressed into one nonredundant accession-level dot summary

@@ -1,0 +1,5 @@
+outer_split_id	held_out_center	train_n	train_G2	train_G3	test_n	test_G2	test_G3	inner_splits	status
+LOCO_CN	CN	42	29	13	14	10	4	4	PASS
+LOCO_LY	LY	39	27	12	17	12	5	4	PASS
+LOCO_TE	TE	47	35	12	9	4	5	4	PASS
+LOCO_TR	TR	45	30	15	11	9	2	4	PASS

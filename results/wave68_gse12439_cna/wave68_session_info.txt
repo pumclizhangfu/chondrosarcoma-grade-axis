@@ -1,0 +1,5 @@
+R=R version 4.6.1 (2026-06-24)
+DNAcopy=1.86.0
+CBS alpha=0.01; min.width=5; undo.splits=sdundo; undo.SD=1.0
+grid=50kb; minimum called segment=500kb; autosomes only
+seed=20260825; bootstrap replicates=10000

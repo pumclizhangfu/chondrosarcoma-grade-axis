@@ -1,0 +1,2 @@
+figure_id	pdf	png	exact_prototype	x	size	colour	display_filter	source_sha256
+F1F	figures/gate7/published_template_wave2/G7_F22_overlap_Xu2026_Fig3.pdf	figures/gate7/published_template_wave2/G7_F22_overlap_Xu2026_Fig3.png	Xu et al. 2026 Journal of Translational Medicine Figure 3c-f	GeneRatio=overlap_count/30	overlap_count	-log10(BH_FDR)	overlap_count > 0	ecf0e8b9a0bf07601f6b728696c37079935043aad3c05e4a120614e3e8c21395

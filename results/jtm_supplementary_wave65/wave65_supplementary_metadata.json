@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "base": "results/jtm_supplementary_wave64/final/Supplementary_Figures_S1-S24_complete.pdf",
+  "replacement_page": 44,
+  "page_count": 59,
+  "standalone_s17": "figures/jtm_supplementary_wave65_positive_core/Supplementary_Figure_S17_wave65.pdf",
+  "combined": "results/jtm_supplementary_wave65/final/Supplementary_Figures_S1-S24_wave65_positive_core.pdf",
+  "combined_sha256": "51e325a2ac4331e5a328fdd688df76b35cdb4b191a07f9281a6b3b647d338625",
+  "statistics_refit": false,
+  "negative_evidence_deleted": false
+}

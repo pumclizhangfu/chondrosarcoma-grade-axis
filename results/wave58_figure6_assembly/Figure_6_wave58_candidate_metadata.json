@@ -1,0 +1,14 @@
+{
+  "status": "CANDIDATE_NOT_ACTIVATED",
+  "release_protection": "Wave52 active release not overwritten",
+  "figure_pdf": "figures/jtm_main_figure6_wave58/Figure_6_170x225mm_JTM_wave58_compact_CDEF_v1.pdf",
+  "figure_png": "figures/jtm_main_figure6_wave58/Figure_6_170x225mm_JTM_wave58_compact_CDEF_v1.png",
+  "figure_tiff": "figures/jtm_main_figure6_wave58/Figure_6_170x225mm_JTM_wave58_compact_CDEF_v1.tiff",
+  "page_mm": [
+    170,
+    225
+  ],
+  "statistics_refit": false,
+  "panel_count": 6,
+  "out_of_bounds_text_count": 0
+}

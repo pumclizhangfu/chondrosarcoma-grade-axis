@@ -1,0 +1,8 @@
+check	pass	detail
+all_transforms_complete	TRUE	normal, deuteranopia, protanopia and grayscale generated
+effect_signs_separable_normal	TRUE	endpoint DeltaE >= 20
+effect_signs_separable_deuteranopia	TRUE	endpoint DeltaE >= 20
+effect_signs_separable_protanopia	TRUE	endpoint DeltaE >= 20
+zero_distinct_from_both_endpoints_normal	TRUE	near-black zero is perceptually distinct from blue and yellow endpoints
+published_palette_contract_complete	TRUE	every used hex is listed in gate23_published_palette_v5.tsv
+annotation_meaning_not_color_only	TRUE	all annotation tracks retain explicit text labels and family names

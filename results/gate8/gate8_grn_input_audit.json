@@ -1,0 +1,50 @@
+{
+  "source_h5ad": "data/processed/GSE184118/GSE184118_gate3_programs_final.h5ad",
+  "source_h5ad_sha256": "8930b8169022bcfc2b90e3ec816a21a1fb258e6454e4492aab10ec341cd99993",
+  "expression_gate_sha256": "59339e70abcc7c04140e05ca06a46b56d788b1baa2bd5f12fdcb9b2c145081ee",
+  "output": "data/processed/GSE184118/GSE184118_gate8_grn_input.npz",
+  "output_sha256": "2a3ab7b07a619d2f6310c3735c6554c3ed5738076e8c08fed69d064d431fd30f",
+  "matrix_shape": [
+    10108,
+    25
+  ],
+  "matrix_dtype": "float32",
+  "matrix_semantics": "log1p-normalized X, primary_malignant only",
+  "tf_names": [
+    "E2F4",
+    "FOXM1",
+    "NFYA",
+    "NFYB",
+    "CHD1",
+    "MYC",
+    "YY1",
+    "CREB1",
+    "SOX2",
+    "AR",
+    "NFE2L2",
+    "SPI1",
+    "STAT3"
+  ],
+  "target_names": [
+    "ASPM",
+    "CCNA2",
+    "CDCA8",
+    "CENPE",
+    "CENPF",
+    "CKAP2L",
+    "DEPDC1",
+    "KIF20A",
+    "NUSAP1",
+    "PLK1",
+    "SGO1",
+    "TOP2A"
+  ],
+  "patient_cell_n": {
+    "High_L31": 2211,
+    "High_L44": 1562,
+    "Low_L07": 644,
+    "Low_L28": 3477,
+    "Low_L81": 980,
+    "Med_L63": 1234
+  }
+}

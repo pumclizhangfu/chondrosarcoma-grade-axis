@@ -1,0 +1,6 @@
+permutation_id	outer_split_id	selected_workflow_id	selected_label	selected_inner_auc	selected_inner_brier	selected_inner_auprc	selected_inner_feature_count	selected_inner_feature_stability	best_parameter_json	outer_final_feature_count	calibration_intercept	calibration_slope	outer_fit_warning_count	higher_ranked_outer_failures	higher_ranked_outer_failure_messages
+P141	P141_F1	ML023	Lasso+Stepglm (forward)	0.6674937965260546	0.24278160815875421	0.5394229801206545	4.5	0.0	{}	5	-0.609515232715452	0.07041563755231836	0	0	
+P141	P141_F2	ML052	RF+GBM	0.578125	0.262670859596899	0.31520071228834207	10.0	0.05360623781676413	"{""learning_rate"":0.03,""max_depth"":2,""min_samples_leaf"":4,""n_estimators"":50}"	10	-0.8870783675465185	0.010231378587577484	0	0	
+P141	P141_F3	ML094	Stepglm (backward)+NaiveBayes	0.7764976958525346	0.2030878024479195	0.6801042707292706	4.0	0.04047619047619048	"{""var_smoothing"":1e-07}"	5	-0.23544119946279835	0.19743635166491733	0	0	
+P141	P141_F4	ML045	RF+Stepglm (forward)	0.6267281105990783	0.41319217738312375	0.44069022879717495	4.5	0.0	{}	6	-0.8047910086054563	0.05203620577590848	3	0	
+P141	P141_F5	ML020	GBM	0.5771889400921659	0.2505952842762135	0.3820673411064831	30.0	0.04440019207468222	"{""learning_rate"":0.03,""max_depth"":2,""min_samples_leaf"":2,""n_estimators"":50}"	30	-0.5800821432516874	0.21198682034838773	0	0	

@@ -1,0 +1,17 @@
+{
+  "scenario_id": "cluster_random_FOXM1_KO_n3_primary",
+  "candidate": "FOXM1",
+  "direction": "KO",
+  "grn_unit": "cluster",
+  "randomized": true,
+  "n_propagation": 3,
+  "dose_policy": "primary",
+  "perturb_value": 0.0,
+  "celloracle_version": "0.20.0",
+  "cells": 5624,
+  "genes": 2000,
+  "random_seed": 20261020,
+  "clip_delta_X": true,
+  "completed": true,
+  "elapsed_seconds": 11.584742069244385
+}

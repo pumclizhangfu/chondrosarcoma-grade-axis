@@ -1,0 +1,13 @@
+figure_id	standard_figure_type	content	selection_rule
+G5_F01	performance heatmap	113 rows by 20 outer-repeat AUROC values; rows fixed by internal mean AUROC	No external values used for ordering
+G5_F02	sorted dot/bar plot	Mean AUROC with patient-level bootstrap 95% CI for eligible workflows	All 113 rows retained; failures annotated
+G5_F03	bar plot	Median selected-gene count for every workflow	Same internal row order as F01
+G5_F04	ROC curve	Repeated-OOF patient-averaged prediction for nested selection process, baseline, and frozen workflow	No resubstitution ROC in main text
+G5_F05	precision-recall curve	Same predictions as F04	Positive class fixed as G3
+G5_F06	calibration plot	Observed versus calibrated probability with rug or decile bins	Calibration fitted without held-out outcomes
+G5_F07	feature-frequency bar/heatmap	Genes selected across outer folds for the frozen workflow	Display threshold fixed at selection frequency >=20%
+G5_F08	null histogram	Maximum selected-process AUROC across 200 label permutations	Observed statistic overlaid once
+G5_F09	forest plot	Primary, NY006-excluded, and center sensitivity estimates	Conventional sensitivity-analysis forest plot
+G5_F10	compact sorted workflow-rank display	All 113 fixed-workflow AUROC point estimates in frozen rank order; only the post-hoc reference is text-labeled	Xu et al. 2026 Fig.5A compact performance overview plus the frozen Gate 5 sorted-dot grammar; neutral gray only
+G5_F11	ROC curve	Repeated-OOF nested selection process, PCA5+Ridge comparator and post-hoc fixed glmBoost benchmark	Frozen G5_F04 published ROC grammar; post-hoc benchmark must be thin gray dashed and explicitly labeled as not the selected model
+G5_F12	compact forest plot	Primary, NY006-excluded and pooled leave-center-out estimates; center-specific rows remain supplementary	Frozen G5_F09 published forest grammar and palette; no result-dependent recoloring

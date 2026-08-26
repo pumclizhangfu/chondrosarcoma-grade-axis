@@ -1,0 +1,4 @@
+calibration_parameter	estimate	ci_low	ci_high	status
+calibration_intercept_free_slope	0.17095798549377178	-0.6575069214894795	0.999422892477023	exploratory
+calibration_slope	0.6593616561846053	0.06819087048356753	1.250532441885643	exploratory
+calibration_in_the_large_intercept_slope_fixed_1	0.47936967950775194	-0.18461837623971095	1.143357735255215	exploratory

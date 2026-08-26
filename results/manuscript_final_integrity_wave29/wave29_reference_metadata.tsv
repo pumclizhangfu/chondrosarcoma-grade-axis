@@ -1,0 +1,49 @@
+number	doi	crossref_found	pubmed_found	pmid	pmcid	title	journal_iso	year	volume	issue	pages	retraction_flags
+1	10.1002/1097-0142(197708)40:2<818::AID-CNCR2820400234>3.0.CO;2-B	True	False			Prognostic factors in chondrosarcoma of bone.A clinicopathologic analysis with emphasis on histologic grading	Cancer	1977	40	2	818-831	
+2	10.2106/JBJS.F.01530	True	False			Reliability of Histopathologic and Radiologic Grading of Cartilaginous Neoplasms in Long Bones	The Journal of Bone &amp; Joint Surgery	2007	89	10	2113-2123	
+3	10.1038/s41416-024-02868-4	True	True	39550489	PMC11723950	UK guidelines for the management of bone sarcomas.	Br J Cancer	2025	132	1	32-48	
+4	10.1002/path.2913	True	False			<i>IDH1</i> and <i>IDH2</i> mutations are frequent events in central chondrosarcoma and central and periosteal chondromas but not in other mesenchymal tumours	The Journal of Pathology	2011	224	3	334-343	
+5	10.1038/ng.2668	True	True	23770606	PMC3743157	Frequent mutation of the major cartilage collagen gene COL2A1 in chondrosarcoma.	Nat Genet	2013	45	8	923-6	
+6	10.1038/s41467-019-12525-7	True	True	31604924	PMC6789144	Integrated molecular characterization of chondrosarcoma reveals critical determinants of disease progression.	Nat Commun	2019	10	1	4622	
+7	10.1038/s41467-020-18817-7	True	True	33024108	PMC7538956	A system-level approach identifies HIF-2α as a critical regulator of chondrosarcoma progression.	Nat Commun	2020	11	1	5023	
+8	10.1038/s41416-021-01695-1	True	True	35017658	PMC9042856	Methylation-mediated silencing of protein kinase C zeta induces apoptosis avoidance through ATM/CHK2 inactivation in dedifferentiated chondrosarcoma.	Br J Cancer	2022	126	9	1289-1300	
+9	10.1038/s42003-024-05790-w	True	True	38267611	PMC10808239	A single-cell atlas of conventional central chondrosarcoma reveals the role of endoplasmic reticulum stress in malignant transformation.	Commun Biol	2024	7	1	124	
+10	10.3390/ijms27125307	True	True	42353027	PMC13299284	Lipid Metabolic Reprogramming and Epigenetic Co-Dysregulation Across the Central Chondrosarcoma Grade Spectrum: A Multi-Cohort RNA-seq Study.	Int J Mol Sci	2026	27	12	5307	
+11	10.1016/j.modpat.2025.100894	True	False			An Integrated Clinical Genomic and Transcriptomic Subgrouping of Central Chondrosarcoma	Modern Pathology	2025	38	12	100894	
+12	10.1158/2326-6066.CIR-25-1016	True	True	41719158	PMC13227094	Potent Cytotoxic Tumor-Infiltrating Lymphocytes Can Be Generated from Immune-Excluded Chondrosarcomas Using Regulatable Membrane-Bound IL15.	Cancer Immunol Res	2026	14	6	944-957	
+13	10.12688/f1000research.73600.2	True	True	35814628	PMC9204188	Doublet identification in single-cell sequencing data using scDblFinder.	F1000Res	2021	10		979	
+14	10.1186/s13059-017-1382-0	True	True	29409532	PMC5802054	SCANPY: large-scale single-cell gene expression data analysis.	Genome Biol	2018	19	1	15	
+15	10.1038/s41592-019-0619-0	True	True	31740819	PMC6884693	Fast, sensitive and accurate integration of single-cell data with Harmony.	Nat Methods	2019	16	12	1289-1296	
+16	10.1038/s41592-021-01336-8	True	True	34949812	PMC8748196	Benchmarking atlas-level data integration in single-cell genomics.	Nat Methods	2022	19	1	41-50	
+17	10.1038/s41467-023-36790-9	True	True	36841879	PMC9968345	A variational algorithm to detect the clonal copy number substructure of tumors from scRNA-seq data.	Nat Commun	2023	14	1	1074	
+18	10.1038/s41467-025-62359-9	True	True	41038850	PMC12491403	Benchmarking scRNA-seq copy number variation callers.	Nat Commun	2025	16	1	8777	
+19	10.7554/eLife.43803	True	True	31282856	PMC6639075	Identifying gene expression programs of cell-type identity and cellular activity with single-cell RNA-Seq.	Elife	2019	8		e43803	
+20	10.1186/s12967-025-07621-w	True	True	41580850	PMC12911240	Single-cell sequencing analysis and machine learning model reveal aberrant TIM-3 expression in microglia during Alzheimer's disease progression.	J Transl Med	2026	24	1	267	
+21	10.1186/1471-2105-7-91	True	True	16504092	PMC1397873	Bias in error estimation when using cross-validation for model selection.	BMC Bioinformatics	2006	7	1	91	
+22	10.1136/bmj-2023-078378	True	True	38626948	PMC11019967	TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods.	BMJ	2024	385		e078378	
+23	10.1136/bmj-2024-082505	True	True	40127903	PMC11931409	PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods.	BMJ	2025	388		e082505	
+24	10.1093/bioinformatics/bty916	True	False			GRNBoost2 and Arboreto: efficient and scalable inference of gene regulatory networks	Bioinformatics	2019	35	12	2159-2161	
+25	10.1016/j.patter.2022.100434	True	True	35510185	PMC9058914	scTenifoldKnk: An efficient virtual knockout tool for gene function predictions via single-cell gene regulatory network perturbation.	Patterns (N Y)	2022	3	3	100434	
+26	10.1038/s41586-022-05688-9	True	True	36755098	PMC9946838	Dissecting cell identity via network inference and in silico gene perturbation.	Nature	2023	614	7949	742-751	
+27	10.1186/1471-2288-14-25	True	True	24548571	PMC4015721	The Hartung-Knapp-Sidik-Jonkman method for random effects meta-analysis is straightforward and considerably outperforms the standard DerSimonian-Laird method.	BMC Med Res Methodol	2014	14	1	25	
+28	10.1101/gr.240663.118	True	True	31340985	PMC6673718	Benchmark and integration of resources for the estimation of human transcription factor activities.	Genome Res	2019	29	8	1363-1375	
+29	10.1038/s41467-017-02391-6	True	True	29295995	PMC5750219	Perturbation-response genes reveal signaling footprints in cancer gene expression.	Nat Commun	2018	9	1	20	
+30	10.1093/bioadv/vbac016	True	True	36699385	PMC9710656	decoupleR: ensemble of computational methods to infer biological activities from omics data.	Bioinform Adv	2022	2	1	vbac016	
+31	10.1371/journal.pcbi.1001057	True	True	21283776	PMC3024255	Is my network module preserved and reproducible?	PLoS Comput Biol	2011	7	1	e1001057	
+32	10.1186/s13059-016-1070-5	True	True	27765066	PMC5073889	Estimating the population abundance of tissue-infiltrating immune and stromal cell populations using gene expression.	Genome Biol	2016	17	1	218	
+33	10.1186/s13059-017-1349-1	True	True	29141660	PMC5688663	xCell: digitally portraying the tissue cellular heterogeneity landscape.	Genome Biol	2017	18	1	220	
+34	10.7554/eLife.26476	True	True	29130882	PMC5718706	Simultaneous enumeration of cancer and immune cell types from bulk tumor gene expression data.	Elife	2017	6		e26476	
+35	10.1038/s41467-022-30755-0	True	True	35680885	PMC9184522	Comparison of methods and resources for cell-cell communication inference from single-cell RNA-Seq data.	Nat Commun	2022	13	1	3224	
+36	10.1038/s41467-021-21246-9	True	True	33597522	PMC7889871	Inference and analysis of cell-cell communication using CellChat.	Nat Commun	2021	12	1	1088	
+37	10.1186/s13059-021-02540-7	True	True	34930405	PMC8686573	Chronos: a cell population dynamics model of CRISPR experiments that improves inference of gene fitness effects.	Genome Biol	2021	22	1	343	
+38	10.1016/j.cell.2016.06.017	True	True	27397505	PMC4967469	A Landscape of Pharmacogenomic Interactions in Cancer.	Cell	2016	166	3	740-754	
+39	10.1038/s43018-019-0018-6	True	True	32613204	PMC7328899	Discovering the anti-cancer potential of non-oncology drugs by systematic viability profiling.	Nat Cancer	2020	1	2	235-248	
+40	10.1093/nar/gkv007	True	True	25605792	PMC4402510	limma powers differential expression analyses for RNA-sequencing and microarray studies.	Nucleic Acids Res	2015	43	7	e47	
+41	10.1016/j.cell.2017.10.049	True	True	29195078	PMC5990023	A Next Generation Connectivity Map: L1000 Platform and the First 1,000,000 Profiles.	Cell	2017	171	6	1437-1452.e17	
+42	10.1093/biomet/81.3.515	True	False			Proportional hazards tests and diagnostics based on weighted residuals	Biometrika	1994	81	3	515-526	
+43	10.1093/bioinformatics/btu049	True	True	24478339	PMC4016708	Minfi: a flexible and comprehensive Bioconductor package for the analysis of Infinium DNA methylation microarrays.	Bioinformatics	2014	30	10	1363-9	
+44	10.1016/j.cels.2015.12.004	True	True	26771021	PMC4707969	The Molecular Signatures Database (MSigDB) hallmark gene set collection.	Cell Syst	2015	1	6	417-425	
+45	10.1001/jama.2021.18236	True	False			Strengthening the Reporting of Observational Studies in Epidemiology Using Mendelian Randomization	JAMA	2021	326	16	1614	
+46	10.1371/journal.pgen.1004383	True	True	24830394	PMC4022491	Bayesian test for colocalisation between pairs of genetic association studies using summary statistics.	PLoS Genet	2014	10	5	e1004383	
+47	10.1016/j.bulcan.2024.07.013	True	False			Chondrosarcomas: Multidisciplinary review and practical recommendations, on behalf of GroupOs	Bulletin du Cancer	2025	112	6	638-655	
+48	10.3390/ijms26041542	True	True	40004005	PMC11855192	Chondrosarcoma: New Molecular Insights, Challenges in Near-Patient Preclinical Modeling, and Therapeutic Approaches.	Int J Mol Sci	2025	26	4	1542	

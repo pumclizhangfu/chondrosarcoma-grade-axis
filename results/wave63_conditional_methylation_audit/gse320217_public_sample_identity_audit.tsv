@@ -1,0 +1,170 @@
+gsm	title	methylation_class	who_diagnosis	grade	origin	tumor_site	age	gender	tissue	source_material	basename	platform	overlap_gse280135_exact_basename
+GSM9537751	Case_1, Clear cell chondrosarcoma	CC	Clear cell chondrosarcoma	GX	SWE	Femur	21	male	FFPE	FFPE	201904410006_R07C01	GPL21145	False
+GSM9537752	Case_2, Clear cell chondrosarcoma	CC	Clear cell chondrosarcoma	GX	SWE				KRYO	KRYO	208416810014_R06C01	GPL33022	False
+GSM9537753	Case_3, Clear cell chondrosarcoma	CC	Clear cell chondrosarcoma	GX	SWE				KRYO	KRYO	208416810030_R01C01	GPL33022	False
+GSM9537754	Case_4, Clear cell chondrosarcoma	CC	Clear cell chondrosarcoma	GX	SWE	Spine	54	male	FFPE	FFPE	208524740120_R05C01	GPL33022	False
+GSM9537755	Case_5, ACT	IDH_MUT_1	ACT	G1	NL	Femur	54	male	KRYO	KRYO	206639830002_R04C01	GPL21145	True
+GSM9537756	Case_6, ACT	IDH_MUT_1	ACT	G1	NL	Foot	25	male	KRYO	KRYO	206639830002_R07C01	GPL21145	False
+GSM9537757	Case_7, ACT	IDH_MUT_1	ACT	G1	NL	Femur	55	female	KRYO	KRYO	206639830002_R08C01	GPL21145	True
+GSM9537758	Case_8, ACT	IDH_MUT_1	ACT	G1	NL	Tibia	54	male	KRYO	KRYO	206644410004_R06C01	GPL21145	True
+GSM9537759	Case_9, ACT	IDH_MUT_1	ACT	G1	NL	Femur	51	female	KRYO	KRYO	206644410047_R04C01	GPL21145	True
+GSM9537760	Case_10, ACT	IDH_MUT_1	ACT	G1	NL	Femur	52	female	KRYO	KRYO	206644420074_R01C01	GPL21145	True
+GSM9537761	Case_11, ACT	IDH_MUT_1	ACT	G1	NL	Femur	53	female	KRYO	KRYO	206644420100_R01C01	GPL21145	True
+GSM9537762	Case_12, ACT	IDH_MUT_1	ACT	G1	NL	Femur	30	female	KRYO	KRYO	206644420109_R01C01	GPL21145	True
+GSM9537763	Case_13, ACT	IDH_MUT_1	ACT	G1	NL	Femur	79	male	KRYO	KRYO	206644420109_R08C01	GPL21145	True
+GSM9537764	Case_14, ACT	IDH_MUT_1	ACT	G1	BSL	Fibula	40	female	FFPE	FFPE	207130380071_R08C01	GPL21145	False
+GSM9537765	Case_15, Chondrosarcoma	IDH_MUT_1	Chondrosarcoma	G2	NL	Spine	32	female	KRYO	KRYO	206639830020_R06C01	GPL21145	True
+GSM9537766	Case_16, Chondrosarcoma	IDH_MUT_1	Chondrosarcoma	G2	NL	Scapula	56	male	KRYO	KRYO	206639830020_R08C01	GPL21145	True
+GSM9537767	Case_17, Chondrosarcoma	IDH_MUT_1	Chondrosarcoma	G2	NL	Humerus	20	male	KRYO	KRYO	206644410004_R04C01	GPL21145	True
+GSM9537768	Case_18, Chondrosarcoma	IDH_MUT_1	Chondrosarcoma	G2	NL	Femur	60	male	KRYO	KRYO	206644410047_R06C01	GPL21145	True
+GSM9537769	Case_19, Chondrosarcoma	IDH_MUT_1	Chondrosarcoma	G2	NL	Femur	31	female	KRYO	KRYO	206644420023_R03C01	GPL21145	True
+GSM9537770	Case_20, Chondrosarcoma	IDH_MUT_1	Chondrosarcoma	G2	NL	Radius	39	male	KRYO	KRYO	206644420023_R04C01	GPL21145	True
+GSM9537771	Case_21, Chondrosarcoma	IDH_MUT_1	Chondrosarcoma	G2	NL	Scapula	38	male	KRYO	KRYO	206644420023_R07C01	GPL21145	True
+GSM9537772	Case_22, Chondrosarcoma	IDH_MUT_1	Chondrosarcoma	G2	NL	Femur	58	male	KRYO	KRYO	206644420100_R04C01	GPL21145	True
+GSM9537773	Case_23, Chondrosarcoma	IDH_MUT_1	Chondrosarcoma	G2	SWE	Tibia	53	female	FFPE	FFPE	208404170105_R03C01	GPL33022	False
+GSM9537774	Case_24, Chondrosarcoma	IDH_MUT_1	Chondrosarcoma	G3	NL	Femur	47	female	KRYO	KRYO	206644420109_R04C01	GPL21145	True
+GSM9537775	Case_25, Enchondroma	IDH_MUT_1	Enchondroma	G0	BSL	Finger	33	female	FFPE	FFPE	206036380095_R07C01	GPL21145	False
+GSM9537776	Case_26, Enchondroma	IDH_MUT_1	Enchondroma	G0	BSL	Toe	49	male	FFPE	FFPE	206897320048_R01C01	GPL21145	False
+GSM9537777	Case_27, Enchondroma	IDH_MUT_1	Enchondroma	G0	NL	Hand	14		KRYO	KRYO	207130360064_R01C01	GPL21145	False
+GSM9537778	Case_28, Enchondroma	IDH_MUT_1	Enchondroma	G0	NL	Femur	22		KRYO	KRYO	207130360064_R02C01	GPL21145	False
+GSM9537779	Case_29, Enchondroma	IDH_MUT_1	Enchondroma	G0	NL	Tibia	12		KRYO	KRYO	207130360064_R03C01	GPL21145	False
+GSM9537780	Case_30, Enchondroma	IDH_MUT_1	Enchondroma	G0	NL	Hand	43		KRYO	KRYO	207130360064_R05C01	GPL21145	False
+GSM9537781	Case_31, Enchondroma	IDH_MUT_1	Enchondroma	G0	NL	Foot	13		KRYO	KRYO	207130360064_R06C01	GPL21145	False
+GSM9537782	Case_32, Enchondroma	IDH_MUT_1	Enchondroma	G0	BSL	Finger	21	male	FFPE	FFPE	207130360115_R05C01	GPL21145	False
+GSM9537783	Case_33, Enchondroma	IDH_MUT_1	Enchondroma	G0	BSL	Finger	14	female	FFPE	FFPE	207130360115_R07C01	GPL21145	False
+GSM9537784	Case_34, Enchondroma	IDH_MUT_1	Enchondroma	G0	NL	Humerus	18		KRYO	KRYO	207130370087_R04C01	GPL21145	False
+GSM9537785	Case_35, Enchondroma	IDH_MUT_1	Enchondroma	G0	NL	Femur	51		KRYO	KRYO	207130370087_R05C01	GPL21145	False
+GSM9537786	Case_36, Enchondroma	IDH_MUT_1	Enchondroma	G0	BSL	Finger	52	male	FFPE	FFPE	207130380071_R06C01	GPL21145	False
+GSM9537787	Case_37, Enchondroma	IDH_MUT_1	Enchondroma	G0	BSL	Finger	65	female	FFPE	FFPE	207130380071_R07C01	GPL21145	False
+GSM9537788	Case_38, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G2	NL	Rib	49	male	KRYO	KRYO	206639830002_R03C01	GPL21145	True
+GSM9537789	Case_39, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G2	NL	Pelvis	63	male	KRYO	KRYO	206639830042_R08C01	GPL21145	True
+GSM9537790	Case_40, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G2	NL	Femur	55	female	KRYO	KRYO	206644410047_R01C01	GPL21145	True
+GSM9537791	Case_41, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G2	NL	Humerus	65	female	KRYO	KRYO	206644420023_R02C01	GPL21145	True
+GSM9537792	Case_42, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G2	NL	Femur	62	male	KRYO	KRYO	206644420100_R03C01	GPL21145	True
+GSM9537793	Case_43, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G2	NL	Scapula	63	female	KRYO	KRYO	206644420100_R08C01	GPL21145	False
+GSM9537794	Case_44, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G2	BSL	Femur	72	female	FFPE	FFPE	206897320048_R08C01	GPL21145	False
+GSM9537795	Case_45, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G2	NL	Pelvis	34	female	KRYO	KRYO	207130360143_R08C01	GPL21145	True
+GSM9537796	Case_46, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G2	SWE	Pelvis	57	male	FFPE	FFPE	208404170109_R02C01	GPL33022	False
+GSM9537797	Case_47, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	NL	Pelvis	44	male	KRYO	KRYO	206639830002_R06C01	GPL21145	True
+GSM9537798	Case_48, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	NL	Pelvis	58	male	KRYO	KRYO	206639830042_R05C01	GPL21145	True
+GSM9537799	Case_49, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	NL	Femur	63	male	KRYO	KRYO	206644410004_R08C01	GPL21145	True
+GSM9537800	Case_50, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	NL	Thorax	70	male	KRYO	KRYO	206644420023_R08C01	GPL21145	True
+GSM9537801	Case_51, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	NL	Humerus	57	male	KRYO	KRYO	206644420100_R02C01	GPL21145	True
+GSM9537802	Case_52, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	NL	Femur	81	female	KRYO	KRYO	206644420120_R01C01	GPL21145	True
+GSM9537803	Case_53, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	NL	Tibia	79	male	KRYO	KRYO	206644420120_R05C01	GPL21145	True
+GSM9537804	Case_54, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	NL	Femur	58	female	KRYO	KRYO	207130360090_R05C01	GPL21145	False
+GSM9537805	Case_55, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	NL	Femur	60	female	KRYO	KRYO	207130360143_R01C01	GPL21145	True
+GSM9537806	Case_56, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	NL	Lung		female	KRYO	KRYO	207130360153_R01C01	GPL21145	False
+GSM9537807	Case_57, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	SWE	Pelvis	54	male	KRYO	KRYO	207953370145_R05C01	GPL33022	False
+GSM9537808	Case_58, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	SWE	Tibia	62	male	FFPE	FFPE	208404170089_R08C01	GPL33022	False
+GSM9537809	Case_59, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	SWE	Femur	77	male	FFPE	FFPE	208404170090_R03C01	GPL33022	False
+GSM9537810	Case_60, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	SWE	Femur	67	female	FFPE	FFPE	208404170090_R04C01	GPL33022	False
+GSM9537811	Case_61, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	SWE			male	FFPE	FFPE	208404170090_R06C01	GPL33022	False
+GSM9537812	Case_62, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	SWE	Pelvis	74	female	FFPE	FFPE	208404170090_R08C01	GPL33022	False
+GSM9537813	Case_63, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	SWE	Humerus	51	male	FFPE	FFPE	208404170105_R02C01	GPL33022	False
+GSM9537814	Case_64, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	SWE	Sternum	79	male	FFPE	FFPE	208404170105_R04C01	GPL33022	False
+GSM9537815	Case_65, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	GX	SWE	Femur	44	female	FFPE	FFPE	208404170089_R02C01	GPL33022	False
+GSM9537816	Case_66, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	GX	SWE	Sternum	24	female	FFPE	FFPE	208404170109_R01C01	GPL33022	False
+GSM9537817	Case_67, Dedifferentiated chondrosarcoma	IDH_MUT_2	Dedifferentiated chondrosarcoma	G4	BSL	Pelvis	42	female	FFPE	FFPE	201904410005_R06C01	GPL21145	False
+GSM9537818	Case_68, Dedifferentiated chondrosarcoma	IDH_MUT_2	Dedifferentiated chondrosarcoma	G4	NL	Femur	58	male	KRYO	KRYO	206639830020_R04C01	GPL21145	False
+GSM9537819	Case_69, Dedifferentiated chondrosarcoma	IDH_MUT_2	Dedifferentiated chondrosarcoma	G4	NL	Femur	77	male	KRYO	KRYO	206644420120_R07C01	GPL21145	False
+GSM9537820	Case_70, Dedifferentiated chondrosarcoma	IDH_MUT_2	Dedifferentiated chondrosarcoma	G4	NL	Lung	66	male	KRYO	KRYO	207130360090_R03C01	GPL21145	False
+GSM9537821	Case_71, Dedifferentiated chondrosarcoma	IDH_MUT_2	Dedifferentiated chondrosarcoma	G4	NL	Shoulder	65	male	KRYO	KRYO	207130360153_R05C01	GPL21145	False
+GSM9537822	Case_72, Dedifferentiated chondrosarcoma	IDH_MUT_2	Dedifferentiated chondrosarcoma	G4	SWE	Pelvis	77	female	FFPE	FFPE	208404170090_R07C01	GPL33022	False
+GSM9537823	Case_73, Chondrosarcoma	IDH_MUT_3	Chondrosarcoma	GX	SWE	Humerus	65	male	FFPE	FFPE	208404170090_R02C01	GPL33022	False
+GSM9537824	Case_74, Chondrosarcoma	IDH_MUT_3	Chondrosarcoma	GX	SWE			male	FFPE	FFPE	208404170109_R04C01	GPL33022	False
+GSM9537825	Case_75, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	BSL	Femur	38	male	FFPE	FFPE	201904410004_R08C01	GPL21145	False
+GSM9537826	Case_76, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	BSL	Pelvis	33	female	FFPE	FFPE	201904410005_R02C01	GPL21145	False
+GSM9537827	Case_77, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	BSL	Femur	60	female	FFPE	FFPE	201904410005_R03C01	GPL21145	False
+GSM9537828	Case_78, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	BSL	Femur	44	female	FFPE	FFPE	201904410005_R07C01	GPL21145	False
+GSM9537829	Case_79, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	BSL	Femur	78	male	FFPE	FFPE	201904410006_R01C01	GPL21145	False
+GSM9537830	Case_80, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	BSL	Femur	74	male	FFPE	FFPE	201904410006_R02C01	GPL21145	False
+GSM9537831	Case_81, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	NL	Femur	75	male	KRYO	KRYO	206644420109_R03C01	GPL21145	False
+GSM9537832	Case_82, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	NL	Scapula	78	female	KRYO	KRYO	206644420120_R08C01	GPL21145	False
+GSM9537833	Case_83, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	NL	Pelvis	56	male	KRYO	KRYO	207130360090_R01C01	GPL21145	False
+GSM9537834	Case_84, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	NL	Pelvis		male	KRYO	KRYO	207130360090_R02C01	GPL21145	False
+GSM9537835	Case_85, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	NL	Pelvis	47	male	KRYO	KRYO	207130360090_R06C01	GPL21145	False
+GSM9537836	Case_86, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	NL	Pelvis	48	male	KRYO	KRYO	207130360153_R07C01	GPL21145	False
+GSM9537837	Case_87, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	NL	Humerus	75	male	KRYO	KRYO	207130360153_R08C01	GPL21145	False
+GSM9537838	Case_88, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	SWE	Pelvis	55	male	FFPE	FFPE	208404170072_R06C01	GPL33022	False
+GSM9537839	Case_89, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	SWE	Humerus	68	female	FFPE	FFPE	208404170087_R01C01	GPL33022	False
+GSM9537840	Case_90, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	SWE			male	FFPE	FFPE	208404170087_R02C01	GPL33022	False
+GSM9537841	Case_91, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	SWE	Femur	83	male	FFPE	FFPE	208404170089_R04C01	GPL33022	False
+GSM9537842	Case_92, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	SWE			male	FFPE	FFPE	208404170090_R01C01	GPL33022	False
+GSM9537843	Case_93, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	SWE	Femur	70	female	FFPE	FFPE	208404170105_R01C01	GPL33022	False
+GSM9537844	Case_94, Dedifferentiated chondrosarcoma	IDH_MUT_3	Dedifferentiated chondrosarcoma	G4	SWE	Tibia	60	male	FFPE	FFPE	208404170105_R08C01	GPL33022	False
+GSM9537845	Case_95, ACT	IDH_MUT_CONT	ACT	G1	NL	Humerus	25	female	KRYO	KRYO	206639830002_R01C01	GPL21145	True
+GSM9537846	Case_96, ACT	IDH_MUT_CONT	ACT	G1	NL	Femur	54	female	KRYO	KRYO	206639830002_R02C01	GPL21145	True
+GSM9537847	Case_97, ACT	IDH_MUT_CONT	ACT	G1	NL	Humerus	59	female	KRYO	KRYO	206639830002_R05C01	GPL21145	True
+GSM9537848	Case_98, ACT	IDH_MUT_CONT	ACT	G1	NL	Humerus	44	male	KRYO	KRYO	206639830020_R01C01	GPL21145	True
+GSM9537849	Case_99, ACT	IDH_MUT_CONT	ACT	G1	NL	Humerus	38	female	KRYO	KRYO	206639830020_R02C01	GPL21145	True
+GSM9537850	Case_100, ACT	IDH_MUT_CONT	ACT	G1	NL	Femur	40	female	KRYO	KRYO	206644410004_R03C01	GPL21145	True
+GSM9537851	Case_101, ACT	IDH_MUT_CONT	ACT	G1	NL	Humerus	62	female	KRYO	KRYO	206644410004_R05C01	GPL21145	True
+GSM9537852	Case_102, ACT	IDH_MUT_CONT	ACT	G1	NL	Humerus	54	female	KRYO	KRYO	206644410047_R03C01	GPL21145	True
+GSM9537853	Case_103, ACT	IDH_MUT_CONT	ACT	G1	NL	Tibia	51	female	KRYO	KRYO	206644420100_R05C01	GPL21145	True
+GSM9537854	Case_104, ACT	IDH_MUT_CONT	ACT	G1	NL	Femur	51	female	KRYO	KRYO	206644420100_R07C01	GPL21145	True
+GSM9537855	Case_105, ACT	IDH_MUT_CONT	ACT	G1	NL	Humerus	72	female	KRYO	KRYO	206644420109_R05C01	GPL21145	True
+GSM9537856	Case_106, ACT	IDH_MUT_CONT	ACT	G1	NL	Humerus	41	female	KRYO	KRYO	206644420109_R06C01	GPL21145	True
+GSM9537857	Case_107, Chondrosarcoma	IDH_MUT_CONT	Chondrosarcoma	G1	SWE	Rib	52	male	KRYO	KRYO	207961480091_R06C01	GPL33022	False
+GSM9537858	Case_108, Chondrosarcoma	IDH_MUT_CONT	Chondrosarcoma	GX	SWE			male	FFPE	FFPE	208404170105_R05C01	GPL33022	False
+GSM9537859	Case_109, Dedifferentiated chondrosarcoma	IDH_MUT_CONT	Dedifferentiated chondrosarcoma	G4	NL	Femur	55	male	KRYO	KRYO	207130360153_R04C01	GPL21145	False
+GSM9537860	Case_110, Chondrosarcoma	IDH_MUT_SB	Chondrosarcoma	G1	BSL	Skull	77	female	FFPE	FFPE	203808720128_R03C01	GPL21145	False
+GSM9537861	Case_111, Chondrosarcoma	IDH_MUT_SB	Chondrosarcoma	G1	BSL	Skull	71	female	FFPE	FFPE	205809360171_R01C01	GPL21145	False
+GSM9537862	Case_112, Chondrosarcoma	IDH_MUT_SB	Chondrosarcoma	G1	BSL	Skull	57	female	FFPE	FFPE	206184840116_R04C01	GPL21145	False
+GSM9537863	Case_113, Chondrosarcoma	IDH_MUT_SB	Chondrosarcoma	G2	NL	Head & Neck	40	female	KRYO	KRYO	206639830042_R06C01	GPL21145	True
+GSM9537864	Case_114, Chondrosarcoma	IDH_MUT_SB	Chondrosarcoma	G2	SWE	Skull	64	female	FFPE	FFPE	208404170087_R07C01	GPL33022	False
+GSM9537865	Case_115, Chondrosarcoma	IDH_MUT_SB	Chondrosarcoma	G3	SWE	Head & Neck	53	female	FFPE	FFPE	208404170072_R04C01	GPL33022	False
+GSM9537866	Case_116, ACT	IDH_WT_1	ACT	G1	BSL	Humerus	43	female	FFPE	FFPE	206897310046_R08C01	GPL21145	False
+GSM9537867	Case_117, Chondrosarcoma	IDH_WT_1	Chondrosarcoma	G1	BSL	Rib	82	male	FFPE	FFPE	206897320048_R04C01	GPL21145	False
+GSM9537868	Case_118, Chondrosarcoma	IDH_WT_1	Chondrosarcoma	G2	NL	Sternum	53	female	KRYO	KRYO	206639830020_R03C01	GPL21145	True
+GSM9537869	Case_119, Chondrosarcoma	IDH_WT_1	Chondrosarcoma	G2	NL	Tibia	53	male	KRYO	KRYO	206644410004_R02C01	GPL21145	True
+GSM9537870	Case_120, Chondrosarcoma	IDH_WT_1	Chondrosarcoma	G2	NL	Rib	47	female	KRYO	KRYO	206644410047_R05C01	GPL21145	True
+GSM9537871	Case_121, Chondrosarcoma	IDH_WT_1	Chondrosarcoma	G2	NL	Rib	71	female	KRYO	KRYO	206644410047_R08C01	GPL21145	True
+GSM9537872	Case_122, Chondrosarcoma	IDH_WT_1	Chondrosarcoma	G2	NL	Rib	36	female	KRYO	KRYO	206644420023_R01C01	GPL21145	True
+GSM9537873	Case_123, Chondrosarcoma	IDH_WT_1	Chondrosarcoma	G2	NL	Sternum	39	male	KRYO	KRYO	206644420023_R06C01	GPL21145	True
+GSM9537874	Case_124, Chondrosarcoma	IDH_WT_1	Chondrosarcoma	G2	NL	Spine	35	male	KRYO	KRYO	206644420120_R02C01	GPL21145	True
+GSM9537875	Case_125, Chondrosarcoma	IDH_WT_1	Chondrosarcoma	G2	NL	Thorax	74	female	KRYO	KRYO	206644420120_R06C01	GPL21145	True
+GSM9537876	Case_126, Chondrosarcoma	IDH_WT_1	Chondrosarcoma	G2	NL	Rib	73	male	KRYO	KRYO	207130360143_R05C01	GPL21145	True
+GSM9537877	Case_127, Chondrosarcoma	IDH_WT_1	Chondrosarcoma	G2	NL	Thorax	75	male	KRYO	KRYO	207130360153_R06C01	GPL21145	False
+GSM9537878	Case_128, Chondrosarcoma	IDH_WT_1	Chondrosarcoma	G2	SWE	Thorax	38	male	FFPE	FFPE	208404170109_R03C01	GPL33022	False
+GSM9537879	Case_129, Chondrosarcoma	IDH_WT_1	Chondrosarcoma	G3	NL	Thorax	46	male	KRYO	KRYO	206644410004_R07C01	GPL21145	True
+GSM9537880	Case_130, Chondrosarcoma	IDH_WT_1	Chondrosarcoma	G3	SWE	Foot	85	male	FFPE	FFPE	208404170087_R06C01	GPL33022	False
+GSM9537881	Case_131, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G1	SWE		37	male	KRYO	KRYO	208404170042_R06C01	GPL33022	False
+GSM9537882	Case_132, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G1	SWE		37		KRYO	KRYO	208404170077_R05C01	GPL33022	False
+GSM9537883	Case_133, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G2	NL	Skin	69	male	KRYO	KRYO	206639830020_R05C01	GPL21145	True
+GSM9537884	Case_134, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G2	NL	Spine	61	male	KRYO	KRYO	206639830020_R07C01	GPL21145	True
+GSM9537885	Case_135, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G2	NL	Sternum	58	male	KRYO	KRYO	206639830042_R04C01	GPL21145	True
+GSM9537886	Case_136, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G2	NL	Pelvis	71	male	KRYO	KRYO	206644420120_R04C01	GPL21145	True
+GSM9537887	Case_137, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G2	NL		66	male	KRYO	KRYO	207130360090_R04C01	GPL21145	False
+GSM9537888	Case_138, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G2	NL	Scapula	51	male	KRYO	KRYO	207130360090_R08C01	GPL21145	False
+GSM9537889	Case_139, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G2	NL	Pelvis	60	male	KRYO	KRYO	207130360143_R03C01	GPL21145	True
+GSM9537890	Case_140, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G2	NL	Scapula	52	male	KRYO	KRYO	207130360143_R04C01	GPL21145	False
+GSM9537891	Case_141, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G2	NL	Rib	62	male	KRYO	KRYO	207130360143_R07C01	GPL21145	True
+GSM9537892	Case_142, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G2	SWE	Spine	58	female	KRYO	KRYO	207961470049_R03C01	GPL33022	False
+GSM9537893	Case_143, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G2	SWE	Femur	62	female	FFPE	FFPE	208404170090_R05C01	GPL33022	False
+GSM9537894	Case_144, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G2	SWE	Humerus	72	female	FFPE	FFPE	208404170105_R06C01	GPL33022	False
+GSM9537895	Case_145, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	NL	Sternum	66	male	KRYO	KRYO	206639830042_R07C01	GPL21145	True
+GSM9537896	Case_146, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	NL	Femur	32	male	KRYO	KRYO	206644410004_R01C01	GPL21145	True
+GSM9537897	Case_147, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	NL	Scapula	44	male	KRYO	KRYO	206644410047_R02C01	GPL21145	True
+GSM9537898	Case_148, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	NL	Spine	59	female	KRYO	KRYO	206644420109_R02C01	GPL21145	True
+GSM9537899	Case_149, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	NL	Rib	47	female	KRYO	KRYO	206644420109_R07C01	GPL21145	True
+GSM9537900	Case_150, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	NL	Pelvis	36	male	KRYO	KRYO	206644420120_R03C01	GPL21145	True
+GSM9537901	Case_151, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	NL	Rib	53	male	KRYO	KRYO	207130360090_R07C01	GPL21145	True
+GSM9537902	Case_152, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	NL	Scapula	41	male	KRYO	KRYO	207130360137_R07C01	GPL21145	True
+GSM9537903	Case_153, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	NL	Scapula	42	male	KRYO	KRYO	207130360137_R08C01	GPL21145	False
+GSM9537904	Case_154, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	NL	Scapula	44	male	KRYO	KRYO	207130360143_R02C01	GPL21145	False
+GSM9537905	Case_155, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	NL	Rib	58	male	KRYO	KRYO	207130360143_R06C01	GPL21145	False
+GSM9537906	Case_156, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	NL	Diaphragma	58	male	KRYO	KRYO	207130360153_R02C01	GPL21145	False
+GSM9537907	Case_157, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	NL	Spine		male	KRYO	KRYO	207130360153_R03C01	GPL21145	False
+GSM9537908	Case_158, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	SWE	Thorax	59	female	FFPE	FFPE	208404170072_R08C01	GPL33022	False
+GSM9537909	Case_159, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	SWE	Femur	46	male	FFPE	FFPE	208404170087_R03C01	GPL33022	False
+GSM9537910	Case_160, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	SWE	Rib	61	female	FFPE	FFPE	208404170087_R04C01	GPL33022	False
+GSM9537911	Case_161, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	SWE	Thorax	80	female	FFPE	FFPE	208404170089_R03C01	GPL33022	False
+GSM9537912	Case_162, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	SWE	Spine	49	male	FFPE	FFPE	208404170089_R06C01	GPL33022	False
+GSM9537913	Case_163, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	SWE	Thorax	46	female	FFPE	FFPE	208404170105_R07C01	GPL33022	False
+GSM9537914	Case_164, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	GX	SWE			male	FFPE	FFPE	208404170089_R07C01	GPL33022	False
+GSM9537915	Case_165, Dedifferentiated chondrosarcoma	IDH_WT_2	Dedifferentiated chondrosarcoma	G4	NL	Rib	69	male	KRYO	KRYO	206644420023_R05C01	GPL21145	False
+GSM9537916	Case_166, Dedifferentiated chondrosarcoma	IDH_WT_2	Dedifferentiated chondrosarcoma	G4	SWE	Rib	75	female	KRYO	KRYO	207961470091_R08C01	GPL33022	False
+GSM9537917	Case_167, Dedifferentiated chondrosarcoma	IDH_WT_2	Dedifferentiated chondrosarcoma	G4	SWE	Thorax	59	male	FFPE	FFPE	208404170072_R05C01	GPL33022	False
+GSM9537918	Case_168, Dedifferentiated chondrosarcoma	IDH_WT_2	Dedifferentiated chondrosarcoma	G4	SWE	Femur	54	male	FFPE	FFPE	208404170072_R07C01	GPL33022	False
+GSM9537919	Case_169, Dedifferentiated chondrosarcoma	IDH_WT_2	Dedifferentiated chondrosarcoma	G4	SWE	Sternum	75	male	FFPE	FFPE	208404170089_R05C01	GPL33022	False

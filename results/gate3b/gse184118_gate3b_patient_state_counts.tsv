@@ -1,0 +1,48 @@
+patient_id	cell_state_preliminary	eligible_cells
+High_L31	ACAN+ cartilage	101
+High_L31	CA9+ hypoxic cartilage	244
+High_L31	COMP+ cartilage	823
+High_L31	DDIT3+ stress cartilage	304
+High_L31	FGFBP2+ cartilage	257
+High_L31	MKI67+ cycling	208
+High_L31	ribosomal cartilage I	167
+High_L31	ribosomal cartilage II	107
+High_L44	ACAN+ cartilage	109
+High_L44	CA9+ hypoxic cartilage	124
+High_L44	COMP+ cartilage	365
+High_L44	DDIT3+ stress cartilage	162
+High_L44	FGFBP2+ cartilage	134
+High_L44	MKI67+ cycling	297
+High_L44	ribosomal cartilage I	291
+High_L44	ribosomal cartilage II	80
+Low_L07	ACAN+ cartilage	13
+Low_L07	CA9+ hypoxic cartilage	142
+Low_L07	COMP+ cartilage	147
+Low_L07	DDIT3+ stress cartilage	106
+Low_L07	FGFBP2+ cartilage	130
+Low_L07	MKI67+ cycling	17
+Low_L07	ribosomal cartilage I	51
+Low_L07	ribosomal cartilage II	38
+Low_L28	ACAN+ cartilage	129
+Low_L28	CA9+ hypoxic cartilage	575
+Low_L28	COMP+ cartilage	1178
+Low_L28	DDIT3+ stress cartilage	907
+Low_L28	FGFBP2+ cartilage	296
+Low_L28	MKI67+ cycling	38
+Low_L28	ribosomal cartilage I	98
+Low_L28	ribosomal cartilage II	255
+Low_L81	ACAN+ cartilage	10
+Low_L81	CA9+ hypoxic cartilage	12
+Low_L81	COMP+ cartilage	584
+Low_L81	DDIT3+ stress cartilage	105
+Low_L81	FGFBP2+ cartilage	28
+Low_L81	MKI67+ cycling	17
+Low_L81	ribosomal cartilage I	33
+Low_L81	ribosomal cartilage II	12
+Med_L63	CA9+ hypoxic cartilage	262
+Med_L63	COMP+ cartilage	131
+Med_L63	DDIT3+ stress cartilage	588
+Med_L63	FGFBP2+ cartilage	188
+Med_L63	MKI67+ cycling	5
+Med_L63	ribosomal cartilage I	8
+Med_L63	ribosomal cartilage II	52

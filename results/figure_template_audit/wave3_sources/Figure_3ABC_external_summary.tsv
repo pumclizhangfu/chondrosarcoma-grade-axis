@@ -1,0 +1,2 @@
+n	events	prevalence	auroc	auprc	frozen_threshold	bootstrap_iterations	seed	analysis_role
+47	18	0.3829787234042553	0.6954022988505747	0.6378304520461384	0.525304	2000	20260822	post_external_exploratory_display_only

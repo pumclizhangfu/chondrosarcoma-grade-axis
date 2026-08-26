@@ -1,0 +1,20 @@
+check	pass	observed
+A_exactly_113_rows	True	113
+A_ranks_1_through_113_once	True	1-113
+A_no_duplicate_workflow_ids	True	0
+A_split_is_57_plus_56	True	57+56
+A_four_repeat_blocks_and_merged_auc	True	5
+B_all_30_frozen_genes	True	30
+B_contribution_sums_100	True	100.0
+C_three_ROC_curves	True	3
+D_all_200_permutations	True	200
+D_empirical_p_preserved	True	0.0049751243781094
+E_six_sensitivity_rows	True	6
+E_three_analyses	True	3
+all_panel_tags_A_to_E	True	ABCDE
+composite_width_170mm	True	170.00000237358938
+composite_height_225mm	True	225.00000440809458
+no_text_outside_page	True	0
+no_provisional_or_NE_tokens	True	provisional;NE;not estimable
+fonts_embedded	True	Arial Bold;GOFYPY+Arial-BoldMT;GOFYPY+ArialMT
+all_outputs_exist	True	19

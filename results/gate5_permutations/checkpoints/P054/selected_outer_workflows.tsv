@@ -1,0 +1,6 @@
+permutation_id	outer_split_id	selected_workflow_id	selected_label	selected_inner_auc	selected_inner_brier	selected_inner_auprc	selected_inner_feature_count	selected_inner_feature_stability	best_parameter_json	outer_final_feature_count	calibration_intercept	calibration_slope	outer_fit_warning_count	higher_ranked_outer_failures	higher_ranked_outer_failure_messages
+P054	P054_F1	ML097	Stepglm (both)+Enet (alpha=0.1)	0.5409429280397022	0.2084058807877364	0.32342657342657344	3.0	0.0	"{""C"":0.01}"	6	0.878827283629964	2.284505945459843	0	0	
+P054	P054_F2	ML020	GBM	0.544471153846154	0.24141496139838786	0.3355168478873048	30.0	0.08187134502923976	"{""learning_rate"":0.03,""max_depth"":1,""min_samples_leaf"":2,""n_estimators"":100}"	30	-0.8848276502740449	0.012994530105857636	0	0	
+P054	P054_F3	ML016	glmBoost	0.5599078341013825	0.21634831130874016	0.34403597970889066	4.5	0.016666666666666666	"{""learning_rate"":0.05,""mstop"":25}"	3	-0.8421973877990518	-0.0591780737221906	0	0	
+P054	P054_F4	ML113	Stepglm (both)+NaiveBayes	0.5737327188940092	0.3196279942561903	0.361439797224216	4.0	0.027777777777777776	"{""var_smoothing"":1e-07}"	8	-0.536357682831794	0.052268199023491224	0	0	
+P054	P054_F5	ML001	Lasso	0.5483870967741935	0.2355225164313526	0.3392693836427852	30.0	0.05408611429658141	"{""C"":0.001}"	30	-0.15925548253384927	3.9289836834960736	0	0	

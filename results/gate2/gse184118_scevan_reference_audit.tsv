@@ -1,0 +1,7 @@
+sample_id	sample_label	fixed_reference_cells	fixed_references_called_normal	fixed_reference_normal_fraction	interpretation
+GSM5578181	Low_L07	15	10	0.6666666666666666	concordant_majority
+GSM5578182	Low_L28	61	57	0.9344262295081968	concordant_majority
+GSM5578183	High_L31	66	64	0.9696969696969697	concordant_majority
+GSM5578185	High_L44	101	79	0.7821782178217822	concordant_majority
+GSM5578187	Med_L63	247	239	0.9676113360323887	concordant_majority
+GSM5578190	Low_L81	249	249	1.0	concordant_majority

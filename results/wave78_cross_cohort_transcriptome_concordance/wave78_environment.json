@@ -1,0 +1,9 @@
+{
+  "R": "R version 4.6.1 (2026-06-24)",
+  "platform": "aarch64-apple-darwin23",
+  "limma": "3.68.4",
+  "digest": "0.6.39",
+  "jsonlite": "2.0.0",
+  "seed": 780026,
+  "command": "Rscript scripts/wave78/01_run_cross_cohort_transcriptome_concordance.R"
+}

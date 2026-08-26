@@ -1,0 +1,7 @@
+signature	definition	high_minus_low_effect	exact_two_sided_p	high_low_permutations	ordinal_spearman_rho	ordinal_exact_two_sided_p	ordinal_permutations
+model30	primary_lineage_or_cycling	1.414580562	0.1	10	0.6789347398	0.1666666667	60
+model30	scevan_tumor_only	1.271915346	0.1	10	0.6789347398	0.1666666667	60
+core12_post_external	primary_lineage_or_cycling	1.812747014	0.1	10	0.5554920599	0.2666666667	60
+core12_post_external	scevan_tumor_only	1.640966174	0.1	10	0.5554920599	0.2666666667	60
+P7_top30	primary_lineage_or_cycling	1.421943194	0.1	10	0.6789347398	0.1666666667	60
+P7_top30	scevan_tumor_only	1.260410122	0.1	10	0.6789347398	0.1666666667	60

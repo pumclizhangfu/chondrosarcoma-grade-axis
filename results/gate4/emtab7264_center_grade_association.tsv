@@ -1,0 +1,3 @@
+comparison	n	rows	columns	chi_square	degrees_of_freedom	p_value	cramers_v
+core_center_by_histology_grade	102	8	6	35.93096494935564	35	0.42468805643781576	0.2654295997994891
+development_center_by_G2_G3	56	7	2	7.540331000538613	6	0.27374956610229967	0.36694518373561047

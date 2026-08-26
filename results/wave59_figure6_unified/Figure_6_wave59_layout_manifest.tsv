@@ -1,0 +1,7 @@
+panel	source_pdf	slot_x_mm	slot_y_mm	slot_width_mm	slot_height_mm	fitted_width_mm	fitted_height_mm	published_prototype
+A	figures/jtm_main_figure6_wave59/panels/Figure_6A_fullwidth_unified_v1.pdf	6.0	4.0	158.0	48.0	158.0	47.999997819559866	Ao et al. 2026 Figure 1C heatmap grammar
+B	figures/jtm_main_figure6_wave59/panels/Figure_6B_unified_signed_heatmap_v1.pdf	6.0	55.0	76.0	38.0	76.0	38.0	published effect-size heatmap grammar
+C	figures/jtm_main_figure6_wave59/panels/Figure_6C_compact_Ao2026_Fig1C_v1.pdf	88.0	55.0	76.0	38.0	76.0	38.0	Ao et al. 2026 Figure 1C
+D	figures/jtm_main_figure6_wave59/panels/Figure_6D_compact_Bailey2023_Fig1c_v1.pdf	6.0	96.0	158.0	32.0	157.99999831782452	32.0	Bailey et al. 2023 Figure 1c
+E	figures/jtm_main_figure6_wave59/panels/Figure_6E_compact_Sharifnia2019_Fig2a_v1.pdf	6.0	131.0	158.0	49.0	157.99999560574577	49.0	Sharifnia et al. 2019 Figure 2a
+F	figures/jtm_main_figure6_wave59/panels/Figure_6F_compact_Li2025_Fig5A_v1.pdf	6.0	183.0	158.0	38.0	157.99999971668615	37.99999999999998	Li et al. 2025 Figure 5A

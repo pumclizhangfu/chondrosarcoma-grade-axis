@@ -1,0 +1,5 @@
+cohort	covariate	patient_level_linkage	status	evidence
+E-MTAB-7264	IDH	available	EVALUABLE	Nicolle2019 Supplementary Data 1 MOMsamples explicit wt/mutation fields
+E-MTAB-7264	genomic_instability	unavailable	NOT_EVALUABLE_SOURCE_MATRIX_ABSENT	E-MTAB-8213 named SNP source matrix is absent from the eligible public asset
+GSE299759	IDH	unavailable	NOT_EVALUABLE_ONLY_AGGREGATE_SUPPLEMENT	GEO SOFT has disease/grade only; official Supplementary Table S1 is aggregate
+GSE299759	gwLOH	unavailable	NOT_EVALUABLE_ONLY_AGGREGATE_SUPPLEMENT	Official Supplementary Table/Figures report aggregate gwLOH only; no RNA sample linkage

@@ -1,0 +1,12 @@
+check	pass	detail
+raw_file_gzip_valid	True	data/raw/GSE303334/GSE303334_all.fpkm_anno.txt.gz
+soft_file_gzip_valid	True	metadata/raw/geo/GSE303334_family.soft.gz
+sample_lock_n	True	29
+raw_count_columns_n	True	29
+fpkm_columns_n	True	29
+sample_bijection	True	29/29
+nonnegative_integer_counts	True	max_error=0.0
+unique_gene_symbols_after_aggregation	True	58900
+core12_coverage_gate	True	12/12
+p7_top30_coverage_gate	True	30/30
+input_rule_selected	True	raw counts -> summed HGNC -> log2(CPM+1)

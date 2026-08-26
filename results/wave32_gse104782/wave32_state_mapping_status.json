@@ -1,0 +1,11 @@
+{
+  "status": "WAVE32_STATE_MAPPING_COMPLETE",
+  "n_author_filtered_cells": 1464,
+  "n_patients": 10,
+  "n_primary_evaluable_patients": 8,
+  "success_criterion_pass": false,
+  "main_figure_eligible": false,
+  "null_seed": 32104782,
+  "n_matched_null_sets_per_target": 1000,
+  "figures_rendered": 0
+}

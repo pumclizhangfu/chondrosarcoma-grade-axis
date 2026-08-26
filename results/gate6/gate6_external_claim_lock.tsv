@@ -1,0 +1,6 @@
+claim_type	locked_statement	boundary
+primary_supported_claim	one-time external discrimination in GSE299759	AUROC with stratified bootstrap CI
+calibration_claim	exploratory only under microarray-to-RNA-seq platform shift	no external recalibration
+threshold_claim	fixed-threshold descriptive performance	threshold frozen from development OOF
+prohibited_claim	causal, therapeutic, screening or universal clinical utility	not supported by this retrospective cohort
+post_external_model_revision	forbidden for the same locked validation claim	any revised model requires a new independent cohort

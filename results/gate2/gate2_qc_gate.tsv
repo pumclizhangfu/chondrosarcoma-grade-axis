@@ -1,0 +1,9 @@
+check	observed	expected	status
+input cells represented in QC table	53919	53919	PASS
+pre-doublet cells represented in primary calls	46753	46753	PASS
+unique final cell identifiers	True	True	PASS
+unique final gene identifiers	True	True	PASS
+negative final counts	False	False	PASS
+non-integer final counts	False	False	PASS
+all retained cells final-pass	True	True	PASS
+all retained genes detected in at least 3 cells	True	True	PASS

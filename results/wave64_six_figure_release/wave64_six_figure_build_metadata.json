@@ -1,0 +1,12 @@
+{
+  "status": "WAVE64_SIX_FIGURE_CANDIDATE_COMPLETE",
+  "statistics_refit": false,
+  "palette_changed": false,
+  "panel_grammar_changed": false,
+  "figure3_source": "figures/jtm_main_figure3_wave64_chrome_candidate/Figure_3_170x225mm_JTM_wave64_CHROME_candidate_v2.pdf",
+  "figure3_replacement": "confusion matrix replaced by same-patient model30-versus-CHROME scatter",
+  "evidence_boundary": "same-patient cross-omic convergence; not an independent cohort or independent validation",
+  "review_copy": "figures/jtm_main_figures_wave64_candidate/JTM_Main_Figures_1_to_6_wave64_candidate_review_copy.pdf",
+  "review_copy_sha256": "2404542548c38d0028db1d96e93c62f8e6a02451a3e802686a75bd2e32400b72",
+  "all_source_copies_byte_identical": true
+}

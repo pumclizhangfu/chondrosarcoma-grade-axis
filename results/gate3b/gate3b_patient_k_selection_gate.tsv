@@ -1,0 +1,8 @@
+check	observed	expected	status
+patient K-statistic rows	36	36	PASS
+candidate K complete for every patient	True	True	PASS
+all statistics finite	True	True	PASS
+all 50-replicate grids complete	True	True	PASS
+one selected K per patient	6	6	PASS
+selection rule valid	True	True	PASS
+grade labels used	False	False	PASS

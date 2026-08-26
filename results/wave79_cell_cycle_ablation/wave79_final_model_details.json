@@ -1,0 +1,210 @@
+{
+  "calibration": {
+    "CycleOnly_PCA5_Ridge": {
+      "intercept": 0.3198651279078021,
+      "slope": 1.3920149333353453,
+      "selected_C": 0.01
+    },
+    "E2F_G2M_2score_Ridge": {
+      "intercept": 0.46932499050959825,
+      "slope": 1.6459226606707147,
+      "selected_C": 0.1
+    },
+    "NonCycle_PCA5_Ridge": {
+      "intercept": 0.49512967547578035,
+      "slope": 1.5804132048915511,
+      "selected_C": 0.01
+    },
+    "Original_Model30": {
+      "intercept": 0.4226296249016566,
+      "slope": 1.521146237816383,
+      "selected_C": 0.01
+    }
+  },
+  "models": {
+    "Original_Model30": {
+      "model": "Original_Model30",
+      "C": 0.01,
+      "genes": [
+        "KIF18A",
+        "KIF20A",
+        "ASPM",
+        "NCAPG",
+        "KIF15",
+        "PARM1",
+        "CENPF",
+        "SKA3",
+        "SHCBP1",
+        "ZNF229",
+        "PLK1",
+        "DLGAP5",
+        "KIF11",
+        "CENPI",
+        "NCAPH",
+        "DEPDC1",
+        "ANLN",
+        "CCNA2",
+        "ARHGAP11A",
+        "TOP2A",
+        "CD55",
+        "CENPE",
+        "CKAP2L",
+        "SGO1",
+        "KNL1",
+        "CDCA8",
+        "TK1",
+        "TICRR",
+        "NUSAP1",
+        "FABP4"
+      ],
+      "external_symbol_resolution": {},
+      "zero_external_variance_genes": [],
+      "ridge_intercept": -0.9837144939853704,
+      "ridge_pc_coefficients": [
+        0.2043260012820289,
+        -0.08808191075084389,
+        0.022682945986550546,
+        -0.015491900926458519,
+        -0.01104541270467456
+      ],
+      "pca_explained_variance_ratio": [
+        0.7961518534984853,
+        0.043903728874777746,
+        0.030539746253263812,
+        0.02287036642112371,
+        0.01789363307800832
+      ]
+    },
+    "CycleOnly_PCA5_Ridge": {
+      "model": "CycleOnly_PCA5_Ridge",
+      "C": 0.01,
+      "genes": [
+        "LMNB1",
+        "POLQ",
+        "KIF15",
+        "TUBB",
+        "CENPF",
+        "H2AX",
+        "KIF2C",
+        "HMMR",
+        "GINS1",
+        "PLK1",
+        "MCM7",
+        "DLGAP5",
+        "KIF11",
+        "CDC25A",
+        "KIF20B",
+        "DEPDC1",
+        "FBXO5",
+        "CHAF1A",
+        "SPC25",
+        "CCNA2",
+        "CKS1B",
+        "TOP2A",
+        "RAD54L",
+        "SMARCC1",
+        "CENPE",
+        "AURKB",
+        "SFPQ",
+        "TRIP13",
+        "KNL1",
+        "CDCA8"
+      ],
+      "external_symbol_resolution": {},
+      "zero_external_variance_genes": [],
+      "ridge_intercept": -0.979550077193107,
+      "ridge_pc_coefficients": [
+        0.21535919773782522,
+        0.06545434192822593,
+        -0.02486485791288996,
+        0.005110553950337158,
+        0.019937278251051332
+      ],
+      "pca_explained_variance_ratio": [
+        0.745140343560269,
+        0.05227216362941441,
+        0.02843907678732787,
+        0.026392999151547875,
+        0.019570491705684288
+      ]
+    },
+    "NonCycle_PCA5_Ridge": {
+      "model": "NonCycle_PCA5_Ridge",
+      "C": 0.01,
+      "genes": [
+        "KIF18A",
+        "KIF20A",
+        "ASPM",
+        "NCAPG",
+        "PARM1",
+        "SKA3",
+        "SHCBP1",
+        "ZNF229",
+        "ATP8A1",
+        "CENPI",
+        "NCAPH",
+        "ANLN",
+        "ARHGAP11A",
+        "CD55",
+        "CKAP2L",
+        "SGO1",
+        "TYMS",
+        "TICRR",
+        "FABP4",
+        "CENPK",
+        "TMTC1",
+        "BRIP1",
+        "FANCB",
+        "NEIL3",
+        "ARHGAP11B",
+        "SNORD28",
+        "CCNB1",
+        "SACK1D",
+        "DTL",
+        "CLEC2B"
+      ],
+      "external_symbol_resolution": {
+        "SACK1D": "FAM83D"
+      },
+      "zero_external_variance_genes": [
+        "SNORD28"
+      ],
+      "ridge_intercept": -0.9764360247032123,
+      "ridge_pc_coefficients": [
+        0.2191587517356031,
+        -0.09058007951229999,
+        0.043015812728601034,
+        -0.011363727304629184,
+        -0.009504814983211997
+      ],
+      "pca_explained_variance_ratio": [
+        0.6764953010661021,
+        0.06579704872661743,
+        0.038104800430975944,
+        0.03215153205927336,
+        0.028956136304984843
+      ]
+    },
+    "E2F_G2M_2score_Ridge": {
+      "model": "E2F_G2M_2score_Ridge",
+      "C": 0.1,
+      "features": [
+        "HALLMARK_E2F_TARGETS",
+        "HALLMARK_G2M_CHECKPOINT"
+      ],
+      "ridge_intercept": -0.9490460692788687,
+      "ridge_coefficients": [
+        0.4485050338605667,
+        0.4197122313368132
+      ],
+      "score_scaler_mean": [
+        0.19151355799000572,
+        0.2071436008779189
+      ],
+      "score_scaler_scale": [
+        0.03688713946779739,
+        0.03670914110592751
+      ]
+    }
+  }
+}

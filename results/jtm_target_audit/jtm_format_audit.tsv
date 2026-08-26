@@ -1,0 +1,44 @@
+check_id	category	status	requirement	observed	required_action
+JTM-F01	targeting	PASS	Manuscript front matter must target Journal of Translational Medicine.	No JBO targeting text detected.	Replace journal identity and remove JBO-specific production wording.
+JTM-F02	abstract	FAIL	Structured abstract must use Background, Methods, Results and Conclusions.	Detected headings: Background, Objective, Methods, Results, Conclusions.	Merge Objective into Background and retain exactly the four required headings.
+JTM-F03	abstract	PASS	Abstract must not exceed 350 words.	Abstract word count: 255.	None.
+JTM-F04	abstract	PASS	Provide 3–10 keywords.	Keyword count: 7.	None.
+JTM-F05	manuscript_structure	FAIL	Required top-level section: Background.	Present top-level sections: Abstract, Introduction, Methods, Results, Discussion, Declarations, References.	Add or rename a top-level section to exactly 'Background'.
+JTM-F06	manuscript_structure	PASS	Required top-level section: Methods.	Present top-level sections: Abstract, Introduction, Methods, Results, Discussion, Declarations, References.	None.
+JTM-F07	manuscript_structure	PASS	Required top-level section: Results.	Present top-level sections: Abstract, Introduction, Methods, Results, Discussion, Declarations, References.	None.
+JTM-F08	manuscript_structure	PASS	Required top-level section: Discussion.	Present top-level sections: Abstract, Introduction, Methods, Results, Discussion, Declarations, References.	None.
+JTM-F09	manuscript_structure	FAIL	Required top-level section: Conclusions.	Present top-level sections: Abstract, Introduction, Methods, Results, Discussion, Declarations, References.	Add or rename a top-level section to exactly 'Conclusions'.
+JTM-F10	manuscript_structure	FAIL	Required top-level section: List of abbreviations.	Present top-level sections: Abstract, Introduction, Methods, Results, Discussion, Declarations, References.	Add or rename a top-level section to exactly 'List of abbreviations'.
+JTM-F11	manuscript_structure	PASS	Required top-level section: Declarations.	Present top-level sections: Abstract, Introduction, Methods, Results, Discussion, Declarations, References.	None.
+JTM-F12	declarations	PASS	Required declaration subheading: Ethics approval and consent to participate.	Detected declaration headings: Ethics approval and consent to participate, Consent for publication, Data availability, Code availability, Author contributions, Funding, Competing interests, Acknowledgments, Use of artificial intelligence.	None.
+JTM-F13	declarations	PASS	Required declaration subheading: Consent for publication.	Detected declaration headings: Ethics approval and consent to participate, Consent for publication, Data availability, Code availability, Author contributions, Funding, Competing interests, Acknowledgments, Use of artificial intelligence.	None.
+JTM-F14	declarations	FAIL	Required declaration subheading: Availability of data and materials.	Detected declaration headings: Ethics approval and consent to participate, Consent for publication, Data availability, Code availability, Author contributions, Funding, Competing interests, Acknowledgments, Use of artificial intelligence.	Rename/add the exact heading 'Availability of data and materials' and use 'Not applicable' if irrelevant.
+JTM-F15	declarations	PASS	Required declaration subheading: Competing interests.	Detected declaration headings: Ethics approval and consent to participate, Consent for publication, Data availability, Code availability, Author contributions, Funding, Competing interests, Acknowledgments, Use of artificial intelligence.	None.
+JTM-F16	declarations	PASS	Required declaration subheading: Funding.	Detected declaration headings: Ethics approval and consent to participate, Consent for publication, Data availability, Code availability, Author contributions, Funding, Competing interests, Acknowledgments, Use of artificial intelligence.	None.
+JTM-F17	declarations	FAIL	Required declaration subheading: Authors' contributions.	Detected declaration headings: Ethics approval and consent to participate, Consent for publication, Data availability, Code availability, Author contributions, Funding, Competing interests, Acknowledgments, Use of artificial intelligence.	Rename/add the exact heading 'Authors' contributions' and use 'Not applicable' if irrelevant.
+JTM-F18	declarations	FAIL	Required declaration subheading: Acknowledgements.	Detected declaration headings: Ethics approval and consent to participate, Consent for publication, Data availability, Code availability, Author contributions, Funding, Competing interests, Acknowledgments, Use of artificial intelligence.	Rename/add the exact heading 'Acknowledgements' and use 'Not applicable' if irrelevant.
+JTM-F19	reporting	FAIL	LLM use must be documented in Methods or a suitable alternative section.	AI disclosure appears only in Declarations.	Add a concise AI-use statement to Methods while retaining author accountability.
+JTM-F20	reproducibility	FAIL	Minimal analysis data and code must be publicly locatable; archived persistent identifiers are strongly expected.	Repository URL/DOI remains a placeholder.	Publish the code, machine-readable result tables and environment lock; archive a release with a DOI.
+JTM-F21	submission_files	FAIL	A JTM-specific cover letter is required.	No JTM cover letter found.	Prepare a cover letter explaining JTM fit, policy issues, competing interests, author approval and exclusivity.
+JTM-F22	submission_files	FAIL	Submit an editable DOC/DOCX/RTF/TeX manuscript with double spacing and line/page numbers.	No JTM editable manuscript file found.	Generate a double-spaced editable manuscript with continuous line and page numbering.
+JTM-FIG1-TITLE	figures	PASS	Figure title must contain no more than 15 words.	Figure 1: 10 title words.	None.
+JTM-FIG1-LEGEND	figures	PASS	Figure legend must contain no more than 300 words.	Figure 1: 259 legend words.	None.
+JTM-FIG1-FILE	figures	FAIL	Full-width figure: 170 mm wide, at most 225 mm high including legend, under 10 MB.	Figure 1: 175.0 × 192.0 mm; 0.65 MB.	Re-export on a 170-mm canvas at legible final-size type; retain registered plot grammar and palettes.
+JTM-FIG2-TITLE	figures	PASS	Figure title must contain no more than 15 words.	Figure 2: 10 title words.	None.
+JTM-FIG2-LEGEND	figures	PASS	Figure legend must contain no more than 300 words.	Figure 2: 193 legend words.	None.
+JTM-FIG2-FILE	figures	FAIL	Full-width figure: 170 mm wide, at most 225 mm high including legend, under 10 MB.	Figure 2: 175.0 × 169.0 mm; 0.53 MB.	Re-export on a 170-mm canvas at legible final-size type; retain registered plot grammar and palettes.
+JTM-FIG3-TITLE	figures	PASS	Figure title must contain no more than 15 words.	Figure 3: 11 title words.	None.
+JTM-FIG3-LEGEND	figures	PASS	Figure legend must contain no more than 300 words.	Figure 3: 282 legend words.	None.
+JTM-FIG3-FILE	figures	PASS	Full-width figure: 170 mm wide, at most 225 mm high including legend, under 10 MB.	Figure 3: 170.0 × 205.0 mm; 0.55 MB.	None.
+JTM-FIG4-TITLE	figures	PASS	Figure title must contain no more than 15 words.	Figure 4: 6 title words.	None.
+JTM-FIG4-LEGEND	figures	PASS	Figure legend must contain no more than 300 words.	Figure 4: 186 legend words.	None.
+JTM-FIG4-FILE	figures	FAIL	Full-width figure: 170 mm wide, at most 225 mm high including legend, under 10 MB.	Figure 4: 175.0 × 145.0 mm; 0.54 MB.	Re-export on a 170-mm canvas at legible final-size type; retain registered plot grammar and palettes.
+JTM-FIG5-TITLE	figures	PASS	Figure title must contain no more than 15 words.	Figure 5: 7 title words.	None.
+JTM-FIG5-LEGEND	figures	PASS	Figure legend must contain no more than 300 words.	Figure 5: 249 legend words.	None.
+JTM-FIG5-FILE	figures	PASS	Full-width figure: 170 mm wide, at most 225 mm high including legend, under 10 MB.	Figure 5: 169.7 × 224.7 mm; 0.04 MB.	None.
+JTM-FIG6-TITLE	figures	PASS	Figure title must contain no more than 15 words.	Figure 6: 5 title words.	None.
+JTM-FIG6-LEGEND	figures	PASS	Figure legend must contain no more than 300 words.	Figure 6: 210 legend words.	None.
+JTM-FIG6-FILE	figures	FAIL	Full-width figure: 170 mm wide, at most 225 mm high including legend, under 10 MB.	Figure 6: 175.0 × 141.0 mm; 0.56 MB.	Re-export on a 170-mm canvas at legible final-size type; retain registered plot grammar and palettes.
+JTM-FIG7-TITLE	figures	PASS	Figure title must contain no more than 15 words.	Figure 7: 6 title words.	None.
+JTM-FIG7-LEGEND	figures	PASS	Figure legend must contain no more than 300 words.	Figure 7: 244 legend words.	None.
+JTM-FIG7-FILE	figures	FAIL	Full-width figure: 170 mm wide, at most 225 mm high including legend, under 10 MB.	Figure 7: 175.0 × 203.0 mm; 0.61 MB.	Re-export on a 170-mm canvas at legible final-size type; retain registered plot grammar and palettes.

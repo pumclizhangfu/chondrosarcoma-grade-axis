@@ -1,0 +1,30 @@
+{
+  "status": "WAVE80_COMPLETE_POST_EXTERNAL_EXTENDED_CELL_CYCLE_ABLATION",
+  "decision": "MIXED",
+  "model30_increment_over_extended_cycle": false,
+  "main_figure_eligible": false,
+  "supplementary_figure_candidate": false,
+  "extended_union_genes": 2196,
+  "extended_cycle_measurable_genes": 2070,
+  "extended_excluded_genes": 21514,
+  "ExtendedCycleOnly_AUROC": 0.6839080459770115,
+  "ExtendedCycleOnly_AUROC_CI": [
+    0.5134099616858238,
+    0.8409961685823755
+  ],
+  "ExtendedCycleExcluded_AUROC": 0.6072796934865899,
+  "ExtendedCycleExcluded_AUROC_CI": [
+    0.43481800766283524,
+    0.7662835249042145
+  ],
+  "selected_C": {
+    "Original_Model30": 0.01,
+    "HallmarkExcluded_Wave79": 0.01,
+    "ExtendedCycleExcluded_PCA5_Ridge": 0.01,
+    "ExtendedCycleOnly_PCA5_Ridge": 0.001
+  },
+  "upstream_wave79_verification_checks": 24,
+  "upstream_wave79_all_pass": true,
+  "external_bootstraps": 5000,
+  "claim_limit": "Post-external mechanistic audit; the broad union is not exhaustive, non-significant differences do not establish equivalence, and predictive partitioning is not causal."
+}

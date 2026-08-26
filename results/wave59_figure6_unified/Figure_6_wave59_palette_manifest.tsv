@@ -1,0 +1,11 @@
+role	hex	data_type	provenance	relative_luminance
+Tumor / positive regional effect	#8F2D2C	signed categorical	accepted Wave34 A/B palette	0.07898260970832993
+Peritumor / negative regional effect	#4F7899	signed categorical	accepted Wave34 A/B palette	0.17395113960585906
+Signed midpoint	#FFFFFF	diverging midpoint	pure-white scientific-diverging standard	1.0
+GDSC potent	#2171B5	sequential	ColorBrewer Blues	0.1546978350489521
+GDSC intermediate-dark	#6BAED6	sequential	ColorBrewer Blues	0.38252943036377224
+GDSC intermediate-light	#DEEBF7	sequential	ColorBrewer Blues	0.8166165731871478
+GDSC weak	#F7FBFF	sequential	ColorBrewer Blues	0.9598851729847365
+MR support	#C97935	categorical	Li et al. 2025 Figure 5A, desaturated	0.26349293007385194
+Colocalization evaluable	#A2BE6A	categorical	Li et al. 2025 Figure 5A, desaturated	0.45548901125521396
+Colocalization support	#6F9632	categorical	Li et al. 2025 Figure 5A, desaturated	0.25422489414459726

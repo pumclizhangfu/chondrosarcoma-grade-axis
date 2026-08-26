@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-08-20 09:58:44 UTC",
+  "R": "R version 4.6.1 (2026-06-24)",
+  "platform": "aarch64-apple-darwin23",
+  "packages": {
+    "survival": "3.8.6",
+    "readxl": "1.5.0",
+    "ggplot2": "4.0.3",
+    "gridExtra": "2.3.1",
+    "patchwork": "1.3.2",
+    "digest": "0.6.39",
+    "jsonlite": "2.0.0"
+  },
+  "seed": 150019,
+  "bootstrap_iterations": 1000
+}

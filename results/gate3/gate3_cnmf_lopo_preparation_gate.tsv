@@ -1,0 +1,7 @@
+check	observed	expected	status
+LOPO folds	6	6	PASS
+unique held-out patients	6	6	PASS
+training patients per fold	[5]	[5]	PASS
+all fold files exist	True	True	PASS
+frozen HVGs	3000	3000	PASS
+grade labels used	False	False	PASS

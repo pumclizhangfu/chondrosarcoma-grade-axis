@@ -1,0 +1,7 @@
+panel	plot_type	published_prototype	frozen_source	evidence_boundary
+A	gene-by-case ordered annotation heatmap	Ao et al. 2026 GeoMx patient-region grammar	results/figure6_review/G11_F01C_source.tsv	ROI-segment context; 4/12 core genes measurable
+B	annotated case-by-gene signed heatmap	published ordered effect-heatmap grammar	results/gate11/gate11_patient_gene_effects.tsv	All 24 case-gene effects; white is zero; no clustering
+C	case-faceted box-and-AOI plot	Nature Communications 2025 Fig. 2b GeoMx AOI boxplot grammar	results/gate11/gate11_partial_core_aoi_scores.tsv.gz	All 141 AOIs displayed descriptively; boxes are IQR/median; no pooled-AOI inference
+D	expression/coverage dot plot	published single-cell/spatial dot-plot grammar	results/gate11/gate11_dotplot_source.tsv	Color=patient-balanced expression; size=above-LOQ fraction
+E	annotated method–cohort signed heatmap	published multi-method evidence-matrix grammar	results/gate19/gate19_bulk_association_results.tsv	All 84 prespecified tests; star=within-family BH q<0.05; 0/14 replicate across cohorts
+F	multi-sample LIANA dot plot	LIANA tensor-cell2cell protocol Fig. 4	results/figure6_review/G19_F03B_source.tsv	Top 15 by frozen absolute-effect ranking; descriptive recurrence

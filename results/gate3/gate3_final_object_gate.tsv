@@ -1,0 +1,11 @@
+check	observed	expected	status
+final observations	43467	43467	PASS
+final variables	25164	25164	PASS
+cNMF usage shape	(43467, 7)	(43467, 7)	PASS
+program adjudication rows	7	7	PASS
+alternate-draw stable programs	7	7	PASS
+formal LOPO stable programs	5	5	PASS
+anchor-patient robust programs	1	1	PASS
+eligible nonproliferative shared programs	0	0	PASS
+sampled counts nonnegative integer	True	True	PASS
+program metadata present	True	True	PASS

@@ -1,0 +1,11 @@
+asset	source_class	source_url	verified_claim	status	checked_on
+JGAD000976	primary repository	https://ddbj.nig.ac.jp/search/entry/jga-dataset/JGAD000976	controlled JGA dataset linked to JGAS000834	PASS	2026-08-25
+JGAD000976	primary study registry	https://ddbj.nig.ac.jp/search/entry/jga-study/JGAS000834	organoid drug-discovery study rather than patient grade cohort	PASS	2026-08-25
+JGAD000976	primary human database	https://humandbs.dbcls.jp/en/research/hum0401/	2 chondrosarcoma cases; tumor/non-tumor/organoid-xenograft sampling	PASS	2026-08-25
+EGAD00001008699	primary repository	https://ega-archive.org/datasets/EGAD00001008699	controlled chondrosarcoma RNA-seq; public clinical fields insufficient	PASS_WITH_INTERNAL_COUNT_INCONSISTENCY	2026-08-25
+EGAD00001008699	primary study registry	https://ega-archive.org/studies/EGAS00001004585	linked study is DSRCT-focused	PASS	2026-08-25
+EGAD00001008699	primary article	https://www.nature.com/articles/s41467-022-30710-z	chondrosarcoma used as comparator; 7 CS shown after analysis/QC	PASS	2026-08-25
+GSE12475	primary repository	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE12475	17 expression samples; no patient grade fields	PASS	2026-08-25
+GSE12475	primary article	https://aacrjournals.org/clincancerres/article/15/8/2685/74768/Genomic-Profiling-of-Chondrosarcoma-Chromosomal	cohort-level histology and grade totals; patient detail delegated to Supplementary Table S1	PASS_SUPPLEMENT_UNRECOVERED	2026-08-25
+Ao2026_nCounter_IHC	primary article	https://aacrjournals.org/cancerimmunolres/article/14/6/944/785417/Potent-Cytotoxic-Tumor-Infiltrating-Lymphocytes	24 conventional G2/G3 patients; IHC 24; nCounter 11; GeoMx 4	PASS	2026-08-25
+Ao2026_nCounter_IHC	primary public repository	https://github.com/obsidiantx/sarcoma-manuscript	patient metadata, nCounter expression and matched IHC files present at commit c0e11b2b1b2e2feca0ad441366829585f7685fd4	PASS	2026-08-25

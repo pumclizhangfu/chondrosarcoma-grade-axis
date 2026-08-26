@@ -1,0 +1,2 @@
+figure_id	pdf	png	plot_grammar	palette	source_table	source_sha256	rows_retained	features_retained
+G17_F03	figures/gate17/G17_F03_compact_composite_meta_forest.pdf	figures/gate17/G17_F03_compact_composite_meta_forest.png	Cochrane Review Manager standard forest layout	gate17_published_palette.tsv unchanged	results/gate17/gate17_forest_plot_source.tsv	e8175211ae78d22e80c01b848a1efa3f98ed4bc98b4dbd207f3f300cb399c285	6	core12_score;P7_top30_score

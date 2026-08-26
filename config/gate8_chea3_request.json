@@ -1,0 +1,17 @@
+{
+  "gene_set": [
+    "ASPM",
+    "CCNA2",
+    "CDCA8",
+    "CENPE",
+    "CENPF",
+    "CKAP2L",
+    "DEPDC1",
+    "KIF20A",
+    "NUSAP1",
+    "PLK1",
+    "SGO1",
+    "TOP2A"
+  ],
+  "query_name": "Gate8_frozen_12_gene_P7_overlap_proliferation_core"
+}

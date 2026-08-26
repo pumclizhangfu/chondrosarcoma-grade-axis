@@ -1,0 +1,10 @@
+candidate	molecule_chembl_id	target_chembl_id	target_pref_name	target_type	gene_symbol	mechanism_of_action	action_type	direct_interaction	source
+Foretinib	CHEMBL1230609	CHEMBL1974	Receptor-type tyrosine-protein kinase FLT3	SINGLE PROTEIN	FLT3	Tyrosine-protein kinase receptor FLT3 inhibitor	INHIBITOR	1	ChEMBL_mechanism
+Foretinib	CHEMBL1230609	CHEMBL1936	Mast/stem cell growth factor receptor Kit	SINGLE PROTEIN	KIT	Stem cell growth factor receptor inhibitor	INHIBITOR	1	ChEMBL_mechanism
+Foretinib	CHEMBL1230609	CHEMBL3717	Hepatocyte growth factor receptor	SINGLE PROTEIN	MET	Hepatocyte growth factor receptor inhibitor	INHIBITOR	1	ChEMBL_mechanism
+Foretinib	CHEMBL1230609	CHEMBL2095189	Platelet-derived growth factor receptor	PROTEIN COMPLEX	PDGFRB	Platelet-derived growth factor receptor inhibitor	INHIBITOR	1	ChEMBL_mechanism
+Foretinib	CHEMBL1230609	CHEMBL2095189	Platelet-derived growth factor receptor	PROTEIN COMPLEX	PDGFRA	Platelet-derived growth factor receptor inhibitor	INHIBITOR	1	ChEMBL_mechanism
+Foretinib	CHEMBL1230609	CHEMBL4128	Angiopoietin-1 receptor	SINGLE PROTEIN	TEK	Tyrosine-protein kinase TIE-2 inhibitor	INHIBITOR	1	ChEMBL_mechanism
+Foretinib	CHEMBL1230609	CHEMBL2095227	Vascular endothelial growth factor receptor	PROTEIN FAMILY	FLT1	Vascular endothelial growth factor receptor inhibitor	INHIBITOR	1	ChEMBL_mechanism
+Foretinib	CHEMBL1230609	CHEMBL2095227	Vascular endothelial growth factor receptor	PROTEIN FAMILY	FLT4	Vascular endothelial growth factor receptor inhibitor	INHIBITOR	1	ChEMBL_mechanism
+Foretinib	CHEMBL1230609	CHEMBL2095227	Vascular endothelial growth factor receptor	PROTEIN FAMILY	KDR	Vascular endothelial growth factor receptor inhibitor	INHIBITOR	1	ChEMBL_mechanism

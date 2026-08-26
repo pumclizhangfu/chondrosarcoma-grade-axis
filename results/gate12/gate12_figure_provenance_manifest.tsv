@@ -1,0 +1,14 @@
+figure_id	file	sha256	status	prototype
+G12_F01	figures/gate12/G12_F01_gdsc_top20_heatmap.png	e27cc894d851c64c4adc8295c6be474a48226d307aebc391a90847ea0e71253c	GENERATED	Xu et al. 2026 Fig.5A
+G12_F01	figures/gate12/G12_F01_gdsc_top20_heatmap.pdf	ba4aadc513a6f0b3dbfc899b35d4dd899b5add54665449c829159eee43a7bb11	GENERATED	Xu et al. 2026 Fig.5A
+G12_F03	figures/gate12/G12_F03_cross_dataset_sensitivity_dotplot.png	03105210df6d7f8a33e671170882c1b7e66f4c8aa1c67a35411ab6cf4a19beea	GENERATED	Xu et al. 2026 Fig.1C
+G12_F03	figures/gate12/G12_F03_cross_dataset_sensitivity_dotplot.pdf	fd9531a24a5797724fd733e240958ad2dbadc99f2526fb73a3cd6bd0fac4c229	GENERATED	Xu et al. 2026 Fig.1C
+G12_F02	figures/gate12/G12_F02_cal78_fixed_gene_effect_bar.png	4e6f01d075cced5ce17ca5c7a7055c21f3cfdbe49c696cdde90f37473a14898a	GENERATED	Xu et al. 2026 Fig.5B
+G12_F02	figures/gate12/G12_F02_cal78_fixed_gene_effect_bar.pdf	bbff07a4fcd3dd3854c4f65d21c4987602604ebcaf5152b033c79b572916a47f	GENERATED	Xu et al. 2026 Fig.5B
+G12_F04	figures/gate12/G12_F04_cal78_core_enrichment_bubble.png	8cb0268e0c4801a52d02aba06a2fd9d209c4dc050ab32b93bcd5ef56eee1e4cb	GENERATED	Xu et al. 2026 Fig.3C-F
+G12_F04	figures/gate12/G12_F04_cal78_core_enrichment_bubble.pdf	f9dc4b94bce61dd641af5a9ff4cab42be840eaf445b80da33f47def070bb7b27	GENERATED	Xu et al. 2026 Fig.3C-F
+G12_F05	figures/gate12/G12_F05_gdsc_recurrent_venn.png	9b8539498d2847ee6aea3f8ee1fcd4443e9d48f832d4f77686e7c2b3457ef694	GENERATED	Xu et al. 2026 Fig.3A-B/Fig.8A
+G12_F05	figures/gate12/G12_F05_gdsc_recurrent_venn.pdf	937ca9a59fe48e9d7b5cc0d64078ff5da215daf6b43b89e183a9b646ae056fcf	GENERATED	Xu et al. 2026 Fig.3A-B/Fig.8A
+G12_F06			NOT_GENERATED_NO_ELIGIBLE_EDGES	Xu et al. 2026 Fig.8C-E
+G12_F07	figures/gate12/G12_F07_prism_gdsc_shared_heatmap.png	66f5f91dd443d97f96b8e04c49891c8c3a1c6306d6ce55848453014d51c2cdd9	GENERATED	Xu et al. 2026 Fig.5A
+G12_F07	figures/gate12/G12_F07_prism_gdsc_shared_heatmap.pdf	7536e5f52a9a07ef7f0ca13583b30ad22080f55bc8bc9a3252737a2f88b3fd4f	GENERATED	Xu et al. 2026 Fig.5A

@@ -1,0 +1,9 @@
+check	pass	detail
+frozen_row_count	TRUE	4
+all_values_finite	TRUE	6.821, 8.076, 7.471, 10.288
+standard_thresholds_retained	TRUE	Zsummary = 2 and 10
+median_rank_annotation_truthful	TRUE	1
+categorical_palette_cvd_safe	TRUE	#2C7FB8 / #C46F44
+pdf_created	TRUE	G23_F03_WGCNA_module_preservation_publication_v9.pdf
+png_created	TRUE	G23_F03_WGCNA_module_preservation_publication_v9.png
+tiff_created	TRUE	G23_F03_WGCNA_module_preservation_publication_v9.tiff

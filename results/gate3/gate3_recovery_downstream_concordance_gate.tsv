@@ -1,0 +1,7 @@
+check	observed	expected	status
+projected cells	10988	10988	PASS
+minimum per-program usage Pearson r	True	True	PASS
+dominant-program agreement	True	True	PASS
+top-50 frozen signature overlap	{'P1': 0, 'P2': 0, 'P3': 0, 'P4': 0, 'P5': 0, 'P6': 0, 'P7': 12}	{'P1': 0, 'P2': 0, 'P3': 0, 'P4': 0, 'P5': 0, 'P6': 0, 'P7': 12}	PASS
+selected K	7	7	PASS
+selected K silhouette rounds to frozen report	0.8656	0.8656	PASS

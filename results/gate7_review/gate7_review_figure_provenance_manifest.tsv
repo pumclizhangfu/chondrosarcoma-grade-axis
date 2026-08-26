@@ -1,0 +1,2 @@
+figure_id	source_table	published_visual_prototype	palette_rule	review_action
+G7_F03B	results/gate7/gate7_patient_malignant_pseudobulk_scores.tsv	Published patient-level pseudobulk raw-dot group-comparison convention; strip layer retained from frozen G7_F03	Exact frozen G7_F03 ordinal palette: low #4C78A8, intermediate #F2CF5B, high #D62728	Removed box summary because each source-grade group has n=1-3; every patient remains visible and labeled

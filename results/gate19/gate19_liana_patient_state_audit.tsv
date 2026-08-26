@@ -1,0 +1,7 @@
+patient_id	q_low	q_high	malignant_finite	cycling_low_n	cycling_high_n	fibroblast_stromal_n	myeloid_n	pericyte_n	endothelial_n	eligible_tme_groups
+High_L31	0.0	0.007494831147293248	2211	1219	737	620	37	19	10	fibroblast_stromal;myeloid
+High_L44	0.0	0.05892119680841763	1562	527	521	488	76	14	11	fibroblast_stromal;myeloid
+Low_L07	0.0	0.002780830099557836	644	373	215	79	12	0	3	fibroblast_stromal
+Low_L28	0.0	0.005555809320261075	3477	1943	1159	903	28	27	6	fibroblast_stromal;myeloid;pericyte
+Low_L81	0.0	0.007945309393107891	980	490	327	1623	157	43	49	fibroblast_stromal;myeloid;pericyte;endothelial
+Med_L63	0.0	0.014663342386484146	1234	503	412	699	182	62	3	fibroblast_stromal;myeloid;pericyte

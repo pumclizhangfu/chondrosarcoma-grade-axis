@@ -1,0 +1,16 @@
+role	hex	published_source	panel	provenance
+effect_negative_8	#034481	Crameri scientific colour maps v8 / Nature Communications 2020	vik RGB row 33	Exact RGB converted to hex from official vik.txt
+effect_negative_6	#307DA6	Crameri scientific colour maps v8 / Nature Communications 2020	vik RGB row 65	Exact RGB converted to hex from official vik.txt
+effect_negative_4	#94BED2	Crameri scientific colour maps v8 / Nature Communications 2020	vik RGB row 97	Exact RGB converted to hex from official vik.txt
+effect_negative_2	#CCDFE8	Crameri scientific colour maps v8 / Nature Communications 2020	vik RGB row 115	Exact RGB converted to hex from official vik.txt
+effect_zero	#FFFFFF	Crameri scientific colour maps; scientific diverging-map convention	vik midpoint	Pure-white zero anchor
+effect_positive_2	#E9CAB8	Crameri scientific colour maps v8 / Nature Communications 2020	vik RGB row 145	Exact RGB converted to hex from official vik.txt
+effect_positive_4	#CF8C66	Crameri scientific colour maps v8 / Nature Communications 2020	vik RGB row 177	Exact RGB converted to hex from official vik.txt
+effect_positive_6	#B3531F	Crameri scientific colour maps v8 / Nature Communications 2020	vik RGB row 208	Exact RGB converted to hex from official vik.txt
+effect_positive_8	#912D06	Crameri scientific colour maps v8 / Nature Communications 2020	vik RGB row 225	Exact RGB converted to hex from official vik.txt
+expected_reversal	#94BED2	Crameri scientific colour maps v8 / Nature Communications 2020	vik negative arm	Reused exact palette color
+expected_concordance	#E9CAB8	Crameri scientific colour maps v8 / Nature Communications 2020	vik positive arm	Reused exact palette color
+annotation_neutral	#EDEDED	Nicolle et al. Nature Communications 2019	Fig.4f neutral row	Exact published neutral
+family_neutral	#BEBEBE	Nicolle et al. Nature Communications 2019	Fig.4b neutral annotation	Exact published neutral
+ink	#000000	Nicolle et al. Nature Communications 2019	Fig.4 axes and labels	Exact published ink
+paper	#FFFFFF	Nicolle et al. Nature Communications 2019	Fig.4 background	Exact published paper

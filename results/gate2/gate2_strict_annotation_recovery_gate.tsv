@@ -1,0 +1,7 @@
+check	observed	expected	status
+frozen strict cells	22863	22863	PASS
+fresh strict cells	22863	22863	PASS
+strict cell IDs identical	True	True	PASS
+strict patients	6	6	PASS
+strict UMAP finite	True	True	PASS
+frozen unresolved cells	17	17	PASS

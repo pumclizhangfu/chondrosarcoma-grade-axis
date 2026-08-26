@@ -1,0 +1,10 @@
+cell_state_preliminary	patients_with_state	total_malignant_cells	minimum_cells_in_present_patient	maximum_cells_in_present_patient	passes_recurrence_3_patients
+ACAN+ cartilage	5	362	10	129	True
+CA9+ hypoxic cartilage	6	1359	12	575	True
+CILP+ cartilage	2	180	1	179	False
+COMP+ cartilage	6	3228	131	1178	True
+DDIT3+ stress cartilage	6	2172	105	907	True
+FGFBP2+ cartilage	6	1033	28	296	True
+MKI67+ cycling	6	582	5	297	True
+ribosomal cartilage I	6	648	8	291	True
+ribosomal cartilage II	6	544	12	255	True

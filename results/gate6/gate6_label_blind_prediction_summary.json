@@ -1,0 +1,17 @@
+{
+  "status": "LABEL_BLIND_PREDICTIONS_FROZEN_BEFORE_EXTERNAL_LABEL_MERGE",
+  "output_name": "gate6",
+  "external_dataset": "GSE299759",
+  "external_samples": 47,
+  "model": "frozen PCA5+Ridge; C=0.01; 30 genes; PCA5",
+  "count_transform": "unambiguous Ensembl-to-HGNC duplicate-symbol sum; CPM; log2(CPM+1)",
+  "cross_platform_transform": "within locked 47-sample cohort gene-wise z-score; ddof=0; grade-label blind",
+  "threshold": 0.5253035964688452,
+  "raw_probability_sha256": "4c55409098ce6b3ad00db0caab8242cd518e26a76e54f4bbdf5c163ba63ce1d8",
+  "calibrated_probability_sha256": "45aef3edf20232c69ed0ac4576db84f0954bc30168fa25d161724a16a9c48493",
+  "zscore_matrix_sha256": "775dfb0b036697b1c90d0c0e7998734835ed2bfbe98864370c3878daac6998ad",
+  "pc_score_matrix_sha256": "a79bf6b58acb35161155f63dd2a3fc98598e604ead95a00995d71a7c807fe964",
+  "direct_gene_replay_max_abs_difference": 1.1102230246251565e-16,
+  "grade_labels_loaded": false,
+  "external_model_revision_allowed": false
+}

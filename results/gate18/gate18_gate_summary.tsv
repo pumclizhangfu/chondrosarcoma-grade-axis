@@ -1,0 +1,12 @@
+item	value
+gate_status	COMPLETE_CORE_SIGNAL_LARGELY_CELL_CYCLE_LINKED
+development_n	56
+external_n	47
+bootstrap_iterations_per_model	2000
+residual_recurrent	FALSE
+development_raw_beta	1.25795482972489
+development_residual_beta	0.435383706529352
+development_residual_bh	0.173021711709866
+external_raw_beta	0.740585726656873
+external_residual_beta	0.245863247094767
+external_residual_bh	0.418575639913057

@@ -1,0 +1,2 @@
+scenario_id	finite_delta	outside_reference_range_values_after_clip	max_abs_delta	mean_abs_delta	elapsed_seconds
+cluster_real_FOXM1_KO_n3_dose1p5	True	0	0.3367977751062272	0.00010840551907689144	9.042469024658203

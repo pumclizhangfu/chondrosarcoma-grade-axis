@@ -1,0 +1,5 @@
+normalized_drug_name	target_gene	cross_gdsc_coverage	replicated_top_decile	strict_z_support	cross_platform_tier	gdsc_display_score	prism_n_models	prism_n_top_decile	cal78_gene_effect	cal78_dependency_probability	published_target_annotations
+DOXORUBICIN	TOP2A	False	False	False	NO_CROSS_PLATFORM_TIER	0.0673758865248227	1.0	0.0	-2.274710183919138	1.0	Anthracycline;nan;TOP2A
+PLK_6522	PLK1	False	False	False	NO_CROSS_PLATFORM_TIER	0.09309309309309309	NA	NA	-3.0651276863793027	1.0	PLK1, PLK2, PLK3;nan;nan
+MK1775	PLK1	False	False	False	NO_CROSS_PLATFORM_TIER	0.12290502793296089	1.0	0.0	-3.0651276863793027	1.0	nan;WEE1, PLK1;WEE1
+BI2536	PLK1	False	False	False	NO_CROSS_PLATFORM_TIER	0.4388888888888889	NA	NA	-3.0651276863793027	1.0	nan;PLK1, PLK2, PLK3;nan

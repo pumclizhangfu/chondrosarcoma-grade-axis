@@ -1,0 +1,17 @@
+{
+  "scenario_id": "whole_real_FOXM1_KO_n3_primary",
+  "candidate": "FOXM1",
+  "direction": "KO",
+  "grn_unit": "whole",
+  "randomized": false,
+  "n_propagation": 3,
+  "dose_policy": "primary",
+  "perturb_value": 0.0,
+  "celloracle_version": "0.20.0",
+  "cells": 5624,
+  "genes": 2000,
+  "random_seed": null,
+  "clip_delta_X": true,
+  "completed": true,
+  "elapsed_seconds": 11.498695850372314
+}

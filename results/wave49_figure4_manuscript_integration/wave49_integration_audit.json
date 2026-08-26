@@ -1,0 +1,21 @@
+{
+  "release": "Wave49 Figure 4 manuscript integration",
+  "figure4_wave": "Wave48",
+  "display_only": true,
+  "statistics_refit": false,
+  "figure4_pdf_sha256": "7b7b2545247d93e451aa2436683230aa59d4afb922005fde632bac133fd097a3",
+  "manuscript_sha256": "b11c4ae944de9ef1195dc5d2bbcfc86c97a54ec46daedd6b449995977c619aa9",
+  "figure_legends_sha256": "e0cb18e3a6858ef5c68791ee36b7a90f9ce8b497ee5038186c3538ceacc26e0e",
+  "checks": {
+    "wave48_all_figure_qc_pass": true,
+    "active_six_figure_outputs_exist": true,
+    "figure4_pdf_png_tiff_exist": true,
+    "all_panel_contract_sources_exist": true,
+    "figure4_legend_matches_wave48_panels": true,
+    "legacy_figure4_legend_removed": true,
+    "main_text_panel_citations_synced": true,
+    "figure4_declared_frozen_at_wave48": true,
+    "no_provisional_marker_in_figure4_legend": true,
+    "no_analysis_refit_in_wave48": true
+  }
+}

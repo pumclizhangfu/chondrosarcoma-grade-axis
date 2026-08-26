@@ -1,0 +1,9 @@
+{
+  "decision": "PASS",
+  "outer_split_id": "R20_F4",
+  "prediction_rows": 1243,
+  "runtime_seconds": 78.23443312500603,
+  "test_n": 11,
+  "workflow_passed": 113,
+  "workflow_rows": 113
+}

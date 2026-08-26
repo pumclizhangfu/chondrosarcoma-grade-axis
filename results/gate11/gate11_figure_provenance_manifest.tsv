@@ -1,0 +1,9 @@
+figure_id	file	sha256	status	prototype
+G11_F01	figures/gate11/G11_F01_patient_region_heatmap.png	19e07fb408f5e08e3d08c69bd2f6dbc4fe3b74d7a7152e1c9098cbd6e479828d	GENERATED	Xu et al. 2026 Fig.5A
+G11_F01	figures/gate11/G11_F01_patient_region_heatmap.pdf	581013aa587dc3848a05b08e6b18d8ac583c121ded23ce877447f440901d9f77	GENERATED	Xu et al. 2026 Fig.5A
+G11_F02	figures/gate11/G11_F02_patient_effect_bar.png	2b643e8257ef8bb4a399ec2f05c963679fb74ca80caa96f59ab70277e34273ca	GENERATED	Xu et al. 2026 Fig.5B
+G11_F02	figures/gate11/G11_F02_patient_effect_bar.pdf	bc4d4c3f204e7c25ec8b49174416712a8a084e156ff2046347d8187699e3abf6	GENERATED	Xu et al. 2026 Fig.5B
+G11_F03	figures/gate11/G11_F03_region_compartment_dotplot.png	54ea28c9469b0b7ae97378a90784ef1ce5b418e46f293c439b79ee55ac0756f6	GENERATED	Xu et al. 2026 Fig.1C
+G11_F03	figures/gate11/G11_F03_region_compartment_dotplot.pdf	949983f6b4a073edff777c09b5e4a635d13f55670331faaf0d178bc0f649f1c4	GENERATED	Xu et al. 2026 Fig.1C
+G11_F04	figures/gate11/G11_F04_p7_enrichment_bubble.png	2885cd1f25baceb8e0dc74eed83bd3e3d145962f76fdc2a1ba265dcd2ca3daed	GENERATED	Xu et al. 2026 Fig.3C-F
+G11_F04	figures/gate11/G11_F04_p7_enrichment_bubble.pdf	dfddc755a34c4026880e8553f9690a75134e1f2501fdca4562caacba6e8d91f5	GENERATED	Xu et al. 2026 Fig.3C-F

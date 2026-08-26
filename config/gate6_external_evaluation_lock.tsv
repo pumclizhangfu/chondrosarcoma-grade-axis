@@ -1,0 +1,14 @@
+parameter	locked_value	rationale
+external_cohort	GSE299759	one-time locked evaluation
+eligible_samples	47 conventional-central G2/G3: G2=29; G3=18	all other histologies excluded by frozen metadata
+model	frozen PCA5+Ridge; C=0.01; 30 genes; PCA5	no refitting or substitution
+count_normalization	CPM using all deterministically mapped genes, then log2(CPM+1)	label blind
+cross_platform_scaling	within locked 47-sample cohort gene-wise z-score; ddof=0	no joint ComBat and no grade-stratified scaling
+missing_gene	hard stop	no replacement after labels are visible
+zero_variance_gene	z-score set to 0 and flag	gene retained; no refit
+primary_metric	AUROC with 2000 stratified patient bootstrap CI	no model selection
+secondary_metrics	AUPRC, Brier, sensitivity, specificity, balanced accuracy, PPV, NPV	threshold fixed from development
+calibration	calibration plot/intercept/slope reported as evaluation only	no external recalibration
+threshold	0.5253035964688452	frozen development OOF Youden threshold
+primary_claim	external discrimination	calibration is exploratory under platform shift
+prohibited	feature/algorithm/hyperparameter/threshold selection; model revision; joint batch correction	one-time evaluation

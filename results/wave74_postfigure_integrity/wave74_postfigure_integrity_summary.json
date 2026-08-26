@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "checks": 11,
+  "checks_passed": 11,
+  "wave71_stage45_status_inherited": "PASS",
+  "wave71_manuscript_sha256": "a6b55ebae95eb491478c675686455abcb1ffb98f8a50520a1731b387b5e70564",
+  "current_manuscript_sha256": "a6b55ebae95eb491478c675686455abcb1ffb98f8a50520a1731b387b5e70564",
+  "wave71_figure_legend_sha256": "b36a61c230f3392e839e0cec9faa99a4c10f01025753daeeeaf05e847bd6cd25",
+  "current_figure_legend_sha256": "b36a61c230f3392e839e0cec9faa99a4c10f01025753daeeeaf05e847bd6cd25",
+  "figure_change_class": "display-only composition revision",
+  "full_reference_reaudit_required": false,
+  "reason": "The manuscript and figure-legend hashes are exact Wave71 matches; no prose, citation, claim, number, legend or scientific panel changed."
+}

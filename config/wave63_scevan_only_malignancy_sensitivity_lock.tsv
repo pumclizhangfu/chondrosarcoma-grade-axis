@@ -1,0 +1,22 @@
+section	parameter	locked_value	rationale	prohibited_change
+chronology	status	POST_EXTERNAL_REVIEW_REQUESTED_WAVE63	Added in response to the Wave62 external review before inspecting score outcomes	Do not call prespecified discovery or independent validation
+question	primary	Are patient-level P7/model30/core12 conclusions preserved when malignant cells are defined only by strict-cohort membership plus SCEVAN tumor status, without requiring cartilage-lineage or cycling identity?	Directly tests circularity from the primary identity requirement	Do not change the primary malignant definition retrospectively
+input	object	data/processed/GSE184118/GSE184118_gate3_programs_final.h5ad	Frozen Gate3 projection object containing both malignancy flags and P7 usage	Do not rerun SCEVAN, cNMF, integration or annotation
+input	primary_cells	strict_conventional_central == True AND primary_malignant == True	Original high-confidence definition	Do not redefine the reference after outcomes
+input	sensitivity_cells	strict_conventional_central == True AND sensitivity_malignant_scevan == True	SCEVAN-tumor-only definition requested by review	Do not require cartilage-lineage or cycling identity in this sensitivity
+input	biological_unit	patient	Six patients are the biological replicates	No cell-level grade P values
+input	count_layer	layers[counts]	Integer counts used for patient pseudobulk	Do not use imputed or integrated expression
+signature	model30	Exact genes and calibrated standardized-logit weights from results/gate5_final_model_freeze/gate5_frozen_pca5_ridge_gene_parameters.tsv	Replays the frozen Gate7 score	Do not retrain or reweight
+signature	core12	ASPM,CCNA2,CDCA8,CENPE,CENPF,CKAP2L,DEPDC1,KIF20A,NUSAP1,PLK1,SGO1,TOP2A; equal weights	Exact post-external explanatory core	Do not call independent validation
+signature	P7_top30	Ranks 1-30 for P7 in results/gate3/gse184118_cnmf_program_top_genes.tsv; equal weights	Frozen cNMF program summary	Do not select genes after viewing sensitivity results
+state	P7_high	Frozen cnmf_P7_high_usage, equivalent to P7 usage at least 0.10	Existing state definition	Do not search alternate thresholds
+pseudobulk	profile	Sum counts by patient and malignant definition, divide by summed per-cell total_counts, calculate log2(CPM+1)	Exact Gate7 construction	Do not average cell-level scores
+normalization	reference	Derive gene means and population SDs across the six primary-definition patient pseudobulks and apply unchanged to both definitions	Preserves the Gate7 reference and prevents sensitivity-specific rescaling from hiding change	Do not standardize the sensitivity set separately
+score	model30	Weighted standardized-gene score divided by the sum of absolute frozen weights	Exact Gate7 formula	No probability or clinical threshold interpretation
+score	core12_and_P7_top30	Unweighted mean of standardized signature genes	Transparent frozen gene-set score	No outcome-derived weighting
+inference	high_low	High minus low patient mean with exact two-sided enumeration of all ten allocations among the five low/high patients	Patient-level small-n inference	Intermediate patient is not reassigned
+inference	ordinal	Exact two-sided Spearman permutation across all six low/intermediate/high patients	Secondary ordinal summary	Do not treat grades as longitudinal time
+comparison	definition_delta	Sensitivity minus primary within each patient and sensitivity-effect divided by primary-effect	Quantifies dependence on malignant-cell definition	Do not assign cell-level uncertainty
+decision	directional_robustness	ROBUST_DIRECTIONALLY only if the sensitivity high-minus-low effects for model30, core12 and P7-top30 are all positive and match the primary directions; otherwise SENSITIVE_TO_MALIGNANT_DEFINITION	Conservative multi-signature check	Do not select a favorable signature alone
+interpretation	ceiling	Six-patient post-external sensitivity; exact P cannot be below 0.10 for the five-patient high-low allocation	Prevents false confirmation language	No validation, causal, trajectory or progression claim
+visual	allowed	Published patient-level paired-score or compact effect-forest grammar after a prototype is registered	Keeps the result supplementary and patient-centered	No cell-replicate violin, novel diagram or decorative composite

@@ -1,0 +1,5 @@
+figure_id	file	plot_type	published_source	palette_file	source_table	status
+G18_F01	G18_F01_raw_cycle_residual_forest.png	coefficient forest plot	Nicolle et al. Nature Communications 2019 Fig.4f	config/gate18_published_palette.tsv	results/gate18/gate18_coefficient_forest_source.tsv	GENERATED_BY_LOCKED_CONTRACT
+G18_F01	G18_F01_raw_cycle_residual_forest.pdf	coefficient forest plot	Nicolle et al. Nature Communications 2019 Fig.4f	config/gate18_published_palette.tsv	results/gate18/gate18_coefficient_forest_source.tsv	GENERATED_BY_LOCKED_CONTRACT
+G18_F02	G18_F02_residual_core12_by_grade.png	grouped boxplot with all observations	Nicolle et al. Nature Communications 2019 Fig.4c-d	config/gate18_published_palette.tsv	results/gate18/gate18_residual_boxplot_source.tsv	GENERATED_BY_LOCKED_CONTRACT
+G18_F02	G18_F02_residual_core12_by_grade.pdf	grouped boxplot with all observations	Nicolle et al. Nature Communications 2019 Fig.4c-d	config/gate18_published_palette.tsv	results/gate18/gate18_residual_boxplot_source.tsv	GENERATED_BY_LOCKED_CONTRACT

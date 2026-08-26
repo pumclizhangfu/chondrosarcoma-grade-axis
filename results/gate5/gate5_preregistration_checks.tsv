@@ -1,0 +1,16 @@
+check	observed	required	status
+workflow_rows	113	113	PASS
+unique_workflow_labels	113	113	PASS
+classifier_families	12	12	PASS
+standalone_workflows	22	22	PASS
+selector_classifier_workflows	91	91	PASS
+outer_splits	100	100	PASS
+inner_splits	400	400	PASS
+sample_test_appearances	min=20;max=20	20 each	PASS
+outer_group_overlap	0	0	PASS
+inner_group_overlap	0	0	PASS
+outer_test_missing_class	0	0	PASS
+inner_validation_missing_class	0	0	PASS
+development_qc_sensitivity_sample	NY006	NY006	PASS
+external_count_matrix_loaded	0	0	PASS
+model_fits_executed	0	0	PASS

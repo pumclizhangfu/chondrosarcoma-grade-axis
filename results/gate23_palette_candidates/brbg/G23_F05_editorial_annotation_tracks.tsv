@@ -1,0 +1,7 @@
+contrast_id	x	target	cell_line_display	mode	expectation_display
+GSE156565_HIF1A	1	HIF1A	SW1353	KD	Reversal
+GSE156565_EPAS1	2	EPAS1	SW1353	KD	Reversal
+GSE248490_SIRT1	3	SIRT1	SW1353	KD	Reversal
+GSE289237_HMGA2	4	HMGA2	SW1353	OE	Concord.
+GSE261434_L2975	5	Enasidenib	L2975	Drug	Reversal
+GSE261434_SW1353	6	Enasidenib	SW1353	Drug	Reversal

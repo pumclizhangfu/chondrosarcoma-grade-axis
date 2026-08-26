@@ -1,0 +1,19 @@
+{
+  "official_guideline": "https://link.springer.com/journal/12967/submission-guidelines",
+  "official_rules": {
+    "multipanel_single_file": true,
+    "title_max_words": 15,
+    "legend_max_words": 300,
+    "full_width_mm": 170,
+    "figure_plus_legend_max_height_mm": 225,
+    "approximate_raster_dpi": 300,
+    "minimum_line_width_pt": 0.25,
+    "fonts_embedded": true,
+    "file_max_MB": 10
+  },
+  "pass": 7,
+  "action_required": 0,
+  "height_actions": [],
+  "font_actions": [],
+  "unresolved_jtm_composite": []
+}

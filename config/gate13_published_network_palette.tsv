@@ -1,0 +1,10 @@
+palette_id	role	hex	published_source	figure_panel	extraction_note
+AU2026_multivenn_salmon	multi_venn_source_1	#CFA1A1	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.8B	Sampled from rendered PDF panel pixels
+AU2026_multivenn_blue	multi_venn_source_2	#8FB7C1	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.8B	Sampled from rendered PDF panel pixels
+AU2026_multivenn_green	multi_venn_source_3	#B1E3DA	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.8B	Sampled from rendered PDF panel pixels
+AU2026_multivenn_lavender	multi_venn_source_4	#C5CBDB	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.8B	Sampled from rendered PDF panel pixels
+AU2026_function_coexpression	functional_relation_coexpression	#D3B9D4	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.8F	Sampled from rendered PDF panel pixels
+AU2026_function_domain	functional_relation_shared_domain	#D8D19E	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.8F	Sampled from rendered PDF legend pixels; reserved if a source exists
+AU2026_function_red	functional_category_1	#965F5D	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.8F	Sampled from rendered PDF node pixels
+AU2026_function_purple	functional_category_2	#8979D1	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.8F	Sampled from rendered PDF legend pixels
+AU2026_function_teal	functional_category_3	#91C9C6	Xu et al. Journal of Translational Medicine 2026;24:267 doi:10.1186/s12967-025-07621-w	Fig.8F	Sampled from rendered PDF legend pixels

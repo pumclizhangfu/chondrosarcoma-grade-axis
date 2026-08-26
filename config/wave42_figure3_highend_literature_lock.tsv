@@ -1,0 +1,8 @@
+component	locked_design	published_basis	color_contract	analysis_values_changed
+overall	Primary A-B row; compact C-D row; full-width E summary; short headings only	Nature/Cell multi-panel hierarchy using the already locked panel prototypes	White canvas; dark ink; no decorative backgrounds	False
+A	Patient-point probability box plot	Guler et al. Nature Communications 2020 Fig.4c/f	G2 #C1C1C1; G3 #A63C1C from Xu et al. JTM 2026; points #404040	False
+B	ROC with bootstrap envelope	Bock et al. Nature Communications 2024 Fig.2	Model #009671; band #C0DCD5; diagonal #8C8C8C	False
+C	Count-annotated confusion matrix	Gate6 standard published operating-point grammar	Sequential white-#C0DCD5-#009671 derived only from the locked Bock palette	False
+D	Post-hoc within-sample ROC	Xu et al. 2026 classifier ROC convention	Curve #2166AC; diagonal #737373	False
+E	Open grouped table-forest with study squares, contextual open squares and REML-HK diamonds	Nicolle et al. Nature Communications 2019 Fig.4f plus standard Cochrane/metafor forest conventions	Primary bulk #009671; contextual #6F6F6F; pooled #111111; pooled band #E8E8E8; context band #F7F7F7	False
+accessibility	Sequential color only for quantitative counts; category identity also encoded by solid/open/diamond glyphs	Crameri et al. Nature Communications 2020; standard forest conventions	Grayscale rendering required and exported	False

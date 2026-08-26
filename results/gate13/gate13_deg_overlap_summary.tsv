@@ -1,0 +1,8 @@
+contrast_id	candidate	dataset	disease_DEGs	drug_DEGs	overlap	overlap_opposite	overlap_same	opposite_fraction	qc_evaluable
+YM155_0.0007_6H	Sepantronium bromide	GSE96760	192	0	0	0	0	NA	TRUE
+YM155_0.00006_6H	Sepantronium bromide	GSE96760	192	0	0	0	0	NA	TRUE
+YM155_0.0007_24H	Sepantronium bromide	GSE96760	192	0	0	0	0	NA	TRUE
+YM155_0.00006_24H	Sepantronium bromide	GSE96760	192	0	0	0	0	NA	TRUE
+FORETINIB_0.214_6H	Foretinib	GSE96760	192	78	2	2	0	1	TRUE
+FORETINIB_0.214_24H	Foretinib	GSE96760	192	5	0	0	0	NA	TRUE
+SANGIVAMYCIN_2_24H	Sangivamycin	GSE13477	192	3218	60	42	18	0.7	TRUE

@@ -1,0 +1,6 @@
+random_seed	analysis_name	selected_cells	patients	genes	input_path	hvg_file	selected_k	nmf_replicates	grade_labels_used
+20260819	GSE184118_balanced_seed_20260819	5445	6	18126	data/interim/GSE184118/gate3_alternate_draws/GSE184118_balanced_seed_20260819_counts.h5ad	results/gate3/cnmf/GSE184118_balanced/GSE184118_balanced.overdispersed_genes.txt	7	50	False
+20260820	GSE184118_balanced_seed_20260820	5445	6	18126	data/interim/GSE184118/gate3_alternate_draws/GSE184118_balanced_seed_20260820_counts.h5ad	results/gate3/cnmf/GSE184118_balanced/GSE184118_balanced.overdispersed_genes.txt	7	50	False
+20260821	GSE184118_balanced_seed_20260821	5445	6	18126	data/interim/GSE184118/gate3_alternate_draws/GSE184118_balanced_seed_20260821_counts.h5ad	results/gate3/cnmf/GSE184118_balanced/GSE184118_balanced.overdispersed_genes.txt	7	50	False
+20260822	GSE184118_balanced_seed_20260822	5445	6	18126	data/interim/GSE184118/gate3_alternate_draws/GSE184118_balanced_seed_20260822_counts.h5ad	results/gate3/cnmf/GSE184118_balanced/GSE184118_balanced.overdispersed_genes.txt	7	50	False
+20260823	GSE184118_balanced_seed_20260823	5445	6	18126	data/interim/GSE184118/gate3_alternate_draws/GSE184118_balanced_seed_20260823_counts.h5ad	results/gate3/cnmf/GSE184118_balanced/GSE184118_balanced.overdispersed_genes.txt	7	50	False

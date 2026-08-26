@@ -1,0 +1,50 @@
+reference_number	search_query	crossref_url	pubmed_url	doi	crossref_found	pubmed_found	title_match	year_match	retraction_clear	citation_occurrences	note	verdict
+1	10.1002/1097-0142(197708)40:2<818::AID-CNCR2820400234>3.0.CO;2-B	https://api.crossref.org/works/10.1002/1097-0142(197708)40:2<818::AID-CNCR2820400234>3.0.CO;2-B		10.1002/1097-0142(197708)40:2<818::AID-CNCR2820400234>3.0.CO;2-B	True	False	True	True	True	1		VERIFIED
+2	10.2106/JBJS.F.01530	https://api.crossref.org/works/10.2106/JBJS.F.01530		10.2106/JBJS.F.01530	True	False	True	True	True	1		VERIFIED
+3	10.1038/s41416-024-02868-4	https://api.crossref.org/works/10.1038/s41416-024-02868-4	https://pubmed.ncbi.nlm.nih.gov/39550489/	10.1038/s41416-024-02868-4	True	True	True	True	True	2		VERIFIED
+4	10.1002/path.2913	https://api.crossref.org/works/10.1002/path.2913		10.1002/path.2913	True	False	True	True	True	1		VERIFIED
+5	10.1038/ng.2668	https://api.crossref.org/works/10.1038/ng.2668	https://pubmed.ncbi.nlm.nih.gov/23770606/	10.1038/ng.2668	True	True	True	True	True	1		VERIFIED
+6	10.1038/s41467-019-12525-7	https://api.crossref.org/works/10.1038/s41467-019-12525-7	https://pubmed.ncbi.nlm.nih.gov/31604924/	10.1038/s41467-019-12525-7	True	True	True	True	True	3		VERIFIED
+7	10.1038/s41467-020-18817-7	https://api.crossref.org/works/10.1038/s41467-020-18817-7	https://pubmed.ncbi.nlm.nih.gov/33024108/	10.1038/s41467-020-18817-7	True	True	True	True	True	2		VERIFIED
+8	10.1038/s41416-021-01695-1	https://api.crossref.org/works/10.1038/s41416-021-01695-1	https://pubmed.ncbi.nlm.nih.gov/35017658/	10.1038/s41416-021-01695-1	True	True	True	True	True	1		VERIFIED
+9	10.1038/s42003-024-05790-w	https://api.crossref.org/works/10.1038/s42003-024-05790-w	https://pubmed.ncbi.nlm.nih.gov/38267611/	10.1038/s42003-024-05790-w	True	True	True	True	True	3		VERIFIED
+10	10.3390/ijms27125307	https://api.crossref.org/works/10.3390/ijms27125307	https://pubmed.ncbi.nlm.nih.gov/42353027/	10.3390/ijms27125307	True	True	True	True	True	2		VERIFIED
+11	10.1016/j.modpat.2025.100894	https://api.crossref.org/works/10.1016/j.modpat.2025.100894		10.1016/j.modpat.2025.100894	True	False	True	True	True	1		VERIFIED
+12	10.1136/annrheumdis-2017-212863	https://api.crossref.org/works/10.1136/annrheumdis-2017-212863	https://pubmed.ncbi.nlm.nih.gov/30026257/	10.1136/annrheumdis-2017-212863	True	True	True	True	True	2		VERIFIED
+13	10.1158/2326-6066.CIR-25-1016	https://api.crossref.org/works/10.1158/2326-6066.CIR-25-1016	https://pubmed.ncbi.nlm.nih.gov/41719158/	10.1158/2326-6066.CIR-25-1016	True	True	True	True	True	3		VERIFIED
+14	10.12688/f1000research.73600.2	https://api.crossref.org/works/10.12688/f1000research.73600.2	https://pubmed.ncbi.nlm.nih.gov/35814628/	10.12688/f1000research.73600.2	True	True	True	True	True	1	Version 2 was published in 2022; PubMed retains the initial 2021 article year.	VERIFIED
+15	10.1186/s13059-017-1382-0	https://api.crossref.org/works/10.1186/s13059-017-1382-0	https://pubmed.ncbi.nlm.nih.gov/29409532/	10.1186/s13059-017-1382-0	True	True	True	True	True	1		VERIFIED
+16	10.1038/s41592-019-0619-0	https://api.crossref.org/works/10.1038/s41592-019-0619-0	https://pubmed.ncbi.nlm.nih.gov/31740819/	10.1038/s41592-019-0619-0	True	True	True	True	True	1		VERIFIED
+17	10.1038/s41592-021-01336-8	https://api.crossref.org/works/10.1038/s41592-021-01336-8	https://pubmed.ncbi.nlm.nih.gov/34949812/	10.1038/s41592-021-01336-8	True	True	True	True	True	1		VERIFIED
+18	10.1038/s41467-023-36790-9	https://api.crossref.org/works/10.1038/s41467-023-36790-9	https://pubmed.ncbi.nlm.nih.gov/36841879/	10.1038/s41467-023-36790-9	True	True	True	True	True	1		VERIFIED
+19	10.1038/s41467-025-62359-9	https://api.crossref.org/works/10.1038/s41467-025-62359-9	https://pubmed.ncbi.nlm.nih.gov/41038850/	10.1038/s41467-025-62359-9	True	True	True	True	True	1		VERIFIED
+20	10.7554/eLife.43803	https://api.crossref.org/works/10.7554/eLife.43803	https://pubmed.ncbi.nlm.nih.gov/31282856/	10.7554/eLife.43803	True	True	True	True	True	1		VERIFIED
+21	10.1186/s12967-025-07621-w	https://api.crossref.org/works/10.1186/s12967-025-07621-w	https://pubmed.ncbi.nlm.nih.gov/41580850/	10.1186/s12967-025-07621-w	True	True	True	True	True	1		VERIFIED
+22	10.1186/1471-2105-7-91	https://api.crossref.org/works/10.1186/1471-2105-7-91	https://pubmed.ncbi.nlm.nih.gov/16504092/	10.1186/1471-2105-7-91	True	True	True	True	True	1		VERIFIED
+23	10.1136/bmj-2023-078378	https://api.crossref.org/works/10.1136/bmj-2023-078378	https://pubmed.ncbi.nlm.nih.gov/38626948/	10.1136/bmj-2023-078378	True	True	True	True	True	1		VERIFIED
+24	10.1136/bmj-2024-082505	https://api.crossref.org/works/10.1136/bmj-2024-082505	https://pubmed.ncbi.nlm.nih.gov/40127903/	10.1136/bmj-2024-082505	True	True	True	True	True	1		VERIFIED
+25	10.1093/bioinformatics/bty916	https://api.crossref.org/works/10.1093/bioinformatics/bty916		10.1093/bioinformatics/bty916	True	False	True	True	True	1		VERIFIED
+26	10.1016/j.patter.2022.100434	https://api.crossref.org/works/10.1016/j.patter.2022.100434	https://pubmed.ncbi.nlm.nih.gov/35510185/	10.1016/j.patter.2022.100434	True	True	True	True	True	1		VERIFIED
+27	10.1038/s41586-022-05688-9	https://api.crossref.org/works/10.1038/s41586-022-05688-9	https://pubmed.ncbi.nlm.nih.gov/36755098/	10.1038/s41586-022-05688-9	True	True	True	True	True	1		VERIFIED
+28	10.1186/1471-2288-14-25	https://api.crossref.org/works/10.1186/1471-2288-14-25	https://pubmed.ncbi.nlm.nih.gov/24548571/	10.1186/1471-2288-14-25	True	True	True	True	True	1		VERIFIED
+29	10.1101/gr.240663.118	https://api.crossref.org/works/10.1101/gr.240663.118	https://pubmed.ncbi.nlm.nih.gov/31340985/	10.1101/gr.240663.118	True	True	True	True	True	1		VERIFIED
+30	10.1038/s41467-017-02391-6	https://api.crossref.org/works/10.1038/s41467-017-02391-6	https://pubmed.ncbi.nlm.nih.gov/29295995/	10.1038/s41467-017-02391-6	True	True	True	True	True	1		VERIFIED
+31	10.1093/bioadv/vbac016	https://api.crossref.org/works/10.1093/bioadv/vbac016	https://pubmed.ncbi.nlm.nih.gov/36699385/	10.1093/bioadv/vbac016	True	True	True	True	True	1		VERIFIED
+32	10.1371/journal.pcbi.1001057	https://api.crossref.org/works/10.1371/journal.pcbi.1001057	https://pubmed.ncbi.nlm.nih.gov/21283776/	10.1371/journal.pcbi.1001057	True	True	True	True	True	1		VERIFIED
+33	10.1186/s13059-016-1070-5	https://api.crossref.org/works/10.1186/s13059-016-1070-5	https://pubmed.ncbi.nlm.nih.gov/27765066/	10.1186/s13059-016-1070-5	True	True	True	True	True	1		VERIFIED
+34	10.1186/s13059-017-1349-1	https://api.crossref.org/works/10.1186/s13059-017-1349-1	https://pubmed.ncbi.nlm.nih.gov/29141660/	10.1186/s13059-017-1349-1	True	True	True	True	True	1		VERIFIED
+35	10.7554/eLife.26476	https://api.crossref.org/works/10.7554/eLife.26476	https://pubmed.ncbi.nlm.nih.gov/29130882/	10.7554/eLife.26476	True	True	True	True	True	1		VERIFIED
+36	10.1038/s41467-022-30755-0	https://api.crossref.org/works/10.1038/s41467-022-30755-0	https://pubmed.ncbi.nlm.nih.gov/35680885/	10.1038/s41467-022-30755-0	True	True	True	True	True	1		VERIFIED
+37	10.1038/s41467-021-21246-9	https://api.crossref.org/works/10.1038/s41467-021-21246-9	https://pubmed.ncbi.nlm.nih.gov/33597522/	10.1038/s41467-021-21246-9	True	True	True	True	True	1		VERIFIED
+38	10.1186/s13059-021-02540-7	https://api.crossref.org/works/10.1186/s13059-021-02540-7	https://pubmed.ncbi.nlm.nih.gov/34930405/	10.1186/s13059-021-02540-7	True	True	True	True	True	1		VERIFIED
+39	10.1016/j.cell.2016.06.017	https://api.crossref.org/works/10.1016/j.cell.2016.06.017	https://pubmed.ncbi.nlm.nih.gov/27397505/	10.1016/j.cell.2016.06.017	True	True	True	True	True	1		VERIFIED
+40	10.1038/s43018-019-0018-6	https://api.crossref.org/works/10.1038/s43018-019-0018-6	https://pubmed.ncbi.nlm.nih.gov/32613204/	10.1038/s43018-019-0018-6	True	True	True	True	True	1		VERIFIED
+41	10.1093/nar/gkv007	https://api.crossref.org/works/10.1093/nar/gkv007	https://pubmed.ncbi.nlm.nih.gov/25605792/	10.1093/nar/gkv007	True	True	True	True	True	1		VERIFIED
+42	10.1016/j.cell.2017.10.049	https://api.crossref.org/works/10.1016/j.cell.2017.10.049	https://pubmed.ncbi.nlm.nih.gov/29195078/	10.1016/j.cell.2017.10.049	True	True	True	True	True	1		VERIFIED
+43	10.1093/biomet/81.3.515	https://api.crossref.org/works/10.1093/biomet/81.3.515		10.1093/biomet/81.3.515	True	False	True	True	True	1		VERIFIED
+44	10.1093/bioinformatics/btu049	https://api.crossref.org/works/10.1093/bioinformatics/btu049	https://pubmed.ncbi.nlm.nih.gov/24478339/	10.1093/bioinformatics/btu049	True	True	True	True	True	1		VERIFIED
+45	10.1016/j.cels.2015.12.004	https://api.crossref.org/works/10.1016/j.cels.2015.12.004	https://pubmed.ncbi.nlm.nih.gov/26771021/	10.1016/j.cels.2015.12.004	True	True	True	True	True	1		VERIFIED
+46	10.1001/jama.2021.18236	https://api.crossref.org/works/10.1001/jama.2021.18236		10.1001/jama.2021.18236	True	False	True	True	True	1		VERIFIED
+47	10.1371/journal.pgen.1004383	https://api.crossref.org/works/10.1371/journal.pgen.1004383	https://pubmed.ncbi.nlm.nih.gov/24830394/	10.1371/journal.pgen.1004383	True	True	True	True	True	1		VERIFIED
+48	10.1016/j.bulcan.2024.07.013	https://api.crossref.org/works/10.1016/j.bulcan.2024.07.013		10.1016/j.bulcan.2024.07.013	True	False	True	True	True	1		VERIFIED
+49	10.3390/ijms26041542	https://api.crossref.org/works/10.3390/ijms26041542	https://pubmed.ncbi.nlm.nih.gov/40004005/	10.3390/ijms26041542	True	True	True	True	True	1		VERIFIED

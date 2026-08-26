@@ -1,0 +1,3 @@
+candidate	promoter_target_n_in_2000	promoter_core_target_n	promoter_core_targets	coverage_hard_stop_pass
+FOXM1	167	1	DEPDC1	True
+MYC	1466	11	ASPM,CDCA8,CENPE,CENPF,CKAP2L,DEPDC1,KIF20A,NUSAP1,PLK1,SGO1,TOP2A	True

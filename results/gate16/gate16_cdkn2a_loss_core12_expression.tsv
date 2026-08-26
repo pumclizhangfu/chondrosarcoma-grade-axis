@@ -1,0 +1,2 @@
+n	loss_n	nonloss_n	adjusted_score_difference	se	t	p	interpretation
+55	20	35	0.721022515893003	0.257594536036626	2.79905982085926	0.00741079772988316	descriptive CDKN2A-only feature; not core12 gene-level CNV

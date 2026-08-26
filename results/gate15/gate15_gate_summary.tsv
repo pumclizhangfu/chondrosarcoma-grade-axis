@@ -1,0 +1,14 @@
+item	value
+gate_status	PASS_PRIMARY_EXPLORATORY_LOW_EVENTS
+primary_core12_hr_per_sd	2.076171
+primary_core12_ci95	1.193323 to 3.612173
+primary_core12_p	0.0097240291
+primary_ph_p	0.3695137
+grade_g3_vs_g2_hr	2.752496
+grade_p	0.1101361
+km_logrank_p	0.024717997
+harrell_c_apparent	0.754011
+harrell_c_optimism_corrected	0.748136
+core12_genes_bh_lt_0.05	12
+clinical_genomics_bh_lt_0.05	0
+rmst_status	NOT_TRIGGERED_PH_NOT_REJECTED

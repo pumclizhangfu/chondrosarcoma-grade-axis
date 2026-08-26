@@ -1,0 +1,4 @@
+cohort	secondary_bin_G2_mean	secondary_bin_G3_mean	secondary_bin_mean_difference_G3_minus_G2	secondary_bin_exact_two_sided_permutation_p	cdkn2a_loss_G2_n	cdkn2a_loss_G2_total	cdkn2a_loss_G3_n	cdkn2a_loss_G3_total	cdkn2a_loss_fisher_two_sided_p
+primary_n10	59.6719144801	71.1486880467	11.4767735666	0.174603174603	2	5	4	5	0.52380952381
+sensitivity1_n12	59.6719144801	68.267110926	8.59519644593	0.310606060606	2	5	6	7	0.222222222222
+sensitivity2_n13	64.1872367995	68.267110926	4.07987412653	0.635198135198	2	6	6	7	0.102564102564

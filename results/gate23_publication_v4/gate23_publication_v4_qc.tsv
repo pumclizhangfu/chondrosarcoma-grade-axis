@@ -1,0 +1,14 @@
+check	pass
+G23_F01_all_frozen_rows_retained	TRUE
+G23_F02_all_frozen_rows_retained	TRUE
+G23_F03_all_frozen_rows_retained	TRUE
+G23_F04_all_frozen_rows_retained	TRUE
+G23_F05_all_frozen_rows_retained	TRUE
+G23_F01_raw_effects_unchanged	TRUE
+G23_F02_raw_effects_unchanged	TRUE
+G23_F03_raw_statistics_unchanged	TRUE
+G23_F04_raw_effects_unchanged	TRUE
+G23_F05_raw_effects_unchanged	TRUE
+G23_F05_missing_cells_explicitly_tiled	TRUE
+G23_F05_color_cap_is_symmetric	TRUE
+all_18_publication_files_exist	TRUE

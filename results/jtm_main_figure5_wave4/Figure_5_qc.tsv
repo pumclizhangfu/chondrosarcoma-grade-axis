@@ -1,0 +1,14 @@
+check	pass	observed
+patient_source_rows_retained	TRUE	34
+patient_grid_complete	TRUE	34
+perturbation_source_rows_retained	TRUE	172
+perturbation_full_grid_complete	TRUE	180
+perturbation_missing_cells_explicit_NA	TRUE	8
+patient_effects_unchanged	TRUE	unchanged
+perturbation_effects_unchanged	TRUE	unchanged
+symmetric_patient_color_scale	TRUE	-1.4 to +1.4
+symmetric_perturbation_color_scale	TRUE	-8 to +8
+minimum_declared_text_at_least_6pt	TRUE	6.52
+composite_width_170mm	TRUE	170
+composite_height_not_over_225mm	TRUE	225
+all_output_files_exist	TRUE	9

@@ -1,0 +1,22 @@
+section	parameter	frozen_value	rationale	prohibited_change
+population	primary	E-MTAB-7263/E-MTAB-7264 matched conventional central G2/G3 samples	Exact same-tumor methylation-expression comparison	No inclusion of G1,benign,dedifferentiated,or unmatched samples
+asset	idat_scope	112 Red/Green IDATs for the frozen 56 G2/G3 samples from EMBL-EBI BioStudies	Avoids downloading or analyzing out-of-scope histologies	No phenotype-dependent sample replacement
+asset	known_repository_failure	LY019 Red IDAT official HTTP object is 4096 bytes while API metadata declares 8095241; exclude LY019 only if minfi cannot parse the pair	Externally verifiable repository truncation	No silent QC deletion
+preprocess	method	minfi preprocessIllumina with background correction and control normalization; beta for display and M-values for testing	Matches a published reanalysis of E-MTAB-7263 and retains standard statistical scale	No result-dependent normalization
+sample_qc	failure_rule	Exclude sample if more than 1 percent of probes have detection P greater than 0.01; repository-truncated pairs are not loaded	Published 450K QC convention	No grade-specific QC threshold
+probe_qc	detection	Retain probes with detection P less than 0.01 in every retained sample	Strict matched-cohort reliability	No post-result relaxation
+probe_qc	biological_masks	Remove chrX/chrY and probes with annotated CpG- or SBE-overlapping SNP at any reported MAF	Reduces sex and hybridization artifacts	No phenotype-informed probe removal
+annotation	version	IlluminaHumanMethylation450kanno.ilmn12.hg19 0.6.1 and manifest 0.4.0 from Bioconductor 3.23	Pinned official annotation	No mixed genome build
+promoter	definition	Any UCSC_RefGene_Group annotation containing TSS1500,TSS200,5UTR,or 1stExon and an exact HGNC core12 gene symbol	Frozen before effect scan	No gene-specific promoter widening
+primary_feature	gene_level	For each core12 gene, average retained promoter-probe M-values per sample; beta mean used only for display	Stable interpretable promoter summary	No best-CpG selection as gene result
+secondary_feature	p7_top30	Frozen Gate 3 P7 ranks 1-30 from results/gate3/gse184118_cnmf_program_top_genes.tsv; promoter-gene summaries and BH within the fixed 30-gene family	Orthogonal single-cell proliferation program fixed before methylation effects	No extension beyond rank 30 or result-driven replacement
+primary_model	grade	limma gene-level promoter M-value model adjusted for IDAT chip plus G3 versus G2; BH across 12 genes	Controls direct array batch while retaining degrees of freedom	No center and chip joint rank-deficient model
+sensitivity	grade_models	Center-adjusted grade model and chip-plus-IDH-status-adjusted grade model	Tests clinical and IDH robustness	No sensitivity promoted over primary when more favorable
+secondary_feature	cpg_level	All retained frozen core12 promoter CpGs using the same chip-adjusted limma model; BH across CpGs	Locates probe-level contributors	No significance-only reporting
+cross_omics	primary	Spearman correlation of promoter mean beta with matched gene expression across retained samples; BH across 12 genes	Distribution-robust matched association	No outcome-tuned transformation
+cross_omics	sensitivity	Spearman correlation after residualizing methylation on chip and expression on center	Checks technical/collection structure	No claim of causal mediation
+positive_control	idh	CpG-island median beta association with IDH mutant versus wild type adjusted for chip	Original study reports IDH-associated global hypermethylation	Positive control failure must be reported
+cnv	gene_level	NOT_EVALUABLE if BioStudies E-MTAB-8213 lacks CART_SNP_FinalReport_NE.txt or processed gene-level copy-number matrix	Prevents fabrication from SDRF pointer	No core12 CNV inference from CDKN2A only
+cnv	available_feature	CDKN2A.CN 0 normal,-1 loss,-2 homozygous deletion; compare core12 expression score by loss/nonloss as descriptive secondary evidence	Explicitly documented in Supplementary Data 1	No genome-wide dosage language
+support	methylation_expression	Gene requires primary grade methylation BH<0.05 plus matched expression correlation BH<0.05 with inverse direction for silencing or coherent stated direction	Multi-layer convergence criterion	No single-layer mechanistic claim
+figures	palette	Shimada 2022 Fig.2 exact salmon #EB6F68, cyan #00B2B6, charcoal #36383A; Nicolle 2019 Fig.4 palette for multiomics heatmap	Direct published pixel recovery	No new colors or automatic palette

@@ -1,0 +1,6 @@
+permutation_id	outer_split_id	selected_workflow_id	selected_label	selected_inner_auc	selected_inner_brier	selected_inner_auprc	selected_inner_feature_count	selected_inner_feature_stability	best_parameter_json	outer_final_feature_count	calibration_intercept	calibration_slope	outer_fit_warning_count	higher_ranked_outer_failures	higher_ranked_outer_failure_messages
+P190	P190_F1	ML092	Stepglm (backward)+GBM	0.5955334987593053	0.24919767430773862	0.3672073508711439	7.0	0.0	"{""learning_rate"":0.03,""max_depth"":2,""min_samples_leaf"":2,""n_estimators"":50}"	7	-0.6846602133209831	0.21747509858836547	0	0	
+P190	P190_F2	ML053	RF+XGBoost	0.6474654377880185	0.2592391147999189	0.40574211248778097	10.0	0.08611397775484464	"{""learning_rate"":0.1,""max_depth"":2,""n_estimators"":100,""subsample"":0.8}"	10	-0.45251992359595544	0.23831071694245884	0	0	
+P190	P190_F3	ML018	plsRglm	0.6013824884792627	0.2672248448480473	0.40561295138581377	30.0	0.10901782196834477	"{""n_components"":1}"	30	-0.617867374756719	0.08833555444527953	0	0	
+P190	P190_F4	ML045	RF+Stepglm (forward)	0.8317972350230415	0.21881869177623972	0.6104592826206243	4.0	0.25099206349206343	{}	5	-0.7968003829300649	0.09575814629332235	6	0	
+P190	P190_F5	ML001	Lasso	0.7475961538461539	0.2240738817948859	0.5131101613100433	13.5	0.06721322537112011	"{""C"":1.0}"	13	-0.4068469417588341	0.32396774683602103	0	0	

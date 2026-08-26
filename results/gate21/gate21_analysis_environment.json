@@ -1,0 +1,13 @@
+{
+  "timestamp_utc": "2026-08-21 01:42:03 UTC",
+  "R": "R version 4.6.1 (2026-06-24)",
+  "seed": 210303334,
+  "permutations": 100000,
+  "bootstraps": 10000,
+  "packages": {
+    "ggplot2": "4.0.3",
+    "sandwich": "3.1.1",
+    "lmtest": "0.9.40",
+    "metafor": "5.0.1"
+  }
+}

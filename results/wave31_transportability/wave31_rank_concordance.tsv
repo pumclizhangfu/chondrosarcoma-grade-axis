@@ -1,0 +1,6 @@
+measure	estimate	ci_low	ci_high
+Spearman rho	0.9339731729879741	0.8590777037124924	0.9662462417181631
+Kendall tau-b	0.7909343200740057	0.6985736875254054	0.8636395888879331
+Median absolute patient-rank shift	2.0		
+Maximum absolute patient-rank shift	13.0		
+Proportion with absolute rank shift >=10	0.06382978723404255	0.0	0.14893617021276595

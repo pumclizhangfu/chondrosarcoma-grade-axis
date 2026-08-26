@@ -1,0 +1,37 @@
+check	pass	observed	expected
+gate21_core_tau	True	-0.0472686451569111	-0.0472686452
+gate21_core_p	True	0.613443865561344	0.6134438656
+gate21_p7_tau	True	0.0472686451569111	0.0472686452
+gate21_p7_p	True	0.410625893741063	0.4106258937
+gate21_core_meta	True	0.550370375109592	0.5503703751
+gate21_core_i2	True	86.6787781208294	86.6787781
+gate21_p7_meta	True	0.656248571038864	0.656248571
+gate21_p7_i2	True	82.2095702609433	82.2095703
+gate22_samples	True	33	33
+gate22_primary_0_of_7	True	0/7	0/7
+gate22_axes_0_of_5	True	0/5	0/5
+wgcna_Core12_E-MTAB-7264_to_GSE299759	True	6.82134463099007	6.821344631
+wgcna_P7_top30_E-MTAB-7264_to_GSE299759	True	8.07603481226753	8.0760348123
+wgcna_Core12_GSE299759_to_E-MTAB-7264	True	7.47120629380907	7.4712062938
+wgcna_P7_top30_GSE299759_to_E-MTAB-7264	True	10.2876897252603	10.2876897253
+gate23_four_supported_activities	True	4	4
+gate23_closure_0_of_4	True	0/4	0/4
+manuscript_phrase_third_cohort_negative	True	Kendall tau-b −0.0473	Kendall tau-b −0.0473
+manuscript_phrase_third_cohort_small_g3	True	G3 contained only two patients	G3 contained only two patients
+manuscript_phrase_real_perturbation_negative	True	0/7 prespecified contrasts	0/7 prespecified contrasts
+manuscript_phrase_activity_closure_negative	True	0/4 closure	0/4 closure
+manuscript_phrase_density_not_topology	True	not a fixed hub ranking or identical regulatory network	not a fixed hub ranking or identical regulatory network
+manuscript_phrase_docking_not_justified	True	does not justify molecular docking or dynamics	does not justify molecular docking or dynamics
+no_stale_figure3E	True	absent	absent
+no_stale_figure5_C_to_E	True	[]	[]
+seven_main_figure_headings	True	7	7
+figure5_two_panels	True	A-B	A-B
+references_sequential_1_48	True	1-48 (48)	1-48 (48)
+new_reference_45_cited	True	True	True
+new_reference_46_cited	True	True	True
+new_reference_47_cited	True	True	True
+new_reference_48_cited	True	True	True
+english_abstract_150_300_words	True	275	150-300
+chinese_abstract_300_500_han	True	493	300-500
+assembly_qc_all_pass	True	13/13	13/13
+gate23_v8_2_finalization_all_pass	True	12/12	12/12

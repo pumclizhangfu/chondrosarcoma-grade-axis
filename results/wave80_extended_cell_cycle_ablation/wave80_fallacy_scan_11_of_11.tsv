@@ -1,0 +1,12 @@
+fallacy	severity	detail
+Simpson's paradox	NOTE	Primary external estimates are cohort-wide; no unplanned subgroup promotion is used.
+Ecological fallacy	PASS	Predictions and bootstrap units are individual patients.
+Berkson's paradox	CAUTION	Both public cohorts are selected profiled tumors and may not represent all conventional central chondrosarcoma.
+Collider bias	NOTE	No clinical covariate or purity adjustment is performed in this partition audit.
+Base rate neglect	CAUTION	AUROC is accompanied by AUPRC, Brier score, and the external G3 prevalence.
+Regression to the mean	PASS	No extreme-value pre/post comparison is used.
+Survivorship bias	CAUTION	Only cases with released expression and grade data are represented.
+Look-elsewhere effect	CAUTION	Five published sources were frozen as one union; all four models and all three paired comparisons are reported with BH correction.
+Garden of forking paths	CAUTION	The union and gates were frozen before Wave80 fitting, but after prior external results were known.
+Correlation is not causation	CAUTION	Predictive partitioning cannot establish that cell-cycle or excluded genes cause grade progression.
+Reverse causality	CAUTION	Cross-sectional expression cannot establish whether programs precede or follow dedifferentiation.

@@ -1,0 +1,20 @@
+check	pass	observed
+A_complete_14x2_grid	TRUE	28
+A_explicit_CHD1_NA	TRUE	2
+B_complete_17x2_grid	TRUE	34
+C_all_four_CellOracle_directions	TRUE	4
+C_explicit_IN_SILICO_status	TRUE	IN SILICO + gate not passed
+D_lock_contains_four_patient_supported_activities	TRUE	4
+D_complete_four_by_six_grid	TRUE	24
+D_selection_independent_of_perturbation_values	TRUE	config lock
+A_effects_unchanged	TRUE	unchanged
+B_effects_unchanged	TRUE	unchanged
+C_effects_unchanged	TRUE	unchanged
+D_effects_unchanged	TRUE	unchanged
+symmetric_A_color_scale	TRUE	-1.4 to +1.4
+symmetric_B_color_scale	TRUE	-1.4 to +1.4
+symmetric_D_color_scale	TRUE	-8 to +8
+minimum_declared_regular_text_at_least_6pt	TRUE	6.15
+composite_width_170mm	TRUE	170
+composite_height_not_over_225mm	TRUE	225
+all_15_outputs_exist	TRUE	15

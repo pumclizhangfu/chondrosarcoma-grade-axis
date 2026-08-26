@@ -1,0 +1,5 @@
+authorization_status	AUTHORIZED
+authorization_text	我授权解封 GSE299759 外部表达矩阵，并按冻结方案执行 Gate 6
+authorization_date	2026-08-19
+authorized_scope	One-time locked GSE299759 external evaluation under config/gate6_external_evaluation_lock.tsv
+prohibited	Feature selection; algorithm or hyperparameter tuning; threshold optimization; joint ComBat; model revision after viewing external labels

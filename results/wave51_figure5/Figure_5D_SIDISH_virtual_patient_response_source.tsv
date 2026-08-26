@@ -1,0 +1,25 @@
+scenario_id	candidate	direction	grn_unit	randomized	n_propagation	dose_policy	perturb_value	patient_id	patient_core_delta	scenario	perturbation_score
+cluster_real_FOXM1_OE_n3_primary	FOXM1	OE	cluster	False	3	primary	0.3367977751062272	Low_L07	1.043381525730166e-06	FOXM1 OE	0.019218714814657704
+cluster_real_FOXM1_OE_n3_primary	FOXM1	OE	cluster	False	3	primary	0.3367977751062272	Low_L28	9.117905791467629e-05	FOXM1 OE	1.6794856607270465
+cluster_real_FOXM1_OE_n3_primary	FOXM1	OE	cluster	False	3	primary	0.3367977751062272	Low_L81	1.710854981929412e-05	FOXM1 OE	0.31513337332600133
+cluster_real_FOXM1_OE_n3_primary	FOXM1	OE	cluster	False	3	primary	0.3367977751062272	Med_L63	-1.1076510552835204e-06	FOXM1 OE	-0.02040253658004093
+cluster_real_FOXM1_OE_n3_primary	FOXM1	OE	cluster	False	3	primary	0.3367977751062272	High_L31	0.0002622915202983	FOXM1 OE	4.831316064742825
+cluster_real_FOXM1_OE_n3_primary	FOXM1	OE	cluster	False	3	primary	0.3367977751062272	High_L44	0.0054289869837415	FOXM1 OE	99.99999999999999
+cluster_real_FOXM1_KO_n3_primary	FOXM1	KO	cluster	False	3	primary	0.0	Low_L07	0.0	FOXM1 KO	0.0
+cluster_real_FOXM1_KO_n3_primary	FOXM1	KO	cluster	False	3	primary	0.0	Low_L28	0.0	FOXM1 KO	0.0
+cluster_real_FOXM1_KO_n3_primary	FOXM1	KO	cluster	False	3	primary	0.0	Low_L81	8.36097822426914e-08	FOXM1 KO	0.5506192821853284
+cluster_real_FOXM1_KO_n3_primary	FOXM1	KO	cluster	False	3	primary	0.0	Med_L63	0.0	FOXM1 KO	0.0
+cluster_real_FOXM1_KO_n3_primary	FOXM1	KO	cluster	False	3	primary	0.0	High_L31	-1.659185513021097e-07	FOXM1 KO	-1.0926706321757358
+cluster_real_FOXM1_KO_n3_primary	FOXM1	KO	cluster	False	3	primary	0.0	High_L44	-1.5184681130463913e-05	FOXM1 KO	-100.0
+cluster_real_MYC_OE_n3_primary	MYC	OE	cluster	False	3	primary	2.5170577307964908	Low_L07	0.0044685690338739	MYC OE	34.35047829966799
+cluster_real_MYC_OE_n3_primary	MYC	OE	cluster	False	3	primary	2.5170577307964908	Low_L28	0.0080291912321168	MYC OE	61.721449773286786
+cluster_real_MYC_OE_n3_primary	MYC	OE	cluster	False	3	primary	2.5170577307964908	Low_L81	0.0061073342584095	MYC OE	46.947882268799376
+cluster_real_MYC_OE_n3_primary	MYC	OE	cluster	False	3	primary	2.5170577307964908	Med_L63	0.0090758652070254	MYC OE	69.76737037770812
+cluster_real_MYC_OE_n3_primary	MYC	OE	cluster	False	3	primary	2.5170577307964908	High_L31	-0.0123594554039885	MYC OE	-95.00876039557721
+cluster_real_MYC_OE_n3_primary	MYC	OE	cluster	False	3	primary	2.5170577307964908	High_L44	-0.0130087534586588	MYC OE	-100.0
+cluster_real_MYC_KO_n3_primary	MYC	KO	cluster	False	3	primary	0.0	Low_L07	-0.0036013162976678	MYC KO	-27.676055389983617
+cluster_real_MYC_KO_n3_primary	MYC	KO	cluster	False	3	primary	0.0	Low_L28	-0.0011228173719341	MYC KO	-8.628832685040232
+cluster_real_MYC_KO_n3_primary	MYC	KO	cluster	False	3	primary	0.0	Low_L81	-0.0042984604814983	MYC KO	-33.03359675867503
+cluster_real_MYC_KO_n3_primary	MYC	KO	cluster	False	3	primary	0.0	Med_L63	-0.0022509863065167	MYC KO	-17.29879203934269
+cluster_real_MYC_KO_n3_primary	MYC	KO	cluster	False	3	primary	0.0	High_L31	0.0079324342051932	MYC KO	60.96062392034269
+cluster_real_MYC_KO_n3_primary	MYC	KO	cluster	False	3	primary	0.0	High_L44	0.0130123901217916	MYC KO	100.0

@@ -1,0 +1,9 @@
+role	hex	published_source	usage
+paper	#FFFFFF	Bock et al. Nature Communications 2024 Fig. 2	panel background
+ink	#4D4D4F	Bock et al. Nature Communications 2024 Fig. 2	axes and text
+grid	#D1D3D4	Bock et al. Nature Communications 2024 Fig. 2	major grid
+model	#009671	Bock et al. Nature Communications 2024 Fig. 2	locked model curve
+model_band	#C0DCD5	Bock et al. Nature Communications 2024 Fig. 2	bootstrap envelope
+treat_all	#8C8C8C	Bock et al. Nature Communications 2024 Fig. 2	treat-all strategy
+treat_none	#231F20	Bock et al. Nature Communications 2024 Fig. 2	treat-none strategy
+threshold	#EB2A2C	Bock et al. Nature Communications 2024 Fig. 2	frozen threshold reference

@@ -1,0 +1,18 @@
+section	parameter	frozen_value
+bulk	cohorts	E-MTAB-7264 and GSE299759 analyzed separately
+bulk	MCPcounter	Official ebecht/MCPcounter commit b6eac73e91c246fcff0bb1a5c68a816cd588fc48; package 1.2.0; local official HUGO signature file
+bulk	xCell	Official dviraran/xCell commit 20e2919eefd37e15af35f29f4944e30697098a28; package 1.1.0; unchanged package data; rnaseq FALSE for array and TRUE for RNA-seq
+bulk	EPIC	Official GfellerLab/EPIC tag v1.1 commit 0d3e9421edbd85152b957829fb07bd96490e495b; TRef; default model
+bulk	EPIC_input	positive linear expression rescaled to one million per sample; 2^RMA for array and 2^log2CPM-1 for RNA-seq; platform limitation explicitly reported
+bulk	questions	G3 versus G2 and continuous core12 score; development models adjusted for center; external models unadjusted
+bulk	multiplicity	BH within each method, cohort and question
+bulk	consensus	Same direction in both cohorts within method, and same recurrent direction in at least two of three methods; FDR counts reported separately
+single_cell	cohort	GSE184118 strict conventional central cells only
+single_cell	malignant_states	Primary malignant cells split within patient at lower and upper tertiles of frozen cnmf_P7_usage; middle excluded from state contrast
+single_cell	TME_receivers	fibroblast_stromal,myeloid,pericyte,endothelial; group retained per patient only with at least 20 cells
+single_cell	method	LIANA 1.8.1 rank_aggregate; consensus resource; expression proportion 0.10; min_cells 20; 1000 permutations; patient-specific runs
+single_cell	contrast	Cycling-high versus cycling-low malignant outgoing to each TME group and reciprocal incoming from each TME group
+single_cell	recurrence	Both states evaluable; nonzero delta has identical sign in at least three patients and no evaluated patient has the opposite sign
+single_cell	unit	Patient is the biological replicate; no cell-level inferential P value
+single_cell	visualization	Top 30 recurrent interactions by absolute median patient delta for published LIANA dot plot; complete recurrent table retained
+prohibited	changes	No custom cell signature; no pooled-cell inference; no grade claim; no favorable-only method or interaction selection

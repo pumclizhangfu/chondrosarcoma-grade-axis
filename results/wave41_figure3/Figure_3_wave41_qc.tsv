@@ -1,0 +1,19 @@
+check	pass	observed
+A_all_47_external_patients	True	47
+A_grade_counts_29_and_18	True	{'G2': 29, 'G3': 18}
+A_threshold_frozen	True	0.525304
+B_external_auc_frozen	True	0.6954022988505747
+B_stored_2000_bootstrap_envelope	True	201
+C_confusion_counts_frozen	True	[[26, 3], [13, 5]]
+C_sensitivity_frozen	True	0.2777777777777778
+C_specificity_frozen	True	0.896551724137931
+D_rank_auc_frozen	True	0.683908045977011
+D_complete_roc_source	True	49
+E_source_unchanged	True	9660efcd1e31df3e6ca5a418271a5cdee150d251ba593655e275ed73edd274c5
+all_panel_tags_A_to_E	True	ABCDE
+page_width_170mm	True	170.00000237358938
+page_height_225mm	True	225.00000440809458
+no_text_outside	True	0
+no_forbidden_markers	True	
+fonts_embedded	True	Arial Bold;BWGHJF+Arial-ItalicMT;GCWXDV+DejaVuSans-Oblique;GOFYPY+Arial-BoldMT;GOFYPY+ArialMT
+all_outputs_exist	True	16

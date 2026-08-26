@@ -1,0 +1,31 @@
+scope	module	n_sample_units	technical_metric	spearman_rho	kendall_tau	interpretation_boundary
+all_25_samples	Core12	25	median_total_genes_detected_per_cell	-0.713076923076923	-0.5533333333333332	technical observability diagnostic; no cell-level inference
+all_25_samples	Core12	25	median_module_genes_detected_per_cell			technical observability diagnostic; no cell-level inference
+all_25_samples	Core12	25	fraction_cells_zero_module_genes_detected	0.10230769230769231	0.06666666666666665	technical observability diagnostic; no cell-level inference
+all_25_samples	P7_top30	25	median_total_genes_detected_per_cell	0.6015384615384615	0.4733333333333333	technical observability diagnostic; no cell-level inference
+all_25_samples	P7_top30	25	median_module_genes_detected_per_cell	0.7909814959742638	0.6857275130999354	technical observability diagnostic; no cell-level inference
+all_25_samples	P7_top30	25	fraction_cells_zero_module_genes_detected	-0.7607692307692308	-0.5466666666666665	technical observability diagnostic; no cell-level inference
+all_25_samples	model30	25	median_total_genes_detected_per_cell	-0.8615384615384615	-0.6866666666666665	technical observability diagnostic; no cell-level inference
+all_25_samples	model30	25	median_module_genes_detected_per_cell	-0.7473028425354332	-0.6222539674441617	technical observability diagnostic; no cell-level inference
+all_25_samples	model30	25	fraction_cells_zero_module_genes_detected	0.7823076923076924	0.5666666666666667	technical observability diagnostic; no cell-level inference
+all_25_samples	overlapfree_E2F	25	median_total_genes_detected_per_cell	0.9523076923076922	0.8333333333333331	technical observability diagnostic; no cell-level inference
+all_25_samples	overlapfree_E2F	25	median_module_genes_detected_per_cell	0.9890209432310773	0.9460323297592802	technical observability diagnostic; no cell-level inference
+all_25_samples	overlapfree_E2F	25	fraction_cells_zero_module_genes_detected	-0.05461538461538461	-0.01333333333333333	technical observability diagnostic; no cell-level inference
+all_25_samples	overlapfree_G2M	25	median_total_genes_detected_per_cell	0.9453846153846153	0.8266666666666665	technical observability diagnostic; no cell-level inference
+all_25_samples	overlapfree_G2M	25	median_module_genes_detected_per_cell	0.9901833267641649	0.944571166861204	technical observability diagnostic; no cell-level inference
+all_25_samples	overlapfree_G2M	25	fraction_cells_zero_module_genes_detected	0.10153846153846155	0.07333333333333332	technical observability diagnostic; no cell-level inference
+hpsc_23_preparations	Core12	23	median_total_genes_detected_per_cell	-0.6511857707509883	-0.5019762845849802	technical observability diagnostic; no cell-level inference
+hpsc_23_preparations	Core12	23	median_module_genes_detected_per_cell			technical observability diagnostic; no cell-level inference
+hpsc_23_preparations	Core12	23	fraction_cells_zero_module_genes_detected	0.19762845849802374	0.13043478260869565	technical observability diagnostic; no cell-level inference
+hpsc_23_preparations	P7_top30	23	median_total_genes_detected_per_cell	0.6116600790513834	0.4782608695652174	technical observability diagnostic; no cell-level inference
+hpsc_23_preparations	P7_top30	23	median_module_genes_detected_per_cell	0.8137428727417777	0.7148700904479861	technical observability diagnostic; no cell-level inference
+hpsc_23_preparations	P7_top30	23	fraction_cells_zero_module_genes_detected	-0.7934782608695652	-0.5968379446640317	technical observability diagnostic; no cell-level inference
+hpsc_23_preparations	model30	23	median_total_genes_detected_per_cell	-0.8369565217391305	-0.6600790513833992	technical observability diagnostic; no cell-level inference
+hpsc_23_preparations	model30	23	median_module_genes_detected_per_cell	-0.7404402394871232	-0.6175698507237504	technical observability diagnostic; no cell-level inference
+hpsc_23_preparations	model30	23	fraction_cells_zero_module_genes_detected	0.7954545454545455	0.5810276679841897	technical observability diagnostic; no cell-level inference
+hpsc_23_preparations	overlapfree_E2F	23	median_total_genes_detected_per_cell	0.9456521739130436	0.83399209486166	technical observability diagnostic; no cell-level inference
+hpsc_23_preparations	overlapfree_E2F	23	median_module_genes_detected_per_cell	0.9891108501359079	0.9540016875086085	technical observability diagnostic; no cell-level inference
+hpsc_23_preparations	overlapfree_E2F	23	fraction_cells_zero_module_genes_detected	-0.08794466403162056	-0.03557312252964427	technical observability diagnostic; no cell-level inference
+hpsc_23_preparations	overlapfree_G2M	23	median_total_genes_detected_per_cell	0.9426877470355731	0.841897233201581	technical observability diagnostic; no cell-level inference
+hpsc_23_preparations	overlapfree_G2M	23	median_module_genes_detected_per_cell	0.992087527840525	0.952221464312604	technical observability diagnostic; no cell-level inference
+hpsc_23_preparations	overlapfree_G2M	23	fraction_cells_zero_module_genes_detected	0.06422924901185771	0.06719367588932808	technical observability diagnostic; no cell-level inference

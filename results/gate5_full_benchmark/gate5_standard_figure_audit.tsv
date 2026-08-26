@@ -1,0 +1,10 @@
+figure_id	standard_figure_type	status	content
+G5_F01	performance heatmap	PASS	113 workflows x 20 outer repeats
+G5_F02	sorted dot plot	PASS	all 113 workflows with 2,000-bootstrap CI
+G5_F03	feature-count bar plot	PASS	all 113 workflows in AUROC order
+G5_F04	ROC curve	PASS	patient-mean repeated OOF predictions
+G5_F05	precision-recall curve	PASS	patient-mean repeated OOF predictions
+G5_F06	calibration plot	PASS	five quantile bins
+G5_F07	feature-frequency bar plot	PASS	pre-registered >=20% display threshold
+G5_F08	permutation null histogram	PASS	locked 200-label nested 113-selection null distribution
+G5_F09	sensitivity forest plot	PASS	primary, NY006-excluded, pooled and per-center LOCO AUROC with patient bootstrap CI

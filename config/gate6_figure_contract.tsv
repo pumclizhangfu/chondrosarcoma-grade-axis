@@ -1,0 +1,6 @@
+figure_id	standard_figure_type	locked_content
+G6_F01	ROC curve	Frozen external probabilities; AUROC and 2000-stratified-bootstrap 95% CI; diagonal reference
+G6_F02	precision-recall curve	Frozen external probabilities; AUPRC; external G3 prevalence reference
+G6_F03	calibration plot	Five quantile bins; ideal diagonal; evaluation only with no recalibration
+G6_F04	box-and-jitter probability plot	Frozen calibrated probability by G2/G3; frozen threshold reference
+G6_F05	confusion matrix	Counts at the frozen development OOF Youden threshold

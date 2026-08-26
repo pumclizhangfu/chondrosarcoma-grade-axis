@@ -1,0 +1,9 @@
+figure_id	status	reason
+G13_F01	GENERATED	All seven locked contrasts were retained
+G13_F02	GENERATED	Core-12 measurement contract evaluated
+G13_F03	GENERATED	Primary disease query was evaluable
+G13_F04	PENDING_TARGET_SOURCE_AUDIT	Requires at least three independently populated gene-level target sources
+G13_F05	GENERATED	At least five genes and five evidence edges
+G13_F06	PENDING_STRING	Requires official STRING replay
+G13_F07	PENDING_GPROFILER	Requires official g:Profiler replay
+G13_F08	PENDING_RELATION_SOURCE	Requires an official replayable coexpression/shared-domain relation source

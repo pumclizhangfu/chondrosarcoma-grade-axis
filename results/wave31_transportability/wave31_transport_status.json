@@ -1,0 +1,24 @@
+{
+  "status": "COMPLETE_PAIRED_TRANSPORTABILITY_AUDIT",
+  "n_external_patients": 47,
+  "grade_counts": {
+    "G2": 29,
+    "G3": 18
+  },
+  "seed": 310020,
+  "n_bootstrap": 10000,
+  "point_estimates": {
+    "transductive_AUROC": 0.6954022988505747,
+    "rank_AUROC": 0.6839080459770115,
+    "delta_AUROC_rank_minus_transductive": -0.011494252873563204,
+    "transductive_AUPRC": 0.6378304520461384,
+    "rank_AUPRC": 0.6098797901457076,
+    "delta_AUPRC_rank_minus_transductive": -0.02795066190043083,
+    "spearman_rho": 0.9339731729879741,
+    "kendall_tau_b": 0.7909343200740057
+  },
+  "median_absolute_rank_shift": 2.0,
+  "maximum_absolute_rank_shift": 13.0,
+  "proportion_absolute_rank_shift_ge10": 0.06382978723404255,
+  "interpretation": "similar_discrimination_with_material_patient_reranking; post_hoc deployment sensitivity only"
+}

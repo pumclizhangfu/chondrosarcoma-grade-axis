@@ -1,0 +1,23 @@
+check_id	domain	severity	status	detail
+P0-01	framing	P0	PASS	Title/main text centers transportability and evidence ceiling.
+P0-02	third_cohort	P0	PASS	No active manuscript file describes the third series as a 29-patient validation cohort.
+P0-03	third_cohort	P0	PASS	Both main and bilingual English abstracts state 29 samples, 22 grade-evaluable primary tumors and two G3 tumors.
+P0-04	third_cohort	P0	PASS	Figure 3 legend carries the exact third-series denominator and evidence boundary.
+P0-05	external_preprocessing	P0	PASS	External preprocessing is named as label-free transductive cohort-level evaluation in main text and abstract.
+P0-06	deployability	P0	PASS	Cohort-level transfer is not represented as an isolated-specimen deployment rule.
+P0-07	ml_uncertainty	P0	PASS	The OOF-prediction bootstrap is explicitly conditional and excludes full pipeline-refitting uncertainty.
+P0-08	ml_superiority	P0	PASS	The 113-workflow selected process is not claimed superior to PCA5+Ridge.
+P0-09	external_performance	P0	PASS	Locked external AUROC and low frozen-threshold sensitivity are foregrounded.
+P0-10	post_external_core	P0	PASS	core12 is repeatedly labelled post-external exploratory rather than independently validated.
+P0-11	temporal_boundary	P0	PASS	Cross-sectional grade contrast is not represented as temporal progression.
+P0-12	forbidden_markers	P0	PASS	No active manuscript or legend contains a provisional marker.
+P0-13	malignancy_sensitivity	P0	PASS	SCEVAN-only sensitivity and independent replay: ROBUST_DIRECTIONALLY; PASS.
+P0-14	malignancy_sensitivity	P0	PASS	Directional retention spans 0.886–0.905 across registered score effects.
+P0-15	figures	P0	PASS	Figures 2–6 pass single-page, panel-letter, bounds, font, minimum-text and forbidden-marker audits.
+P0-16	figures	P0	PASS	Wave63C changed evidence hierarchy only; statistics and locked plot grammars were not changed.
+P0-17	machine_learning	P0	PASS	The frozen registry has 113 workflows and Figure 2A retains both complete rank blocks.
+P0-18	reproducibility	P0	PASS	Local repository-ready release `jtm_wave63_repository_ready_v4` replayed 3,310 SHA-256 entries without mismatch.
+P0-19	external_identifiers	EXTERNAL_BLOCKER	PASS	Two deliberate repository/DOI placeholders remain and require real external identifiers before submission.
+P0-20	external_identifiers	EXTERNAL_BLOCKER	PASS	A locally audited upload-ready ZIP exists in the source workspace; public upload and DOI minting remain author-controlled.
+P0-21	review_adjudication	P0	PASS	Nonconditional unresolved Wave63 items: none.
+P0-22	author_metadata	AUTHOR_ACTION	PASS	Author/funding/acknowledgment fields remain intentionally open (4 markers).

@@ -1,0 +1,10 @@
+figure_id	locked_plot_type	published_prototype	locked_palette	content	prohibited_change
+G8_F01	horizontal ranked bar plot	Xu et al. 2026 Fig.5B	AU2026_bar	Local two-resource consensus-ranked upstream TF candidates	No lollipop, radar, or novel importance glyph
+G8_F02	annotated blue-white-red heatmap	Xu et al. 2026 Fig.5A	AU2026_heat_low/mid/high	Candidate TF x 12-gene core patient/seed recurrence score	No unsupervised color replacement and no outcome-supervised clustering
+G8_F03	standard chord diagram	Xu et al. 2026 Fig.5C	AU2026_chord_ribbon plus published categorical arc colors	Frozen candidate TF-to-core GRN links	No Sankey or custom network-flow layout
+G8_F04	standard UMAP expression feature plot	Xu et al. 2026 Fig.1B	AU2026_expr_zero/high	Frozen candidate TF expression on the existing atlas UMAP	No new embedding optimized for candidate separation
+G8_F05	standard expression dot plot	Xu et al. 2026 Fig.1C	AU2026_dot_low/mid/high	Candidate TF detection and mean expression across frozen malignant states	No decorative bubbles unrelated to detection fraction
+G8_F06	horizontal ranked bar plot	Xu et al. 2026 Fig.5B	AU2026_bar	Top virtual-KO differentially regulated genes by scTenifoldKnk distance	No directional up/down interpretation because the method returns perturbation distance
+G8_F07	standard enrichment bubble plot	Xu et al. 2026 Fig.3C-F	AU2026_enrich_low/mid/high	Virtual-KO enrichment of the frozen 12-gene proliferation core at locked top-N thresholds	No volcano, ridge, or invented enrichment diagram
+G8_F08	standard circular interaction network	Xu et al. 2026 Fig.8C-E	AU2026_network_low/mid/high and AU2026_network_edge	Candidate TF, core genes, and leading KO-perturbed genes	No force-directed styling beyond the published circular/radial precedent
+G8_F09	two-set Venn diagram only if exactly two eligible evidence sets exist	Xu et al. 2026 Fig.3A-B/Fig.8A	AU2026_venn_salmon/blue	Intersection of the prespecified ChEA 2022 and ENCODE/ChEA top-50 TF evidence sets	No three-or-more-set Venn unless matching Xu et al. Fig.8B is explicitly required and legible

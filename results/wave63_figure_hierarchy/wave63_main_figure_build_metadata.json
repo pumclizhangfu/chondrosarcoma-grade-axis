@@ -1,0 +1,9 @@
+{
+  "status": "WAVE63C_CANDIDATE_COMPLETE",
+  "statistics_refit": false,
+  "plot_grammar_changed": false,
+  "prototype_lock": "config/wave63_main_figure_hierarchy_prototype_lock.tsv",
+  "review_copy": "figures/jtm_main_figures_wave63c_candidate/JTM_Main_Figures_1_to_6_wave63c_candidate_review_copy.pdf",
+  "review_copy_sha256": "023e7af568421909a7fbad93c5a5e92a928d201cd3d41b22bc0348f447dd9bdd",
+  "active_release_changed": false
+}

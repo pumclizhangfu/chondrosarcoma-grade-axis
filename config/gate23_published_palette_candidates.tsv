@@ -1,0 +1,39 @@
+role	hex	published_source	panel	provenance
+BrBG_01	#543005	Harrower and Brewer 2003 ColorBrewer	BrBG-11	Exact RColorBrewer 1.1-3 hex
+BrBG_02	#8C510A	Harrower and Brewer 2003 ColorBrewer	BrBG-11	Exact RColorBrewer 1.1-3 hex
+BrBG_03	#BF812D	Harrower and Brewer 2003 ColorBrewer	BrBG-11	Exact RColorBrewer 1.1-3 hex
+BrBG_04	#DFC27D	Harrower and Brewer 2003 ColorBrewer	BrBG-11	Exact RColorBrewer 1.1-3 hex
+BrBG_05	#F6E8C3	Harrower and Brewer 2003 ColorBrewer	BrBG-11	Exact RColorBrewer 1.1-3 hex
+BrBG_06	#F5F5F5	Harrower and Brewer 2003 ColorBrewer	BrBG-11	Exact RColorBrewer 1.1-3 hex
+BrBG_07	#C7EAE5	Harrower and Brewer 2003 ColorBrewer	BrBG-11	Exact RColorBrewer 1.1-3 hex
+BrBG_08	#80CDC1	Harrower and Brewer 2003 ColorBrewer	BrBG-11	Exact RColorBrewer 1.1-3 hex
+BrBG_09	#35978F	Harrower and Brewer 2003 ColorBrewer	BrBG-11	Exact RColorBrewer 1.1-3 hex
+BrBG_10	#01665E	Harrower and Brewer 2003 ColorBrewer	BrBG-11	Exact RColorBrewer 1.1-3 hex
+BrBG_11	#003C30	Harrower and Brewer 2003 ColorBrewer	BrBG-11	Exact RColorBrewer 1.1-3 hex
+PuOr_01	#7F3B08	Harrower and Brewer 2003 ColorBrewer	PuOr-11	Exact RColorBrewer 1.1-3 hex
+PuOr_02	#B35806	Harrower and Brewer 2003 ColorBrewer	PuOr-11	Exact RColorBrewer 1.1-3 hex
+PuOr_03	#E08214	Harrower and Brewer 2003 ColorBrewer	PuOr-11	Exact RColorBrewer 1.1-3 hex
+PuOr_04	#FDB863	Harrower and Brewer 2003 ColorBrewer	PuOr-11	Exact RColorBrewer 1.1-3 hex
+PuOr_05	#FEE0B6	Harrower and Brewer 2003 ColorBrewer	PuOr-11	Exact RColorBrewer 1.1-3 hex
+PuOr_06	#F7F7F7	Harrower and Brewer 2003 ColorBrewer	PuOr-11	Exact RColorBrewer 1.1-3 hex
+PuOr_07	#D8DAEB	Harrower and Brewer 2003 ColorBrewer	PuOr-11	Exact RColorBrewer 1.1-3 hex
+PuOr_08	#B2ABD2	Harrower and Brewer 2003 ColorBrewer	PuOr-11	Exact RColorBrewer 1.1-3 hex
+PuOr_09	#8073AC	Harrower and Brewer 2003 ColorBrewer	PuOr-11	Exact RColorBrewer 1.1-3 hex
+PuOr_10	#542788	Harrower and Brewer 2003 ColorBrewer	PuOr-11	Exact RColorBrewer 1.1-3 hex
+PuOr_11	#2D004B	Harrower and Brewer 2003 ColorBrewer	PuOr-11	Exact RColorBrewer 1.1-3 hex
+PRGn_01	#40004B	Harrower and Brewer 2003 ColorBrewer	PRGn-11	Exact RColorBrewer 1.1-3 hex
+PRGn_02	#762A83	Harrower and Brewer 2003 ColorBrewer	PRGn-11	Exact RColorBrewer 1.1-3 hex
+PRGn_03	#9970AB	Harrower and Brewer 2003 ColorBrewer	PRGn-11	Exact RColorBrewer 1.1-3 hex
+PRGn_04	#C2A5CF	Harrower and Brewer 2003 ColorBrewer	PRGn-11	Exact RColorBrewer 1.1-3 hex
+PRGn_05	#E7D4E8	Harrower and Brewer 2003 ColorBrewer	PRGn-11	Exact RColorBrewer 1.1-3 hex
+PRGn_06	#F7F7F7	Harrower and Brewer 2003 ColorBrewer	PRGn-11	Exact RColorBrewer 1.1-3 hex
+PRGn_07	#D9F0D3	Harrower and Brewer 2003 ColorBrewer	PRGn-11	Exact RColorBrewer 1.1-3 hex
+PRGn_08	#A6DBA0	Harrower and Brewer 2003 ColorBrewer	PRGn-11	Exact RColorBrewer 1.1-3 hex
+PRGn_09	#5AAE61	Harrower and Brewer 2003 ColorBrewer	PRGn-11	Exact RColorBrewer 1.1-3 hex
+PRGn_10	#1B7837	Harrower and Brewer 2003 ColorBrewer	PRGn-11	Exact RColorBrewer 1.1-3 hex
+PRGn_11	#00441B	Harrower and Brewer 2003 ColorBrewer	PRGn-11	Exact RColorBrewer 1.1-3 hex
+effect_zero	#FFFFFF	Scientific diverging-map convention	zero midpoint	Pure-white zero anchor
+annotation_neutral	#EDEDED	Nicolle et al. Nature Communications 2019	Fig.4f neutral row	Exact published neutral
+family_neutral	#BEBEBE	Nicolle et al. Nature Communications 2019	Fig.4b neutral annotation	Exact published neutral
+ink	#000000	Nicolle et al. Nature Communications 2019	Fig.4 axes and labels	Exact published ink
+paper	#FFFFFF	Nicolle et al. Nature Communications 2019	Fig.4 background	Exact published paper

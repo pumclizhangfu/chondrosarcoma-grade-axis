@@ -1,0 +1,7 @@
+scope	target_set	n_sample_units	median_observed_minus_null_median	minimum_observed_minus_null_median	maximum_observed_minus_null_median	median_midrank_null_percentile	n_above_95th_null_percentile	n_above_99th_null_percentile	interpretation_boundary
+all_25_samples	Core12	25	-0.0173386215189527	-0.045519503885290497	0.0008335383017682024	0.0	0	0	matched-gene-set calibration; not a patient-level P value
+all_25_samples	P7_top30	25	0.002065626337988402	-0.028032166379710892	0.030600876353930447	0.588	2	0	matched-gene-set calibration; not a patient-level P value
+hpsc_23_preparations	Core12	23	-0.01838509925027105	-0.045519503885290497	-8.881965510640008e-05	0.0	0	0	matched-gene-set calibration; not a patient-level P value
+hpsc_23_preparations	P7_top30	23	0.0017596540132819583	-0.028032166379710892	0.027512457525985447	0.553	1	0	matched-gene-set calibration; not a patient-level P value
+fetal_2_compartments_descriptive	Core12	2	-0.007758909294635274	-0.01635135689103875	0.0008335383017682024	0.4195	0	0	matched-gene-set calibration; not a patient-level P value
+fetal_2_compartments_descriptive	P7_top30	2	0.022714374208594148	0.01482787206325785	0.030600876353930447	0.9119999999999999	1	0	matched-gene-set calibration; not a patient-level P value

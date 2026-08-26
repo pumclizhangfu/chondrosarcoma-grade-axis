@@ -1,0 +1,13 @@
+time	n_risk	score_group
+0	25	Low
+24	22	Low
+48	16	Low
+72	10	Low
+96	4	Low
+120	1	Low
+0	24	High
+24	16	High
+48	12	High
+72	8	High
+96	1	High
+120	1	High

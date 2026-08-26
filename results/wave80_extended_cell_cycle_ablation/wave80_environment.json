@@ -1,0 +1,11 @@
+{
+  "python": "3.9.6 (default, Feb  3 2024, 15:58:27) \n[Clang 15.0.0 (clang-1500.3.9.4)]",
+  "platform": "macOS-14.3-arm64-arm-64bit",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "scipy": "1.13.1",
+  "sklearn": "1.6.1",
+  "model_seed": 20260818,
+  "bootstrap_seed": 800026,
+  "command": "python3 scripts/wave80/01_run_extended_cell_cycle_ablation.py"
+}

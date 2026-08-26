@@ -1,0 +1,8 @@
+audit_field	value
+n_samples	25
+n_hpsc_preparations	23
+n_fetal_compartments	2
+n_explicit_fetal_donors	1
+all_samples_have_three_matrix_files	True
+total_individual_bundle_bytes	1053929317
+author_cell_annotation_file_present	False

@@ -1,0 +1,6 @@
+permutation_id	outer_split_id	selected_workflow_id	selected_label	selected_inner_auc	selected_inner_brier	selected_inner_auprc	selected_inner_feature_count	selected_inner_feature_stability	best_parameter_json	outer_final_feature_count	calibration_intercept	calibration_slope	outer_fit_warning_count	higher_ranked_outer_failures	higher_ranked_outer_failure_messages
+P095	P095_F1	ML036	RF+Enet (alpha=0.1)	0.5409429280397022	0.21213792951550384	0.32342657342657344	10.0	0.02631578947368421	"{""C"":0.01}"	10	0.8940080765471742	3.1403224185354204	0	0	
+P095	P095_F2	ML014	Stepglm (both)	0.6057692307692308	0.3951204362452333	0.3726520223071947	4.0	0.0375	{}	4	-0.8228669760990677	0.044315494599525086	0	0	
+P095	P095_F3	ML111	Stepglm (both)+GBM	0.6463133640552996	0.25979470871455906	0.4891207857741038	3.0	0.03333333333333333	"{""learning_rate"":0.1,""max_depth"":1,""min_samples_leaf"":2,""n_estimators"":100}"	4	-0.5042405426641902	0.20942569978093628	0	0	
+P095	P095_F4	ML087	Stepglm (backward)+SVM	0.7211981566820277	0.18051591652060936	0.6242035434726465	5.5	0.02857142857142857	"{""C"":1.0,""gamma"":""scale""}"	7	-0.025100736922801667	0.9434680279506864	3	0	
+P095	P095_F5	ML060	glmBoost+Enet (alpha=0.4)	0.5483870967741935	0.22263302831257462	0.3392693836427852	7.5	0.037545787545787544	"{""C"":0.01}"	9	-0.42069257280591943	0.985718493936764	0	0	

@@ -1,0 +1,13 @@
+section	parameter	frozen_value
+cohorts	development	E-MTAB-7264 conventional central G2/G3; n=56; expression from Gate4 RMA matrix
+cohorts	external	GSE299759 conventional central G2/G3; n=47; expression from Gate6 label-blind log2CPM matrix
+features	primary	core12 equal-weight mean of within-cohort gene z scores
+features	secondary	12 individual core genes and Gate3 P7 top30 equal-weight mean of within-cohort gene z scores
+effect	definition	Hedges g for G3 minus G2 with small-sample correction
+meta	primary_model	REML random effects with Hartung-Knapp confidence interval
+meta	sensitivity	inverse-variance fixed effect confidence interval
+heterogeneity	reporting	Q and I2 descriptive only because k=2
+cohort_model	development	standardized grade coefficient adjusted for documented center
+cohort_model	external	unadjusted standardized grade coefficient; no documented technical covariate
+support	rule	both cohort Hedges g values directionally concordant and REML Hartung-Knapp interval excludes zero
+prohibited	changes	no batch merging; no feature retraining; no sign flipping; no significance-filtered figures

@@ -1,0 +1,41 @@
+section	parameter	frozen_value	rationale	prohibited_change
+status	freeze_date	2026-08-26	Rules recorded before any ablation-model OOF or external performance was computed	No performance-guided redefinition
+scope	analysis_role	Post-external mechanistic-boundary audit of whether Model30 adds predictive information beyond E2F/G2M activity	External results for the original model are already known; alternatives are development-only but not prospective validation	No prospective or confirmatory wording
+scope	development	E-MTAB-7264 G2=39 G3=17 n=56; original Gate5 20x5 outer split assignments and indivisible resampling groups	Exact reuse of the leakage-controlled patient splits	No new split search
+scope	external	GSE299759 G2=29 G3=18 n=47; exact Gate17 log2(CPM+1) gene matrix and Gate6 labels	Same frozen external cohort used for every paired comparison	No sample deletion or relabeling
+inputs	development_matrix	results/gate4/emtab7264_rma_unambiguous_gene_matrix_G2_G3_development.tsv.gz	Frozen 26013-gene RMA matrix	No renormalization
+inputs	development_metadata	results/gate4/emtab7264_G2_G3_development_sample_map.tsv	Frozen patient outcome and resampling groups	No endpoint revision
+inputs	outer_splits	results/gate5/gate5_outer_split_assignments.tsv.gz; 100 outer folds	Exact original Gate5 OOF structure	No regenerated folds
+inputs	external_matrix	results/gate17/gate17_external_full_gene_log2cpm.tsv.gz	Exact Gate17 reconstruction	No raw-count reprocessing
+inputs	published_scores	results/wave77_published_signature_benchmark/wave77_patient_signature_scores.tsv	Frozen label-free single-sample centered-rank E2F and G2M scores	No score recomputation or outcome standardization
+inputs	original_model	Gate5 frozen PCA5+Ridge OOF package and Gate6 external predictions	Immutable primary comparator	No original-model refitting or recalibration
+gene_sets	cell_cycle_definition	Union of HALLMARK_E2F_TARGETS and HALLMARK_G2M_CHECKPOINT from config/msigdb_hallmark_v2026.1.Hs.symbols.gmt; 327 unique genes; 312 measured in both expression matrices	Published fixed biological nuisance/reference definition	No result-guided cell-cycle list
+gene_sets	original_Model30_overlap	13/30 in E2F/G2M union and 17/30 outside the union	Outcome-independent membership audit recorded before ablation fitting	No relabeling genes after results
+models	M0_Original_Model30	Immutable Gate5 PCA5+Ridge C=0.01 with original OOF calibration and Gate6 external probabilities	Preserves the manuscript model	No new tuning
+models	M1_E2F_G2M_2score_Ridge	Two Wave77 single-sample features; fold-local StandardScaler; Ridge logistic regression; seven-C grid	Direct low-dimensional published-program baseline	No additional pathway features
+models	M2_CycleOnly_PCA5_Ridge	Restrict expression universe to the 312 measurable E2F/G2M genes; fold-local variance filter then absolute-SMD top30; StandardScaler; PCA5; Ridge	Tests a cycle-restricted model under the original algorithmic grammar	No non-cycle genes
+models	M3_NonCycle_PCA5_Ridge	Remove the full E2F/G2M union from the development expression universe; fold-local variance top2000 then absolute-SMD top30; StandardScaler; PCA5; Ridge	Tests whether a development-only non-cycle signal transports	No cycle-gene leakage
+models	all_gene_replay	Replay the original all-gene PCA5+Ridge process over all seven C values solely as an integrity control; it is not a fifth candidate	Checks exact compatibility with Gate5	No performance reporting as a new model
+tuning	C_grid	0.001;0.01;0.1;1;10;100;1000	Exact Gate5 final-freeze grid	No expanded search
+tuning	C_selection	Patient-mean raw repeated-OOF AUROC descending; Brier ascending; AUPRC descending; C ascending	Exact Gate5 final-freeze rule	No external-guided C selection
+resampling	OOF	Use all 100 frozen outer folds; aggregate exactly 20 predictions per patient	Patient-level repeated OOF estimate	No apparent fitted development metric
+resampling	fold_screen	Training partition only; finite positive variance; top2000 variance when available; top30 absolute standardized mean difference	Matches Gate5 and prevents test-fold leakage	No full-development feature screen inside OOF
+calibration	alternative_models	Fit one Platt intercept/slope on the selected-C 56 patient-mean OOF raw probabilities; apply unchanged to final external raw logits	Development-only probability calibration	No external recalibration
+external_transform	PCA_models	For each final selected gene, z-score within the locked 47-sample external cohort using ddof=0 without labels; project through development PCA and Ridge	Exact Gate6 cross-platform grammar	No joint batch correction
+external_transform	E2F_G2M_model	Use the already frozen Wave77 centered-rank scores; apply the development StandardScaler and Ridge unchanged	The score is single-sample and platform-agnostic	No external score centering
+external_missing	gene_rule	Any selected final gene absent from external matrix is a hard stop; zero external variance is set to z=0 and disclosed	Prevents outcome-guided replacement	No gene substitution
+metrics	primary	External AUROC	Matches Gate5/Gate6 primary discrimination metric	No threshold optimization
+metrics	secondary	External AUPRC and Brier score; development selected-C patient-mean OOF AUROC/AUPRC/Brier descriptive	Assesses ranking and probability quality	No accuracy or Youden promotion
+uncertainty	external	5000 shared grade-stratified patient bootstrap samples; seed 790026	Paired uncertainty over identical patients	No repeated-prediction pseudo-replication
+paired_comparisons	primary_family	Original Model30 minus E2F/G2M 2-score; Original minus CycleOnly; Original minus NonCycle	Finite prespecified family	No favorable-only comparator omission
+paired_comparisons	deltas	AUROC_original-minus-comparator; AUPRC_original-minus-comparator; Brier_comparator-minus-original so positive favors original	Common direction simplifies interpretation	No sign reversal after results
+multiplicity	family	BH across the three paired comparisons separately for AUROC, AUPRC and Brier bootstrap two-sided P values	Controls the finite post-external family	No nominal-only superiority claim
+decision	NONCYCLE_INCREMENT_DEMONSTRATED	Original-minus-E2F/G2M and Original-minus-CycleOnly AUROC bootstrap 95% CIs both entirely >0; corresponding Brier-improvement CIs both entirely >0; NonCycle AUROC bootstrap 95% CI entirely >0.5	Requires discrimination, probability quality and independently transportable non-cycle signal	No decision from point estimates
+decision	DISCRIMINATION_INCREMENT_ONLY	Both Original-minus-cycle-baseline AUROC CIs entirely >0 but at least one Brier-improvement CI includes 0 or NonCycle AUROC CI includes 0.5	Separates ranking gain from calibrated probability or non-cycle transport	No mechanistic specificity wording
+decision	CYCLE_BASELINE_SUPERIOR	Either Original-minus-E2F/G2M or Original-minus-CycleOnly AUROC CI entirely <0	Direct external evidence favoring a cycle baseline	No protective reframing
+decision	NO_DEMONSTRATED_INCREMENT	Both Original-minus-cycle-baseline AUROC CIs include 0 and NonCycle AUROC CI includes 0.5	No demonstrated external gain beyond cycle baselines or stable non-cycle-only discrimination	No equivalence or sufficiency claim
+decision	MIXED	All other patterns	Prevents forced positive classification	No threshold changes
+promotion	main_figure_gate	Only NONCYCLE_INCREMENT_DEMONSTRATED is automatically main-figure eligible; DISCRIMINATION_INCREMENT_ONLY is conditional; all others supplementary/internal	Protects evidence hierarchy	No workload-based promotion
+reporting	claim_limit	This is a post-external ablation audit; a non-significant difference does not prove equivalence, and prediction does not establish causal biology	Prevents absence-of-evidence and causal fallacies	No diagnostic, causal or treatment claim
+reporting	figures	No submission figure until numeric gate; if eligible, use only conventional published ROC/PR or paired effect-forest grammar already permitted by Gate5 figure contract	Follows published article forms and avoids invented graphics	No calibration curve or process annotations
+reporting	fallacy_scan	Check all 11 experiment-agent statistical fallacies and retain the scan internally	Explicit integrity review	No fallacy checklist inside submission figures

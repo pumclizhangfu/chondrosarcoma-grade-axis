@@ -1,0 +1,6 @@
+figure_id	status	n_panels_or_rows	reason	published_prototype
+"G14_F01"	"GENERATED"	13	"All evaluable frozen genes shown; no significance filtering"	"Xu et al. 2025 Fig.2/Fig.5"
+"G14_F02"	"NOT_GENERATED_BY_CONTRACT"	0	"No exposure has at least 3 independent instruments"	"Xu et al. 2025 Fig.3-4/Fig.6"
+"G14_F03"	"NOT_GENERATED_BY_CONTRACT"	0	"No exposure has at least 3 independent instruments"	"Xu et al. 2025 Supplementary funnel figures"
+"G14_F04"	"NOT_GENERATED_BY_CONTRACT"	0	"No exposure has at least 3 independent instruments"	"Xu et al. 2025 Supplementary leave-one-out figures"
+"G14_F05"	"GENERATED"	20	"Only gene-tissue pairs with >=100 untruncated harmonized regional SNPs"	"eQTL Catalogue API v2 tutorial standard paired regional association scatter"

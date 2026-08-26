@@ -1,0 +1,2 @@
+sample_id	sample_label	input_cells	classified_cells	normal_reference_cells	tumor_cells	normal_cells	filtered_cells	tumor_fraction_of_input
+GSM5578187	Med_L63	3603	3603	247	1236	2347	20	0.343047460449625

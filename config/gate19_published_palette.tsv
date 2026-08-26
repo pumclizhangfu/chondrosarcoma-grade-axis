@@ -1,0 +1,16 @@
+role	hex	published_source	panel	provenance
+g2	#1F78B4	Nicolle et al. Nature Communications 2019	Fig.4c-d	exact dominant RGB sampled from official panel
+g3	#E31A1C	Nicolle et al. Nature Communications 2019	Fig.4c-d	exact dominant RGB sampled from official panel
+heat_low	#1F78B4	Nicolle et al. Nature Communications 2019	Fig.4b	exact dominant RGB sampled from official panel
+heat_mid	#FFFFFF	Nicolle et al. Nature Communications 2019	Fig.4b	exact panel background
+heat_high	#E31A1C	Nicolle et al. Nature Communications 2019	Fig.4b	exact dominant RGB sampled from official panel
+liana_low	#3B4CC0	Dimitrov et al. Nature Communications 2022	LIANA consensus dot-plot panels	published blue endpoint convention
+liana_high	#B40426	Dimitrov et al. Nature Communications 2022	LIANA consensus dot-plot panels	published red endpoint convention
+cellchat_malignant_high	#E41A1C	Jin et al. Nature Communications 2021	Fig.4b-c CellChat network	published cell-group palette
+cellchat_malignant_low	#377EB8	Jin et al. Nature Communications 2021	Fig.4b-c CellChat network	published cell-group palette
+cellchat_fibroblast	#4DAF4A	Jin et al. Nature Communications 2021	Fig.4b-c CellChat network	published cell-group palette
+cellchat_myeloid	#984EA3	Jin et al. Nature Communications 2021	Fig.4b-c CellChat network	published cell-group palette
+cellchat_pericyte	#FF7F00	Jin et al. Nature Communications 2021	Fig.4b-c CellChat network	published cell-group palette
+cellchat_endothelial	#A65628	Jin et al. Nature Communications 2021	Fig.4b-c CellChat network	published cell-group palette
+ink	#000000	Nicolle et al. Nature Communications 2019	Fig.4	axis/text
+paper	#FFFFFF	Nicolle et al. Nature Communications 2019	Fig.4	background

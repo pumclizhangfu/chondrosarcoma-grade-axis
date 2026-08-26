@@ -1,0 +1,20 @@
+*.md text eol=lf
+*.py text eol=lf
+*.R text eol=lf
+*.r text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.cff text eol=lf
+*.tsv -diff
+*.csv -diff
+*.txt -diff
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gz binary
+*.npz binary
+*.npy binary
+*.pkl binary
+*.rds binary

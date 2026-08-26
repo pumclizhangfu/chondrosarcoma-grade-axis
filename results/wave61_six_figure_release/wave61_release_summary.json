@@ -1,0 +1,18 @@
+{
+  "release": "wave61",
+  "target_journal": "Journal of Translational Medicine",
+  "main_figures": 6,
+  "main_panels": 31,
+  "all_qc_pass": true,
+  "statistics_refit": false,
+  "combined_review_pdf": "figures/jtm_main_figures_wave61_release/JTM_Main_Figures_1_to_6_review_copy.pdf",
+  "contact_sheet": "figures/jtm_main_figures_wave61_release/JTM_Figures_1_to_6_contact_sheet.png",
+  "active_versions": {
+    "Figure 1": "wave52_v1",
+    "Figure 2": "wave40",
+    "Figure 3": "wave42",
+    "Figure 4": "wave48",
+    "Figure 5": "wave51_v10",
+    "Figure 6": "wave60_v1"
+  }
+}

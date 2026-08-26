@@ -1,0 +1,18 @@
+{
+  "accession": "GSE267139",
+  "status": "FROZEN_SCORES_COMPLETE",
+  "evaluable": true,
+  "failure_reason": "",
+  "n_samples": 25,
+  "n_cells": 108539,
+  "rank_universe_size": 36591,
+  "n_null_sets_per_target": 1000,
+  "score_columns": [
+    "core12_score",
+    "p7_top30_score",
+    "overlapfree_e2f_score",
+    "overlapfree_g2m_score",
+    "cartilage_context_score",
+    "model30_rank_score"
+  ]
+}

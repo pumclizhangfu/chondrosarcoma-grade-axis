@@ -1,0 +1,24 @@
+{
+  "prototype": "Kotliar et al. eLife 2019 Figure 3d/e fixed-order heatmap grammar",
+  "overlap_statistics_source": "results/figure_template_audit/wave2_sources/G7_F22_Xu2026_Fig3_bubble_source.tsv",
+  "model_gene_source": "results/gate5_final_model_freeze/gate5_frozen_pca5_ridge_gene_parameters.tsv",
+  "model_gene_sha256": "11848eb22a96664ef8a4c46640a2db4390b6129ab4d40a3a8f167a77cf7f89a5",
+  "overlap_source_sha256": "056dfc90b739b0c721d8f374b60e7b18138d183c509a278d7237ad67220c76b4",
+  "clustering": false,
+  "row_order": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7"
+  ],
+  "column_order": "frozen absolute_smd_rank 1-30",
+  "no_overlap_color": "#F1F3F2",
+  "overlap_color": "#B24745",
+  "statistics_refit": false,
+  "pdf": "figures/gate7/published_template_wave3/G7_F24_overlap_membership_heatmap_Kotliar2019_v1.pdf",
+  "png": "figures/gate7/published_template_wave3/G7_F24_overlap_membership_heatmap_Kotliar2019_v1.png",
+  "tiff": "figures/gate7/published_template_wave3/G7_F24_overlap_membership_heatmap_Kotliar2019_v1.tiff"
+}

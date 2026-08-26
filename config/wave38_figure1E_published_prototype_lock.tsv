@@ -1,0 +1,4 @@
+component	published_source	doi	exact_source_panel	locked_grammar	study_mapping
+membership_barcode	Lotfollahi et al. Nature Cell Biology 2023	10.1038/s41556-022-01072-x	Figure 6e	selected gene-program binary membership matrix	P7 is the only enriched cNMF program; all 30 frozen model genes remain displayed in frozen rank order
+binary_colour_key	Culhane et al. Nucleic Acids Research 2012	10.1093/nar/gkr901	Figure 4A	red/grey presence-absence gene-signature matrix	deep muted red denotes membership and near-white denotes non-membership
+program_count	Kotliar et al. eLife 2019	10.7554/eLife.43803	Figure 3d-e	separate program summary aligned to the membership matrix	P1-P7 are all retained; zero counts are printed as 0 and P7 is shown as a filled bar

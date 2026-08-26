@@ -1,0 +1,6 @@
+role	hex	published_source	usage
+paper	#FFFFFF	Nicolle et al. Nat Commun 2019 Fig. 4f	background and unshaded rows
+ink	#111111	Nicolle et al. Nat Commun 2019 Fig. 4f	text, borders, estimates and confidence intervals
+row_band	#E8E8E8	Nicolle et al. Nat Commun 2019 Fig. 4f	alternating table rows
+reference_line	#111111	Nicolle et al. Nat Commun 2019 Fig. 4f	dashed null line
+context_ink	#6F6F6F	Nicolle et al. Nat Commun 2019 Fig. 4f neutral table ink	context-only estimate and label

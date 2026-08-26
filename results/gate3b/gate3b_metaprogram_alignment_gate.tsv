@@ -1,0 +1,10 @@
+check	observed	expected	status
+patient programs loaded	30	30	PASS
+all spectra finite	True	True	PASS
+HVG cosine symmetric	True	True	PASS
+HVG cosine diagonal one	True	True	PASS
+each patient program assigned once	30	30	PASS
+at most one retained program per patient per meta-program	1	1	PASS
+LOPO rows complete	138	138	PASS
+meta spectra finite and nonnegative	True	True	PASS
+GSE299759 accessed	False	False	PASS

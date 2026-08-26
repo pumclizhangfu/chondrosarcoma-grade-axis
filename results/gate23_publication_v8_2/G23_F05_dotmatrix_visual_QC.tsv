@@ -1,0 +1,15 @@
+check	pass	detail
+frozen_source_hash_recorded	TRUE	19d0bb1542308249de7a2e114534a96b0f3351f3e638a3cd38463df805c1e629
+complete_30_by_6_grid	TRUE	180 rows
+all_172_frozen_rows_represented	TRUE	172 mapped source rows
+eight_unmeasured_cells_explicit	TRUE	8 explicit x marks
+raw_effects_identical	TRUE	zero-tolerance equality against frozen source
+BH_values_identical	TRUE	zero-tolerance equality against frozen source
+perturbation_order_frozen	TRUE	GSE156565_HIF1A > GSE156565_EPAS1 > GSE248490_SIRT1 > GSE289237_HMGA2 > GSE261434_L2975 > GSE261434_SW1353
+feature_order_frozen	TRUE	TF > PROGENy > Hallmark; within-family prespecified order
+symmetric_fixed_color_cap	TRUE	Hedges g display cap fixed at -8 to +8; raw values exported
+all_measured_results_visible	TRUE	all 172 measured cells drawn; no negative or nonsignificant result filtered
+published_plot_grammar	TRUE	Nature Cell Biology 2025 cross-perturbation dot-plot grammar
+published_palette_only	TRUE	all used hex values occur in gate23_published_palette_v7.tsv
+area_proportional_bubble_scaling	TRUE	scale_size_area: circle area is proportional to |Hedges g|
+minimum_submission_text_6_5pt	TRUE	minimum geom text = 6.54 pt; legend text = 6.50 pt

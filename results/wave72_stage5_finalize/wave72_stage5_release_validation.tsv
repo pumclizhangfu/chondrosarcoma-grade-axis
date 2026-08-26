@@ -1,0 +1,9 @@
+check	status	observed	expected
+delivery_docx_reopen	PASS	9	9
+delivery_main_figure_byte_identity	PASS	12/12	12/12
+delivery_supplementary_figure_identity	PASS	51e325a2ac4331e5a328fdd688df76b35cdb4b191a07f9281a6b3b647d338625	51e325a2ac4331e5a328fdd688df76b35cdb4b191a07f9281a6b3b647d338625
+delivery_clean_master_counts	PASS	51 refs/62 contexts	51 refs/62 contexts
+delivery_clean_master_marker_gate	PASS		none
+delivery_s17_in_supplement	PASS	1	1
+delivery_s17_machine_readable	PASS	13 rows/13 GSM	13 rows/13 GSM
+delivery_integrity_handoff	PASS	PASS=True; hash=a6b55ebae95eb491478c675686455abcb1ffb98f8a50520a1731b387b5e70564	PASS=True; hash=a6b55ebae95eb491478c675686455abcb1ffb98f8a50520a1731b387b5e70564

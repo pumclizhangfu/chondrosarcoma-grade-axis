@@ -1,0 +1,17 @@
+{
+  "panel": "Figure 6F candidate v2",
+  "status": "CANDIDATE_NOT_ACTIVATED",
+  "published_prototype": "Li et al. Nature Communications 2025 Figure 5A",
+  "prototype_doi": "10.1038/s41467-025-59155-w",
+  "plot_type": "prototype-close categorical gene-evidence matrix",
+  "n_targets": 13,
+  "n_nominal_mr": 2,
+  "n_fdr_mr": 0,
+  "n_fibroblast_evaluable": 11,
+  "n_muscle_evaluable": 9,
+  "n_fibroblast_coloc_pass": 0,
+  "n_muscle_coloc_pass": 0,
+  "n_joint_upgrade": 0,
+  "statistics_refit": false,
+  "main_figure_policy": "activate only after visual approval"
+}

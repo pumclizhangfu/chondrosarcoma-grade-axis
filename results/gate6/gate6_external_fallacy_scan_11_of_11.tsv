@@ -1,0 +1,12 @@
+fallacy	severity	detail
+Simpson's paradox	NOTE	The external cohort is reported as one locked cohort; no subgroup reversal claim is made.
+Ecological fallacy	PASS	All discrimination and threshold metrics are calculated at the individual-patient level.
+Berkson's paradox	CAUTION	The profiled retrospective tumor cohort is selected and may not represent all conventional central chondrosarcoma.
+Collider bias	NOTE	No external covariate adjustment or outcome-driven conditioning is performed.
+Base rate neglect	CAUTION	G3 prevalence is reported with AUROC, AUPRC, PPV and NPV; transport to another prevalence is not assumed.
+Regression to the mean	PASS	No extreme-value pre/post comparison is performed.
+Survivorship bias	CAUTION	Only tumors with released RNA-seq profiles enter this retrospective external cohort.
+Look-elsewhere effect	PASS	Exactly one frozen model is evaluated once; no external feature, model, threshold or metric selection is performed.
+Garden of forking paths	PASS	Cohort, transform, model, threshold, metrics and standard figures were locked before external performance was calculated.
+Correlation is not causation	CAUTION	External grade discrimination does not establish causal or therapeutic effects.
+Reverse causality	PASS	No causal direction between expression and grade is asserted.

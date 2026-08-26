@@ -1,0 +1,7 @@
+{
+  "python": "3.9.6",
+  "platform": "macOS-14.3-arm64-arm-64bit",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "input_rule": "raw counts -> summed duplicate HGNC symbols -> log2(CPM+1)"
+}

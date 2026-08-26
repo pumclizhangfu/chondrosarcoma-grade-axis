@@ -1,0 +1,17 @@
+{
+  "panel": "Figure 6F candidate",
+  "status": "CANDIDATE_NOT_ACTIVATED",
+  "published_prototype": "Li et al. Nature Communications 2025 Figure 5A",
+  "prototype_doi": "10.1038/s41467-025-59155-w",
+  "plot_type": "grouped gene-by-human-genetic-evidence heatmap",
+  "n_mr_targets": 13,
+  "n_nominal_mr": 2,
+  "n_fdr_mr": 0,
+  "n_coloc_pairs": 26,
+  "n_evaluable_coloc_pairs": 20,
+  "max_pp_h4": 0.0850410230005234,
+  "n_coloc_pass": 0,
+  "n_causal_upgrades": 0,
+  "statistics_refit": false,
+  "main_figure_policy": "activate only after visual approval"
+}

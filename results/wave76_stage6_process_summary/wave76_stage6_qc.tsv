@@ -1,0 +1,12 @@
+check	status	observed	expected
+required_outputs_present	PASS	4	4
+pdf_readable	PASS	14	>0 pages
+pdf_a4	PASS	210.00x297.00 mm	210x297 mm
+pdf_fonts_embedded	PASS		none
+pdf_table_of_contents	PASS	1	1
+required_sections_markdown	PASS	9/9	9/9
+required_sections_pdf	PASS	9/9	9/9
+scientific_boundaries_present	PASS	4	4
+author_actions_explicit	PASS	5	5
+forbidden_marker_gate	PASS	0	0
+manifest_exact	PASS	True	True

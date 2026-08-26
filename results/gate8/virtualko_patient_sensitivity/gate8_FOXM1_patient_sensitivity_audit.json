@@ -1,0 +1,24 @@
+{
+  "interpretation": "Distance/rank only; no post-KO direction",
+  "candidate": "FOXM1",
+  "patient_order": ["High_L31", "High_L44", "Low_L07", "Low_L28", "Low_L81", "Med_L63"],
+  "seeds": {
+    "High_L31": 20260910,
+    "High_L44": 20260911,
+    "Low_L07": 20260912,
+    "Low_L28": 20260913,
+    "Low_L81": 20260914,
+    "Med_L63": 20260915
+  },
+  "nCores": 4,
+  "parameters": {
+    "nGenes": 1000,
+    "nNet": 5,
+    "nCells": 300,
+    "nComp": 3,
+    "q": 0.9,
+    "tensor_K": 3,
+    "manifold_dimensions": 5
+  },
+  "supportive_gate_pass": false
+}

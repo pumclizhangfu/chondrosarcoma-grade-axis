@@ -1,0 +1,10 @@
+item	value	status
+eligible_spatial_asset	GeoMx_four_case_CTA	ELIGIBLE_ROI_SEGMENT_SPATIAL
+full_signature_coverage	4/12	NOT_EVALUABLE_PANEL_COVERAGE_4_OF_12
+observable_core_score_positive_cases	1/4	DESCRIPTIVE
+observable_core_genes_positive_median	1/4	DESCRIPTIVE
+partial_panel_directional_support	FALSE	EXPLORATORY_ONLY
+s100b_like_eligible_cases	3/4	SENSITIVITY
+severe_technical_qc_sensitivity	FALSE	NOT_EVALUABLE_MISSING_CASE_REGION
+P7_observable_coverage	17/50	ENRICHMENT_EVALUABLE
+claim_boundary	ROI/segment localization; no Visium/WTA/full-signature/grade/causal claim	LOCKED

@@ -1,0 +1,37 @@
+gsm	title	methylation_class	who_diagnosis	grade	origin	tumor_site	age	gender	tissue	source_material	basename	platform	overlap_gse280135_exact_basename	conservative_nonkarolinska
+GSM9537773	Case_23, Chondrosarcoma	IDH_MUT_1	Chondrosarcoma	G2	SWE	Tibia	53	female	FFPE	FFPE	208404170105_R03C01	GPL33022	False	False
+GSM9537793	Case_43, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G2	NL	Scapula	63	female	KRYO	KRYO	206644420100_R08C01	GPL21145	False	True
+GSM9537794	Case_44, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G2	BSL	Femur	72	female	FFPE	FFPE	206897320048_R08C01	GPL21145	False	True
+GSM9537796	Case_46, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G2	SWE	Pelvis	57	male	FFPE	FFPE	208404170109_R02C01	GPL33022	False	False
+GSM9537804	Case_54, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	NL	Femur	58	female	KRYO	KRYO	207130360090_R05C01	GPL21145	False	True
+GSM9537806	Case_56, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	NL	Lung		female	KRYO	KRYO	207130360153_R01C01	GPL21145	False	True
+GSM9537807	Case_57, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	SWE	Pelvis	54	male	KRYO	KRYO	207953370145_R05C01	GPL33022	False	False
+GSM9537808	Case_58, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	SWE	Tibia	62	male	FFPE	FFPE	208404170089_R08C01	GPL33022	False	False
+GSM9537809	Case_59, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	SWE	Femur	77	male	FFPE	FFPE	208404170090_R03C01	GPL33022	False	False
+GSM9537810	Case_60, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	SWE	Femur	67	female	FFPE	FFPE	208404170090_R04C01	GPL33022	False	False
+GSM9537811	Case_61, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	SWE			male	FFPE	FFPE	208404170090_R06C01	GPL33022	False	False
+GSM9537812	Case_62, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	SWE	Pelvis	74	female	FFPE	FFPE	208404170090_R08C01	GPL33022	False	False
+GSM9537813	Case_63, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	SWE	Humerus	51	male	FFPE	FFPE	208404170105_R02C01	GPL33022	False	False
+GSM9537814	Case_64, Chondrosarcoma	IDH_MUT_2	Chondrosarcoma	G3	SWE	Sternum	79	male	FFPE	FFPE	208404170105_R04C01	GPL33022	False	False
+GSM9537864	Case_114, Chondrosarcoma	IDH_MUT_SB	Chondrosarcoma	G2	SWE	Skull	64	female	FFPE	FFPE	208404170087_R07C01	GPL33022	False	False
+GSM9537865	Case_115, Chondrosarcoma	IDH_MUT_SB	Chondrosarcoma	G3	SWE	Head & Neck	53	female	FFPE	FFPE	208404170072_R04C01	GPL33022	False	False
+GSM9537877	Case_127, Chondrosarcoma	IDH_WT_1	Chondrosarcoma	G2	NL	Thorax	75	male	KRYO	KRYO	207130360153_R06C01	GPL21145	False	True
+GSM9537878	Case_128, Chondrosarcoma	IDH_WT_1	Chondrosarcoma	G2	SWE	Thorax	38	male	FFPE	FFPE	208404170109_R03C01	GPL33022	False	False
+GSM9537880	Case_130, Chondrosarcoma	IDH_WT_1	Chondrosarcoma	G3	SWE	Foot	85	male	FFPE	FFPE	208404170087_R06C01	GPL33022	False	False
+GSM9537887	Case_137, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G2	NL		66	male	KRYO	KRYO	207130360090_R04C01	GPL21145	False	True
+GSM9537888	Case_138, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G2	NL	Scapula	51	male	KRYO	KRYO	207130360090_R08C01	GPL21145	False	True
+GSM9537890	Case_140, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G2	NL	Scapula	52	male	KRYO	KRYO	207130360143_R04C01	GPL21145	False	True
+GSM9537892	Case_142, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G2	SWE	Spine	58	female	KRYO	KRYO	207961470049_R03C01	GPL33022	False	False
+GSM9537893	Case_143, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G2	SWE	Femur	62	female	FFPE	FFPE	208404170090_R05C01	GPL33022	False	False
+GSM9537894	Case_144, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G2	SWE	Humerus	72	female	FFPE	FFPE	208404170105_R06C01	GPL33022	False	False
+GSM9537903	Case_153, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	NL	Scapula	42	male	KRYO	KRYO	207130360137_R08C01	GPL21145	False	True
+GSM9537904	Case_154, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	NL	Scapula	44	male	KRYO	KRYO	207130360143_R02C01	GPL21145	False	True
+GSM9537905	Case_155, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	NL	Rib	58	male	KRYO	KRYO	207130360143_R06C01	GPL21145	False	True
+GSM9537906	Case_156, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	NL	Diaphragma	58	male	KRYO	KRYO	207130360153_R02C01	GPL21145	False	True
+GSM9537907	Case_157, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	NL	Spine		male	KRYO	KRYO	207130360153_R03C01	GPL21145	False	True
+GSM9537908	Case_158, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	SWE	Thorax	59	female	FFPE	FFPE	208404170072_R08C01	GPL33022	False	False
+GSM9537909	Case_159, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	SWE	Femur	46	male	FFPE	FFPE	208404170087_R03C01	GPL33022	False	False
+GSM9537910	Case_160, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	SWE	Rib	61	female	FFPE	FFPE	208404170087_R04C01	GPL33022	False	False
+GSM9537911	Case_161, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	SWE	Thorax	80	female	FFPE	FFPE	208404170089_R03C01	GPL33022	False	False
+GSM9537912	Case_162, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	SWE	Spine	49	male	FFPE	FFPE	208404170089_R06C01	GPL33022	False	False
+GSM9537913	Case_163, Chondrosarcoma	IDH_WT_2	Chondrosarcoma	G3	SWE	Thorax	46	female	FFPE	FFPE	208404170105_R07C01	GPL33022	False	False

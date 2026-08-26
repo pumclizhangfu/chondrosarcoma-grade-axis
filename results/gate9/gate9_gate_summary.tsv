@@ -1,0 +1,6 @@
+gate	eligible_independent_gse_n	support_n	pass	role
+external_FOXM1_axis	1	0	False	primary disease replication
+FOXM1_human_LOF_DOWN	2	1	False	primary experimental direction
+MYC_human_GOF_UP	6	2	True	secondary gain-of-function
+MYC_human_GOF_UP_nonredundant_sensitivity	5	1	False	post-result exact-signature redundancy QC; does not replace preregistered gate
+Gate9_overall_FOXM1	3	0	False	requires both primary gates

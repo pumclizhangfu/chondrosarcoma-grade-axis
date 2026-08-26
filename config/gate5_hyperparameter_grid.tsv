@@ -1,0 +1,13 @@
+algorithm_family	locked_grid	selection_scope	notes
+Lasso	C=10^[-3,-2,-1,0,1,2,3]; penalty=l1	inner 4-fold	Probability from logistic link
+Ridge	C=10^[-3,-2,-1,0,1,2,3]; penalty=l2	inner 4-fold	Also used after PCA in the parsimonious baseline
+Enet	alpha fixed by workflow at 0.1-0.9; C=10^[-3,-2,-1,0,1,2,3]	inner 4-fold	Nine separately registered classifier variants
+Stepglm	direction fixed as forward/backward/both; AIC stopping; maximum 12 inputs	within training partition	Failure under separation is recorded, not hidden
+SVM	kernel=rbf; C=[0.1,1,10]; gamma=[scale,0.01,0.1]	inner 4-fold	Probability calibration occurs outside the learner using inner OOF predictions
+glmBoost	learning_rate=[0.05,0.1]; mstop=[25,50,100,200]	inner 4-fold	Component-wise linear logistic boosting implementation
+LDA	solver=lsqr; shrinkage=[auto,0.1,0.5,0.9]	inner 4-fold	Shrinkage is required because p can approach n
+plsRglm	n_components=[1,2,3,5]	inner 4-fold	PLS scores followed by binomial logistic regression
+RandomForest	n_estimators=500; max_features=[sqrt,0.3,0.6]; min_samples_leaf=[1,2,4]	inner 4-fold	Fixed seed per fit
+GBM	n_estimators=[50,100]; learning_rate=[0.03,0.1]; max_depth=[1,2]; min_samples_leaf=[2,4]	inner 4-fold	Stochastic gradient boosting classifier
+XGBoost	n_estimators=[50,100]; learning_rate=[0.03,0.1]; max_depth=[1,2]; subsample=[0.8,1.0]; colsample_bytree=0.8	inner 4-fold	Single-thread deterministic fit inside parallel workflow orchestration
+NaiveBayes	var_smoothing=10^[-11,-10,-9,-8,-7]	inner 4-fold	Gaussian feature likelihood

@@ -1,0 +1,4 @@
+figure_id	source_table	published_prototype	plot_type	palette_rule	review_action
+G11_F01C	results/figure6_review/G11_F01C_source.tsv	Xu et al. 2026 Fig.5A	annotated heatmap	Exact frozen AU2026 heat palette	Coverage limitation added inside panel; source rows unchanged
+G19_F02B	results/figure6_review/G19_F02B_source.tsv	Nicolle et al. 2019 Fig.4b	annotated heatmap	Exact frozen Gate 19 Nicolle heat palette	Seven populations compressed to consensus direction, BH-hit count and cross-cohort FDR status
+G19_F03B	results/figure6_review/G19_F03B_source.tsv	Dimitrov et al. 2022 LIANA consensus figures	ligand-receptor dot plot	Exact frozen LIANA blue-white-red endpoints	Top 15 by the existing frozen absolute-effect ranking; complete 287-row result retained in tables

@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "statistics_refit": false,
+  "palette_changed": false,
+  "published_grammar_changed": false,
+  "figure2_complete_113_registry_location": [
+    "Supplementary Figure S5",
+    "Supplementary Table S4"
+  ],
+  "review_copy": "figures/wave82_presubmission_readability/Figures_2_5_6_wave82_readability_review.pdf",
+  "review_copy_sha256": "f2b70afdad304753a67466c9442f20a6d39a5a9fe8441662c4a12423b08cc047",
+  "qc": [
+    {
+      "file": "figures/wave82_presubmission_readability/Figure_2_170x225mm_wave82_presubmission_v1.pdf",
+      "single_page": true,
+      "width_mm": 170.00000237358938,
+      "height_mm": 225.00000440809458,
+      "panel_letters_present": true,
+      "out_of_bounds_text_count": 0,
+      "minimum_text_pt": 5.0,
+      "minimum_text_4_8pt_pass": true,
+      "unembedded_font_count": 0,
+      "forbidden_marker_count": 0,
+      "sha256": "faa7be3d29632be0e9e7aa4926cbbcd850e5cde8321be219c9a1f82018b2806a"
+    },
+    {
+      "file": "figures/wave82_presubmission_readability/Figure_5_170x225mm_wave82_presubmission_v1.pdf",
+      "single_page": true,
+      "width_mm": 170.00000237358938,
+      "height_mm": 225.00000440809458,
+      "panel_letters_present": true,
+      "out_of_bounds_text_count": 0,
+      "minimum_text_pt": 4.81492805480957,
+      "minimum_text_4_8pt_pass": true,
+      "unembedded_font_count": 0,
+      "forbidden_marker_count": 0,
+      "sha256": "fe72b81dc1ae5a18c987f1abfd47b10a92a1e302690f1cfd6a84372f779ed667"
+    },
+    {
+      "file": "figures/wave82_presubmission_readability/Figure_6_170x225mm_wave82_presubmission_v1.pdf",
+      "single_page": true,
+      "width_mm": 170.00000237358938,
+      "height_mm": 225.00000440809458,
+      "panel_letters_present": true,
+      "out_of_bounds_text_count": 0,
+      "minimum_text_pt": 4.9638285636901855,
+      "minimum_text_4_8pt_pass": true,
+      "unembedded_font_count": 0,
+      "forbidden_marker_count": 0,
+      "sha256": "2b2394a2f09e431ea14a9417a876cfd2a9aab387f277cb57dcb2ac4b5006706e"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+gate	decision	completed_outer_splits	workflow_outer_fits_passed	workflow_outer_fits_total	eligible_workflows	nested_selection_auc	nested_selection_brier	pca5_ridge_auc	pca5_ridge_brier	auc_difference_ci_low	auc_difference_ci_high	external_matrix_loaded
+Gate5_full_113_benchmark	KEEP_PCA5_RIDGE_AS_PRIMARY	100	11249	11300	113	0.7782805429864253	0.16042801378502963	0.755656108597285	0.15873583202758187	-0.03619909502262442	0.08751885369532399	0

@@ -1,0 +1,3 @@
+figure_id	main_content	published_precedent	palette_rule	displaced_content
+G2_F11	Broad cell-type UMAP only	Su et al. 2024 Commun Biol Fig.1	Exact source vectors and colors; crop only	Preliminary-state UMAP retained in original source under Supplementary Figure S2
+G2_F12	Final lineage+CNV consensus UMAP only	Su et al. 2024 Commun Biol Fig.1; SCEVAN annotation convention	Exact source vectors and colors; crop only	SCEVAN-only UMAP retained in original source under Supplementary Figure S2

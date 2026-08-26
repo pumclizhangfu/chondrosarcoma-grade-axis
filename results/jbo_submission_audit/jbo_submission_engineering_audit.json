@@ -1,0 +1,8 @@
+{
+  "checks": 43,
+  "passed": 43,
+  "failed": 0,
+  "author_controlled_placeholders": 15,
+  "release_status": "CONDITIONAL_GO",
+  "interpretation": "Production and scientific checks passed; author-controlled submission fields remain."
+}

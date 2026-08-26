@@ -1,0 +1,16 @@
+section	parameter	frozen_value	rationale	prohibited_change
+phenotype_source	authoritative_file	Nicolle2019 Supplementary Data 1 MOMsamples sheet	Paper-source table preserves fractional-month OS and explicit wt labels better than rounded SDRF	No use of rounded SDRF OS when source-data value exists
+endpoint	os_definition	Overall survival in months; OS.event 1=death and 0=censored	Paper Fig.1e/Fig.4e labels time in months and Supplementary Data describes OS fields	No disease-free or progression-free reinterpretation
+population	primary	Histology G2 or G3; expression available; OS.delay and OS.event nonmissing	Matches frozen conventional-central grade-development question	No benign,G1,dedifferentiated,or unknown histology in the primary model
+exposure	core12_score	Calculate gene-wise z scores across all 56 frozen E-MTAB-7264 G2/G3 samples, then unweighted mean of the 12 genes	Exact Gate 6 score definition and independent of OS missingness	No survival-subset rescaling or weighting
+exposure	standardized_cox	Re-standardize the resulting score to 1 SD within the 49 complete-case survival population for interpretable HR per SD	Scale-only transformation after sample eligibility; rank and sign unchanged	No outcome-dependent transformation
+primary_model	formula	Surv(OS.delay,OS.event)~core12_sd	Twelve deaths permit one inferential coefficient	No ordinary multivariable adjusted Cox claim
+comparator	grade_model	Surv(OS.delay,OS.event)~I(Histology==G3), fit separately	Clinical benchmark only	No claim that the score is grade-independent
+km	cutpoint	Median core12 score among all 56 frozen G2/G3 samples; then apply unchanged to survival-complete cases	Prevents OS missingness or log-rank optimization from setting the split	No maximally selected rank statistic
+secondary_gene	models	Separate per-1-SD Cox models for all 12 frozen genes; BH across 12	Decomposes the locked score without selecting genes	No nominal-only gene claim
+secondary_genomics	coding	Use explicit wt/mutation strings from Supplementary Data 1; IDHmut if IDH1 or IDH2 mutated; CDKN2A loss if CN=-1 or -2 versus nonloss 0 or 1	Paper source-data description defines CDKN2A 0,-1,-2; wt labels are explicit	No missing-as-wild-type coding
+secondary_genomics	models	Separate univariable Cox for IDH,COL2A1,TP53,CDKN2A loss; BH across four	Low event count precludes joint adjustment	No favorable feature selection
+diagnostics	ph	cox.zph transform=km for primary and grade comparator; report every test and plot scaled Schoenfeld residuals	Required failure detection	No omitted diagnostic
+diagnostics	rmst	Fixed tau=60 months only if primary PH P<0.05 and both frozen median groups have observed support through 60 months	Predeclared non-PH fallback	No data-driven tau
+performance	concordance	Harrell C with SE plus 1000 patient-level bootstrap optimism correction for the one-variable primary model	Quantifies discrimination without feature selection	No internal bootstrap relabeled external validation
+claim	primary_support	Two-sided Wald P<0.05 with HR direction reported; low-event single-cohort finding remains exploratory	Transparent prespecified test	No clinical utility or causal language

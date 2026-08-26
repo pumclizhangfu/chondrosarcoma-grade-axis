@@ -1,0 +1,10 @@
+palette_id	role	hex	published_source	panel	extraction_note
+XU2025_canvas	forest_canvas	#FFFFFF	Xu et al. Discover Oncology 2025 doi:10.1007/s12672-025-02654-5	Fig.2 and Fig.5	Exact dominant rendered pixel
+XU2025_forest_band	forest_alternating_band	#EFF3F2	Xu et al. Discover Oncology 2025 doi:10.1007/s12672-025-02654-5	Fig.2 and Fig.5	Exact dominant rendered pixel
+XU2025_forest_blue	forest_point_ci	#4575B4	Xu et al. Discover Oncology 2025 doi:10.1007/s12672-025-02654-5	Fig.2 and Fig.5	Sampled saturated rendered pixel
+XU2025_text	text_axes	#000000	Xu et al. Discover Oncology 2025 doi:10.1007/s12672-025-02654-5	All referenced panels	Exact rendered pixel
+XU2025_scatter_canvas	scatter_canvas	#EBEBE9	Xu et al. Discover Oncology 2025 doi:10.1007/s12672-025-02654-5	Fig.3-4 and Fig.6	Exact dominant rendered pixel
+XU2025_scatter_lightblue	ivw_or_exposure_line	#A1BDCF	Xu et al. Discover Oncology 2025 doi:10.1007/s12672-025-02654-5	Fig.3-4 and Fig.6	Sampled line pixel
+XU2025_scatter_lightgreen	weighted_median_or_outcome_line	#ADCCAC	Xu et al. Discover Oncology 2025 doi:10.1007/s12672-025-02654-5	Fig.3-4 and Fig.6	Sampled line pixel
+XU2025_scatter_blue	mr_egger_line	#4575B4	Xu et al. Discover Oncology 2025 doi:10.1007/s12672-025-02654-5	Fig.3-4 and Fig.6	Sampled saturated line pixel
+XU2025_scatter_green	weighted_mode_line	#69A96B	Xu et al. Discover Oncology 2025 doi:10.1007/s12672-025-02654-5	Fig.3-4 and Fig.6	Sampled saturated line pixel

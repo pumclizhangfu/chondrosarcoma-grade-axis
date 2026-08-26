@@ -1,0 +1,3 @@
+candidate	seed	n_genes	n_cells	n_cores	alignment_method	max_abs_weight_before_rescale	global_rescale_applied
+FOXM1	20260901	2000	5624	NA	package_standard	0.973	FALSE
+MYC	20260902	2000	5624	NA	package_standard	0.986	FALSE

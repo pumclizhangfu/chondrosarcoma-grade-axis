@@ -1,0 +1,8 @@
+priority	figure	panels	package_pages	finding	next_action
+HIGH	Figure S4	A-H	9-10	QC labels and heatmap annotations are the densest legacy text in the bulk-QC set	Re-export from the Gate 4 plotting script at the locked 170-mm destination size while retaining the existing QC grammars and palettes
+HIGH	Figure S5	A-C	11-12	The complete 113-workflow labels are necessarily dense and are the main readability risk in the machine-learning audit	Re-export the 113-workflow heatmap, dot plot and feature-count plot for the final continuation-sheet dimensions without filtering workflows
+MEDIUM	Figure S12	E-F	32	Network node labels are small at final size although the network structures remain visually intact	Re-export from the Gate 13 network script with the same layouts and palette but larger label text
+MEDIUM	Figure S15	A	38	The two-cohort table-forest has small table text but remains readable when enlarged	Re-export only if the 100-percent view check fails after author review
+HIGH	Figure S16	A	39	The complete deconvolution small-multiple panel has dense facet labels	Re-export from the Gate 19 script at final width with larger facet and axis text
+HIGH	Figure S19	B-U	45-49	Four regional association panels per continuation sheet produce the smallest vector text in the package	Re-export compact regional panels from the Gate 14 data using the same paired regional-scatter grammar and palette
+RESOLVED	Figures S1, S6 and S12	S1A; S6D; S12B-C	1,16,30-31	Four source pages carried legacy text-bounding-box warnings, but all composed output text remains inside the final page and no clipping was visible on the review boards	Retain in the source audit; no missing or substitute panel is required

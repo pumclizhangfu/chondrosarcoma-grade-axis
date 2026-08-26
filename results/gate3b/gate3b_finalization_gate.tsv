@@ -1,0 +1,8 @@
+check	observed	expected	status
+prior gate files	3	3	PASS
+prior failing gate rows	0	0	PASS
+patient models with selected K	6	6	PASS
+boundary extensions required	0	0	PASS
+projection eligibility agrees with status	False	False	PASS
+formal primary nonproliferative count recorded	True	True	PASS
+GSE299759 accessed	False	False	PASS

@@ -1,0 +1,15 @@
+role	hex	published_source	panel	pixel_provenance
+score_low_blue	#1F78B4	Nicolle et al. Nature Communications 2019	Fig.4 C2 and KM curve	Exact dominant RGB recovered from official 1741x2564 Fig.4 PNG
+score_high_red	#E31A1C	Nicolle et al. Nature Communications 2019	Fig.4 C6 and KM curve	Exact dominant RGB recovered from official 1741x2564 Fig.4 PNG
+class_c1_lightblue	#A6CEE3	Nicolle et al. Nature Communications 2019	Fig.4 C1	Exact dominant RGB recovered from official Fig.4 PNG
+class_c3_magenta	#CB4BDA	Nicolle et al. Nature Communications 2019	Fig.4 C3	Exact dominant RGB recovered from official Fig.4 PNG
+class_c4_green	#B2DF8A	Nicolle et al. Nature Communications 2019	Fig.4 C4	Exact dominant RGB recovered from official Fig.4 PNG
+class_c5_gold	#E6AB02	Nicolle et al. Nature Communications 2019	Fig.4 C5 and KM curve	Exact dominant RGB recovered from official Fig.4 PNG
+idh_green	#238B45	Nicolle et al. Nature Communications 2019	Fig.4b IDH alteration rows	Exact dominant RGB recovered from official Fig.4 PNG
+col2a1_purple	#6A51A3	Nicolle et al. Nature Communications 2019	Fig.4b COL2A1 alteration row	Exact dominant RGB recovered from official Fig.4 PNG
+cdkn2a_lightblue	#80B1D3	Nicolle et al. Nature Communications 2019	Fig.4b CDKN2A loss row	Exact dominant RGB recovered from official Fig.4 PNG
+tp53_salmon	#FB8072	Nicolle et al. Nature Communications 2019	Fig.4b genetic annotation grammar	Exact dominant RGB recovered from official Fig.4 PNG
+missing_gray	#BEBEBE	Nicolle et al. Nature Communications 2019	Fig.4b missing annotations	Exact dominant RGB recovered from official Fig.4 PNG
+alternating_row	#EDEDED	Nicolle et al. Nature Communications 2019	Fig.4f forest table	Exact dominant RGB recovered from official Fig.4 PNG
+ink	#000000	Nicolle et al. Nature Communications 2019	Fig.4e-f axes and forest glyphs	Exact RGB
+paper	#FFFFFF	Nicolle et al. Nature Communications 2019	Fig.4 background	Exact RGB

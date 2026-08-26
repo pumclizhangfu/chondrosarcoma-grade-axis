@@ -1,0 +1,9 @@
+{
+  "status": "WAVE32_ASSET_GATE_PASS",
+  "n_gate_checks": 17,
+  "n_gate_pass": 17,
+  "n_author_filtered_cells": 1464,
+  "n_patients": 10,
+  "n_author_states": 7,
+  "n_primary_evaluable_patients": 8
+}

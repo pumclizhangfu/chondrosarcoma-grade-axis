@@ -1,0 +1,9 @@
+check	pass
+six_unique_main_figures	True
+all_individual_figure_qc_pass	True
+all_release_copies_match_sources	True
+all_three_formats_exist	True
+combined_review_pdf_has_six_pages	True
+contact_sheet_exists	True
+figure5_is_wave51_v10	True
+no_analysis_refit	True

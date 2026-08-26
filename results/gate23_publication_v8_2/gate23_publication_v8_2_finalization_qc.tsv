@@ -1,0 +1,13 @@
+check	pass	detail
+contract_has_five_main_assets	TRUE	G23_F01, G23_F02, G23_F03, G23_F04, G23_F05
+numeric_heatmap_demoted_to_supplement	TRUE	G23_F05_numeric is retained as a full numeric audit companion
+all_18_expected_files_exist	TRUE	18/18 files present
+all_assets_nonempty	TRUE	minimum bytes = 20299
+all_assets_have_sha256	TRUE	SHA-256 recorded for PDF, PNG and TIFF
+format_extensions_match_paths	TRUE	manifest format field equals each file extension
+all_manifest_paths_unique	TRUE	18 unique paths for 18 rows
+legacy_v2_integrity_passed	TRUE	13/13 legacy checks passed
+v8_2_dotmatrix_integrity_passed	TRUE	14/14 V8.2 checks passed
+v8_2_minimum_text_passed	TRUE	minimum geom text = 6.54 pt; legend text = 6.50 pt
+no_analysis_values_changed	TRUE	visual-only revision; frozen source tables reused
+legacy_heatmap_preserved	TRUE	legacy numeric heatmap remains present in all three formats

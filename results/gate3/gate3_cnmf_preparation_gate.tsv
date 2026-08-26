@@ -1,0 +1,11 @@
+check	observed	expected	status
+eligible recurrent-state malignant cells	9928	9928	PASS
+balanced discovery cells	5445	5445	PASS
+patients represented	6	6	PASS
+maximum selected cells per patient	1000	1000	PASS
+cell identifiers unique	True	True	PASS
+gene symbols unique	True	True	PASS
+counts stored as sparse	True	True	PASS
+counts nonnegative integer	True	True	PASS
+zero-sum cells	0	0	PASS
+genes detected in at least 10 selected cells	18126	18126	PASS

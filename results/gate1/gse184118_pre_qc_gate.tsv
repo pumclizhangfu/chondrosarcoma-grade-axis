@@ -1,0 +1,9 @@
+check	observed	expected	status
+outer archive byte size	542883840	542883840	PASS
+sample archives loaded	11	11	PASS
+metadata samples represented	11	11	PASS
+unique cell identifiers	True	True	PASS
+single shared feature definition	1	1	PASS
+strict conventional-central samples	6	6	PASS
+negative counts detected	False	False	PASS
+all expected sample IDs	True	True	PASS

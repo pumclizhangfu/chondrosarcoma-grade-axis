@@ -1,0 +1,2 @@
+gate	decision	flagged_samples	flagged_sample_ids	flagged_development_samples	flagged_development_sample_ids	external_test_status
+Gate4_bulk_reconstruction	CONDITIONAL_PASS_RETAIN_FLAGS	3	Li041;NY006;TR016	1	NY006	GSE299759_SEALED

@@ -1,0 +1,22 @@
+{
+  "interpretation": "Differential-regulation distance/rank only; no post-KO direction or fold change",
+  "scTenifoldKnk_version": "1.0.3",
+  "scTenifoldNet_version": "1.3",
+  "Matrix_version": "1.7.5",
+  "candidate_seeds": {
+    "FOXM1": 20260901,
+    "MYC": 20260902
+  },
+  "parameters": {
+    "nNet": 10,
+    "nCells": 500,
+    "nComp": 3,
+    "q": 0.9,
+    "scaleScores": true,
+    "symmetric": false,
+    "tensor_K": 3,
+    "tensor_maxIter": 1000,
+    "tensor_maxError": 1e-05,
+    "manifold_dimensions": 5
+  }
+}

@@ -1,0 +1,11 @@
+check	pass
+wave48_all_figure_qc_pass	True
+active_six_figure_outputs_exist	True
+figure4_pdf_png_tiff_exist	True
+all_panel_contract_sources_exist	True
+figure4_legend_matches_wave48_panels	True
+legacy_figure4_legend_removed	True
+main_text_panel_citations_synced	True
+figure4_declared_frozen_at_wave48	True
+no_provisional_marker_in_figure4_legend	True
+no_analysis_refit_in_wave48	True

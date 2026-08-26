@@ -1,0 +1,14 @@
+gene_symbol	frozen_family	p_wald	BH_27_evaluable	mr_evaluable	fibroblast_evaluable	muscle_evaluable	mr_nominal	mr_fdr	fibroblast_coloc	muscle_coloc	joint_upgrade	signal_count	published_prototype	prototype_doi	candidate_version
+CCNA2	CORE12	0.5799049098798885	0.753876382843855	True	True	True	False	False	False	False	False	0	Li et al. 2025 Figure 5A	10.1038/s41467-025-59155-w	v2_prototype_close
+CDCA8	CORE12	0.5283145845155589	0.753876382843855	True	True	True	False	False	False	False	False	0	Li et al. 2025 Figure 5A	10.1038/s41467-025-59155-w	v2_prototype_close
+CENPE	CORE12	0.4495415154233531	0.753876382843855	True	True	False	False	False	False	False	False	0	Li et al. 2025 Figure 5A	10.1038/s41467-025-59155-w	v2_prototype_close
+CENPF	CORE12	0.5558811327792883	0.753876382843855	True	True	False	False	False	False	False	False	0	Li et al. 2025 Figure 5A	10.1038/s41467-025-59155-w	v2_prototype_close
+NUSAP1	CORE12	0.6547264643545756	0.7737676396917711	True	True	True	False	False	False	False	False	0	Li et al. 2025 Figure 5A	10.1038/s41467-025-59155-w	v2_prototype_close
+PLK1	CORE12	0.0300754328273799	0.2955597255734041	True	True	True	True	False	False	False	False	1	Li et al. 2025 Figure 5A	10.1038/s41467-025-59155-w	v2_prototype_close
+BIRC5	YM155_TARGET	0.8668034369905915	0.8668034369905915	True	True	False	False	False	False	False	False	0	Li et al. 2025 Figure 5A	10.1038/s41467-025-59155-w	v2_prototype_close
+FGFR1	FORETINIB_TARGET	0.10511678314768	0.4555060603066134	True	True	True	False	False	False	False	False	0	Li et al. 2025 Figure 5A	10.1038/s41467-025-59155-w	v2_prototype_close
+FLT1	FORETINIB_TARGET	0.0454707270112929	0.2955597255734041	True	True	True	True	False	False	False	False	1	Li et al. 2025 Figure 5A	10.1038/s41467-025-59155-w	v2_prototype_close
+FLT3	FORETINIB_TARGET	0.4987727270599172	0.753876382843855	True	False	False	False	False	False	False	False	0	Li et al. 2025 Figure 5A	10.1038/s41467-025-59155-w	v2_prototype_close
+FLT4	FORETINIB_TARGET	0.5219780805100358	0.753876382843855	True	False	True	False	False	False	False	False	0	Li et al. 2025 Figure 5A	10.1038/s41467-025-59155-w	v2_prototype_close
+TEK	FORETINIB_TARGET	0.2310315607531381	0.7508525724476989	True	True	True	False	False	False	False	False	0	Li et al. 2025 Figure 5A	10.1038/s41467-025-59155-w	v2_prototype_close
+ADK	SANGIVAMYCIN_TARGET	0.7364572351444367	0.7978286714064731	True	True	True	False	False	False	False	False	0	Li et al. 2025 Figure 5A	10.1038/s41467-025-59155-w	v2_prototype_close

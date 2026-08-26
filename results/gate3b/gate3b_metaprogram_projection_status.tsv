@@ -1,0 +1,2 @@
+projection_status	eligible_metaprograms	eligible_metaprogram_ids	target_cells_if_run	reason	GSE299759_accessed
+NOT_RUN_NO_LOCKED_ELIGIBLE_METAPROGRAM	0		10108	No meta-program passed the locked recurrence, member-cosine, top50-Jaccard, and ribosomal filters; fixed-spectra projection would create an unapproved signature.	False

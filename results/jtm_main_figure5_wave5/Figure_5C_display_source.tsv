@@ -1,0 +1,5 @@
+candidate	direction	expected_direction_patient_n	patient_n	exact_two_sided_sign_test_p	median_patient_core_delta	real_directional_magnitude	randomized_directional_magnitude	real_exceeds_randomized	reciprocal_core_gene_n_candidate	aligned_effect	row_label	value_label	value_x	value_hjust	value_color	status_label
+FOXM1	OE	5	6	0.21875	0.0000541438038669852	0.0000541438038669852	0.000140868488210522	False	0	0.0000541438038669852	FOXM1 OE	5.4e-05	0.000154143803866985	0	#000000	5/6; random FAIL
+FOXM1	KO	2	6	0.6875	0	0	0	False	0	0	FOXM1 KO	0.0e+00	0.0001	0	#000000	2/6; random FAIL
+MYC	OE	4	6	0.6875	0.00528795164614173	0.00528795164614173	0.0996040230919815	False	3	0.00528795164614173	MYC OE	0.0053	0.00516795164614173	1	#FFFFFF	4/6; random FAIL
+MYC	KO	4	6	0.6875	-0.00168690183922543	0.00168690183922543	-0.000414544592418596	True	3	0.00168690183922543	MYC KO	0.0017	0.00178690183922543	0	#000000	4/6; random PASS

@@ -1,0 +1,28 @@
+gene_symbol	frozen_family	frozen_origin	priority	no_substitution_rule	entrez_id	ensembl_gene_id	chr	gene_start_grch38	gene_end_grch38	strand	window_start_grch38	window_end_grch38
+ASPM	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed	259266	ENSG00000066279	1	197084126	197146694	-	196584126	197646694
+CCNA2	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed	890	ENSG00000145386	4	121816443	121823883	-	121316443	122323883
+CDCA8	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed	55143	ENSG00000134690	1	37692515	37709719	+	37192515	38209719
+CENPE	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed	1062	ENSG00000138778	4	103105810	103198343	-	102605810	103698343
+CENPF	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed	1063	ENSG00000117724	1	214603194	214664571	+	214103194	215164571
+CKAP2L	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed	150468	ENSG00000169607	2	112736350	112764609	-	112236350	113264609
+DEPDC1	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed	55635	ENSG00000024526	1	68474151	68497082	-	67974151	68997082
+KIF20A	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed	10112	ENSG00000112984	5	138179111	138187720	+	137679111	138687720
+NUSAP1	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed	51203	ENSG00000137804	15	41332880	41381046	+	40832880	41881046
+PLK1	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed	5347	ENSG00000166851	16	23678888	23690367	+	23178888	24190367
+SGO1	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed	151648	ENSG00000129810	3	20169479	20186233	-	19669479	20686233
+TOP2A	CORE12	Gate 8 frozen proliferation core	PRIMARY	No replacement after eQTL or outcome effects are observed	7153	ENSG00000131747	17	40388524	40417896	-	39888524	40917896
+BIRC5	YM155_TARGET	Gate 12 GDSC target evidence	SECONDARY	No target expansion after MR results	332	ENSG00000089685	17	78214252	78225635	+	77714252	78725635
+EGFR	FORETINIB_TARGET	Gate 12 GDSC target evidence	SECONDARY	No target expansion after MR results	1956	ENSG00000146648	7	55019020	55208080	+	54519020	55708080
+FGFR1	FORETINIB_TARGET	Gate 12 GDSC target evidence	SECONDARY	No target expansion after MR results	2260	ENSG00000077782	8	38411137	38467845	-	37911137	38967845
+FLT1	FORETINIB_TARGET	Gate 13 ChEMBL mechanism evidence	SECONDARY	No target expansion after MR results	2321	ENSG00000102755	13	28368091	28495128	-	27868091	28995128
+FLT3	FORETINIB_TARGET	Gate 13 ChEMBL mechanism evidence	SECONDARY	No target expansion after MR results	2322	ENSG00000122025	13	28003273	28100576	-	27503273	28600576
+FLT4	FORETINIB_TARGET	Gate 12 GDSC and Gate 13 ChEMBL mechanism evidence	SECONDARY	No target expansion after MR results	2324	ENSG00000037280	5	180601505	180649600	-	180101505	181149600
+KDR	FORETINIB_TARGET	Gate 12 GDSC and Gate 13 ChEMBL mechanism evidence	SECONDARY	No target expansion after MR results	3791	ENSG00000128052	4	55078480	55125595	-	54578480	55625595
+KIT	FORETINIB_TARGET	Gate 13 ChEMBL mechanism evidence	SECONDARY	No target expansion after MR results	3815	ENSG00000157404	4	54657956	54740715	+	54157956	55240715
+MET	FORETINIB_TARGET	Gate 12 GDSC and Gate 13 ChEMBL mechanism evidence	SECONDARY	No target expansion after MR results	4233	ENSG00000105976	7	116672195	116769910	+	116172195	117269910
+MST1R	FORETINIB_TARGET	Gate 12 GDSC target evidence	SECONDARY	No target expansion after MR results	4486	ENSG00000164078	3	49887002	49903637	-	49387002	50403637
+PDGFRA	FORETINIB_TARGET	Gate 13 ChEMBL mechanism evidence	SECONDARY	No target expansion after MR results	5156	ENSG00000134853	4	54229292	54298245	+	53729292	54798245
+PDGFRB	FORETINIB_TARGET	Gate 12 GDSC and Gate 13 ChEMBL mechanism evidence	SECONDARY	No target expansion after MR results	5159	ENSG00000113721	5	150113838	150155845	-	149613838	150655845
+TEK	FORETINIB_TARGET	Gate 12 GDSC and Gate 13 ChEMBL mechanism evidence	SECONDARY	No target expansion after MR results	7010	ENSG00000120156	9	27109224	27230174	+	26609224	27730174
+ADK	SANGIVAMYCIN_TARGET	Gate 13 ChEMBL stringent activity evidence	SECONDARY	No target expansion after MR results	132	ENSG00000156110	10	74151220	74709290	+	73651220	75209290
+GRK1	SANGIVAMYCIN_TARGET	Gate 13 ChEMBL stringent activity evidence	SECONDARY	No target expansion after MR results	6011	ENSG00000185974	13	4330	11261	+	1	511261

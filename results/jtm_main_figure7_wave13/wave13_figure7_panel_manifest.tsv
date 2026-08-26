@@ -1,0 +1,6 @@
+panel	source	sha256	prototype
+A	results/figure7_review/figure7A_cal78_dependency_source.tsv	c9282aa14463a122a19b6b352b7fba10d84773929f57fd4c7ec51791244c30bd	Xu et al., Journal of Translational Medicine 2026, doi:10.1186/s12967-025-07621-w
+B	results/figure7_review/figure7B_cross_platform_source.tsv	c4e755d1b97092b4ba0b3d98598720d42d9285f2ee2596931bdf9e33bf67ec89	Xu et al., Journal of Translational Medicine 2026, doi:10.1186/s12967-025-07621-w
+C	results/figure7_review/figure7C_reversal_source.tsv	69626fe76943ecdbf5434cfda49427a29b165579138fc2c0f769d5242fa4a439	Xu et al., Journal of Translational Medicine 2026, doi:10.1186/s12967-025-07621-w
+D	results/figure7_review/figure7D_mr_forest_source.tsv	39e72aa06e9cba98b51b78c904630bfb98ad3611719fccc4c072207b42e0957a	Xu et al., Discover Oncology 2025 Figure 2, doi:10.1007/s12672-025-02654-5
+E	results/gate14/gate14_coloc_summary.tsv	e144b28d467a32cea6fb8528c70255d2395538d7d2318234be921768d1d05391	Jiang et al., Human Molecular Genetics 2025 Figure 3E, doi:10.1093/hmg/ddae159

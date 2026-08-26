@@ -1,0 +1,44 @@
+check	pass	observed
+disease_query_exact_150_up_26_down	TRUE	150;26
+disease_query_unique_genes	TRUE	176
+coverage_YM155_0.0007_6H	TRUE	144;15;False
+coverage_YM155_0.00006_6H	TRUE	144;15;False
+coverage_YM155_0.0007_24H	TRUE	144;15;False
+coverage_YM155_0.00006_24H	TRUE	144;15;False
+coverage_FORETINIB_0.214_6H	TRUE	144;15;False
+coverage_FORETINIB_0.214_24H	TRUE	144;15;False
+coverage_SANGIVAMYCIN_2_24H	TRUE	139;23;True
+seven_locked_contrasts	TRUE	7
+all_replicate_qc_pass	TRUE	0.908545546401325
+fgsea_evaluable_arm_total	TRUE	8
+fgsea_g3_up_arm_count	TRUE	7
+fgsea_g3_down_arm_count	TRUE	1
+fgsea_g3_down_candidate	TRUE	['Sangivamycin']
+only_sangivamycin_bidirectional_evaluable	TRUE	1
+reversal_score_formula	TRUE	1.273604676102019
+sangivamycin_primary_reversal_false	TRUE	FALSE
+ym155_not_evaluable_not_negative	TRUE	NOT_EVALUABLE_QUERY_COVERAGE
+foretinib_not_evaluable_not_negative	TRUE	NOT_EVALUABLE_QUERY_COVERAGE
+sangivamycin_not_supported	TRUE	NOT_SUPPORTED
+all_core12_measured	TRUE	7
+no_core12_reversal_pass	TRUE	0
+ctd_exact_zero_all_candidates	TRUE	['0', '0', '0']
+l1000_sangivamycin_absent_both_phases	TRUE	2
+l1000_ym155_fore_metdata_present	TRUE	['73', '48', '0', '42', '156', '0']
+chembl_all_exact_inchikey	TRUE	3
+foretinib_three_populated_sources	TRUE	[8, 0, 9, 151]
+sangivamycin_two_stringent_activity_genes	TRUE	2
+string_519_edges	TRUE	519
+string_all_score_ge_0700	TRUE	0.7
+string_no_first_shell_expansion	TRUE	197
+gprofiler_has_significant_terms	TRUE	674
+gprofiler_intersections_are_genes	TRUE	all mapped
+eight_figure_contracts_generated	TRUE	['GENERATED', 'GENERATED', 'GENERATED', 'GENERATED', 'GENERATED', 'GENERATED', 'GENERATED', 'GENERATED']
+G13_F01_pdf_png_pair	TRUE	1;1
+G13_F02_pdf_png_pair	TRUE	1;1
+G13_F03_pdf_png_pair	TRUE	1;1
+G13_F04_pdf_png_pair	TRUE	1;1
+G13_F05_pdf_png_pair	TRUE	1;1
+G13_F06_pdf_png_pair	TRUE	1;1
+G13_F07_pdf_png_pair	TRUE	1;1
+G13_F08_pdf_png_pair	TRUE	1;1

@@ -1,0 +1,67 @@
+{
+  "topic": "Conventional central chondrosarcoma grade ecosystem",
+  "current_stage": "6",
+  "pipeline_state": "completed",
+  "updated_utc": "2026-08-26T01:40:54.971962+00:00",
+  "stages": {
+    "4.5": {
+      "name": "FINAL INTEGRITY",
+      "status": "completed",
+      "verdict": "PASS",
+      "checkpoint_confirmed": true,
+      "outputs": [
+        "reports/187_wave71_stage45_final_integrity_verification.md",
+        "results/manuscript_final_integrity_wave71/wave71_stage_4_5_final_summary.json",
+        "reports/191_wave74_postfigure_integrity.md",
+        "results/wave74_postfigure_integrity/wave74_postfigure_integrity_summary.json"
+      ]
+    },
+    "5": {
+      "name": "FINALIZE",
+      "status": "completed",
+      "mode": "journal-neutral format-convert",
+      "checkpoint_confirmed": true,
+      "checkpoint_type": "MANDATORY",
+      "outputs": [
+        "release/wave75_stage5_journal_neutral_v3",
+        "release/wave75_stage5_journal_neutral_v3.zip",
+        "reports/192_wave75_stage5_journal_neutral_submission_package.md"
+      ],
+      "qc": "32/32 PASS"
+    },
+    "6": {
+      "name": "PROCESS SUMMARY",
+      "status": "completed",
+      "mode": "auto / Chinese-first",
+      "checkpoint_confirmed": true,
+      "outputs": [
+        "release/wave76_stage6_process_summary/paper_creation_process.md",
+        "release/wave76_stage6_process_summary/paper_creation_process_zh.tex",
+        "release/wave76_stage6_process_summary/paper_creation_process_zh.pdf",
+        "reports/193_wave76_stage6_process_summary.md"
+      ],
+      "qc": "11/11 PASS"
+    }
+  },
+  "materials": {
+    "verified_final_draft": true,
+    "journal_neutral_editable_package": true,
+    "target_journal_selected": false,
+    "administrative_placeholders_completed": false,
+    "target_specific_latex_or_portal_pdf": false,
+    "main_figure_freeze_wave74": true,
+    "stage6_process_record": true,
+    "pipeline_complete": true
+  },
+  "next_checkpoint": "Pipeline complete. Start a target-specific formatting branch only after the target journal and author-controlled fields are supplied.",
+  "superseded_releases": {
+    "wave72_stage5_journal_neutral_v2": "Superseded by Wave75 because Figure 2 was replaced by the approved clean display-only composition. Retained as historical provenance; do not submit."
+  },
+  "unresolved_author_actions": [
+    "select target journal and article type",
+    "complete authors, affiliations, CRediT roles, funding, ethics, conflicts and acknowledgements",
+    "provide author bibliography for self-overlap screening",
+    "create a public repository URL/DOI",
+    "approve the cover letter and inspect the final target-journal PDF line by line"
+  ]
+}

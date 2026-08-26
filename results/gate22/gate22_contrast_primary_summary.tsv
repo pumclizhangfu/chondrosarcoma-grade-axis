@@ -1,0 +1,8 @@
+contrast_id	expected_type	evaluable	both_directions_correct	both_nominal_p_lt_005	both_global_BH_lt_010	contrast_pass
+GSE156565_HIF1A	reversal	TRUE	FALSE	FALSE	TRUE	FALSE
+GSE156565_EPAS1	reversal	TRUE	FALSE	FALSE	FALSE	FALSE
+GSE248490_SIRT1	reversal	FALSE	FALSE	NA	NA	FALSE
+GSE289237_HMGA2	concordance	FALSE	NA	FALSE	FALSE	FALSE
+GSE261434_L2975	reversal	FALSE	FALSE	NA	NA	FALSE
+GSE261434_SW1353	reversal	FALSE	NA	NA	NA	FALSE
+GSE261434_pooled	reversal	FALSE	FALSE	NA	NA	FALSE

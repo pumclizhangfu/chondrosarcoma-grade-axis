@@ -1,0 +1,6 @@
+selector	outer_split_id	training_n	input_features	selected_features	deterministic_repeat	warning_count	runtime_seconds_two_fits	status	exception
+Lasso	R01_F1	44	30	10	True	0	0.016037249995861202	PASS	
+RF	R01_F1	44	30	10	True	0	0.9859890000079758	PASS	
+glmBoost	R01_F1	44	30	8	True	0	0.002130666980519891	PASS	
+Stepglm (backward)	R01_F1	44	12	4	True	0	0.27819870895473287	PASS	
+Stepglm (both)	R01_F1	44	12	3	True	0	0.07465170801151544	PASS	

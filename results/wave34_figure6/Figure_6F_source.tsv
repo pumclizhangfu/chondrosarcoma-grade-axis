@@ -1,0 +1,6 @@
+evidence_layer	evaluable	passed	criterion
+Cross-platform drug Tier 1/2	76 compounds	0	Tier 1 or Tier 2
+Bidirectional transcriptional reversal	1/3 candidates	0	both disease arms
+core12 perturbational reversal	7 conditions	0	frozen reversal rule
+Single-instrument cis-MR	13 tests	0	BH FDR < 0.05
+MR-colocalization	20/26 pairs	0	PP.H4 ≥ 0.70

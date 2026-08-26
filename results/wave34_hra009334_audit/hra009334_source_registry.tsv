@@ -1,0 +1,7 @@
+source_id	source_type	url	retrieved_on	verified_information	local_redistribution
+HRA-S01	primary_article	https://link.springer.com/article/10.1007/s10565-026-10188-x	2026-08-24	Ten patients; 81943 retained cells; 10X 3-prime v3; CellRanger 6.0.0; accession HRA009334	Link only
+HRA-S02	primary_article_PMC	https://pmc.ncbi.nlm.nih.gov/articles/PMC13186804/	2026-08-24	Article identity and associated supplementary material	Link only
+HRA-S03	publisher_supplement_Table_S1	https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs10565-026-10188-x/MediaObjects/10565_2026_10188_MOESM1_ESM.docx	2026-08-24	Per-sample group age sex tumor type histology location and tissue type; SHA256 6aa0b84b22bea671ed22737ba82089d3879ec7dc27841d2504cc5d5eeeae6c30; 4373026 bytes	Not redistributed; factual eligibility audit only
+HRA-S04	GSA-Human_official_education	https://ngdc.cncb.ac.cn/education/tutorials/gsa-human/	2026-08-24	Human genomic data platform uses DAC-controlled access	Link only
+HRA-S05	GSA-Human_request_guide	https://ngdc.cncb.ac.cn/gsa-human/document/GSA-Human_Request_Guide_for_Users_us.pdf	2026-08-24	User request and DAC approval workflow	Link only
+

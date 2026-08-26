@@ -1,0 +1,2 @@
+panel	status	published_prototype	prototype_doi	plot_type	n_targets	n_nominal_mr	n_fdr_mr	n_fibroblast_evaluable	n_muscle_evaluable	n_fibroblast_coloc_pass	n_muscle_coloc_pass	n_joint_upgrade	statistics_refit	main_figure_policy
+Figure 6F candidate v3	CANDIDATE_NOT_ACTIVATED	Li et al. Nature Communications 2025 Figure 5A	10.1038/s41467-025-59155-w	compact categorical gene-evidence matrix with merged joint endpoint	13	2	0	11	9	0	0	0	False	activate only after visual approval

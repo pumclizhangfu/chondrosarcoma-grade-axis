@@ -1,0 +1,9 @@
+{
+  "decision": "PASS",
+  "outer_split_id": "LOCO_LY",
+  "prediction_rows": 1921,
+  "runtime_seconds": 84.11035900004208,
+  "test_n": 17,
+  "workflow_passed": 113,
+  "workflow_rows": 113
+}

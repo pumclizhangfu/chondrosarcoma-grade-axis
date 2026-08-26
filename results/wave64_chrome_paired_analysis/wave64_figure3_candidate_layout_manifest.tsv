@@ -1,0 +1,6 @@
+figure	panel	source_pdf	wave64_change	slot_x_mm	slot_y_mm	slot_width_mm	slot_height_mm	fitted_width_mm	fitted_height_mm
+3	A	figures/jtm_main_figure3_wave42/panels/Figure_3A_external_probability_Guler_Xu_deepbrick.pdf	retained_unchanged	5	4	76	65	76.00000000000001	61.99999886674493
+3	B	figures/jtm_main_figure3_wave42/panels/Figure_3B_external_ROC_Bock2024_Fig2_target.pdf	retained_unchanged	86	4	79	65	79.0	64.44736724306381
+3	C	figures/jtm_supplement_wave64_chrome_candidate/panels/Figure_3C_model30_CHROME_scatter_main_candidate.pdf	confusion_matrix_replaced_by_paired_CHROME	5	73	76	52	75.99999834370416	52.0
+3	D	figures/jtm_main_figure3_wave42/panels/Figure_3D_rank_score_ROC_Xu2026_target.pdf	retained_unchanged	86	77	79	48	76.00000358864122	48.0
+3	E	figures/jtm_main_figure3_wave42/panels/Figure_3E_open_grouped_forest.pdf	retained_unchanged	5	133	160	76	144.7619080087706	75.99999999999997

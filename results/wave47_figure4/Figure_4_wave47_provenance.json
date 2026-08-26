@@ -1,0 +1,17 @@
+{
+  "wave": 47,
+  "panels_changed": [
+    "B"
+  ],
+  "panels_unchanged_from_wave46": [
+    "A",
+    "C",
+    "D",
+    "E"
+  ],
+  "B_display": "patient-stratified P7-usage ridge distributions",
+  "transform": "log10(P7 usage + 0.001), labelled on original usage scale",
+  "kde_bandwidth": 0.18,
+  "cell_level_inference": false,
+  "analysis_values_changed": false
+}

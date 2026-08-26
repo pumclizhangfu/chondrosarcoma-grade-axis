@@ -1,0 +1,8 @@
+metric	value
+frozen_median_56	-0.21632014516882
+logrank_chisq	5.04353524826449
+logrank_p	0.0247179968287785
+low_n	25
+low_events	3
+high_n	24
+high_events	9

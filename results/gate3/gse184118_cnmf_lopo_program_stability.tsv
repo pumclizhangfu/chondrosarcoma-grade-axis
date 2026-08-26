@@ -1,0 +1,8 @@
+program	program_label	median_cosine_similarity	minimum_cosine_similarity	median_top50_jaccard	minimum_top50_jaccard	median_spearman_spectra_score	folds_passing_both_metrics	stable_in_at_least_5_of_6_folds	failed_when_own_highest_usage_patient_removed	anchor_patient_robust_diagnostic	anchor_patient_diagnostic_status
+P1	Translation-hypoxia/stress	0.9550399036955166	0.8716897512352725	0.21951219512195122	0.08695652173913043	0.8149177470724169	2	False	True	False	formal_LOPO_fail
+P2	PRRX1-VCAN mesenchymal	0.9996312539251333	0.8309496634649733	0.6954022988505747	0.0	0.9706446014880296	5	True	True	False	formal_LOPO_pass_but_fails_when_anchor_patient_removed
+P3	Ribosomal-collagen remodeling	0.9996427859849641	0.9112165934013007	0.8031189083820662	0.030927835051546393	0.9749730919145272	5	True	True	False	formal_LOPO_pass_but_fails_when_anchor_patient_removed
+P4	FRZB-CYTL1 stromal differentiation	0.9957080651734715	0.5987128915272144	0.6666666666666666	0.010101010101010102	0.939685282572871	5	True	True	False	formal_LOPO_pass_but_fails_when_anchor_patient_removed
+P5	ACAN-MATN cartilage matrix	0.9989932099738894	0.6083964115571148	0.6903409090909092	0.010101010101010102	0.9380440818936923	4	False	True	False	formal_LOPO_fail
+P6	AP-1/ECM stress response	0.9989190558453911	0.6962516498995838	0.7392619479733817	0.02040816326530612	0.9694104965567494	5	True	True	False	formal_LOPO_pass_but_fails_when_anchor_patient_removed
+P7	Cell cycle/proliferation	0.9981734609005115	0.8139698240890325	0.835016835016835	0.47058823529411764	0.9743317860536918	6	True	False	True	formal_LOPO_pass_and_anchor_patient_robust

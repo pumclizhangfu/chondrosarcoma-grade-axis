@@ -1,0 +1,25 @@
+check	pass	max_abs_error	detail
+official_md5::Model.csv	True	0.0	675210d17675f3517b0ce39a3c274f16
+official_md5::CRISPRGeneEffect.csv	True	0.0	6edf7ade09b9b34199210b559d4745d3
+official_md5::CRISPRGeneDependency.csv	True	0.0	0d3bdadf0c59264e39f7fbadf232ccdb
+official_md5::AchillesCommonEssentialControls.csv	True	0.0	9cc07e7ebc282984d8107341dfde8f26
+official_md5::AchillesNonessentialControls.csv	True	0.0	ca6a757db1cae49b913423ce73b818cf
+official_md5::GDSC1_fitted_dose_response_27Oct23.xlsx	True	0.0	d3db01db37e4bd461641a7bc9231012b
+official_md5::GDSC2_fitted_dose_response_27Oct23.xlsx	True	0.0	a57b46470f325ae5800dca24c72c19f5
+depmap_disease_models_9	True	0.0	9
+depmap_gene_columns_identical	True	0.0	17916
+cal78_only_crispr_disease_model	True	0.0	ACH-000516
+fixed14_value_replay	True	1.1102230246251565e-16	14 effects and probabilities
+core_robust_7_strong_5	True	0.0	robust=7;strong=5
+foxm1_false_myc_true	True	0.0	FOXM1=False;MYC=True
+core_enrichment_replay	True	1.6479873021779667e-17	overlaps=[2, 2, 4]
+gdsc_cross_coverage_76	True	0.0	76
+gdsc_recurrent_exact_two	True	0.0	FORETINIB;SEPANTRONIUM BROMIDE
+gdsc_strict_z_exact_one	True	0.0	PD173074
+prism_convergence_field_absent_recorded	True	0.0	README_FILE_SCHEMA_MISMATCH
+prism_models_exact_two	True	0.0	ACH-000418;ACH-000516
+prism_support_exact_sangivamycin	True	0.0	SANGIVAMYCIN
+cross_platform_tiers_empty	True	0.0	no exact normalized-name overlap
+functional_edges_empty	True	0.0	0
+figure_contract_complete	True	0.0	G12_F01;G12_F02;G12_F03;G12_F04;G12_F05;G12_F06;G12_F07
+network_correctly_not_generated	True	0.0	NOT_GENERATED_NO_ELIGIBLE_EDGES

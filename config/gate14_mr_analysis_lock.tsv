@@ -1,0 +1,19 @@
+section	parameter	frozen_value	rationale	prohibited_change
+outcome	endpoint	FinnGen DF13 C3_CHONDROSARCOMA_WIDE; 164 cases; 372159 controls; GRCh38	Largest current exact-label public FinnGen endpoint found before effect scan	No substitution with osteosarcoma, all bone/cartilage cancer, pan-sarcoma, or benign cartilage endpoints
+exposure	universe	27 genes in gate14_exposure_gene_lock.tsv	Inherited from frozen core and drug-target evidence	No outcome-P-driven gene selection
+instrument	cis_definition	eQTLGen Phase I cis pairs already defined as within 1 Mb of gene center	Uses the source definition	No trans-eQTLs
+instrument	p_threshold	P<5e-8	Genome-wide significant exposure instrument	No P<1e-5 relaxation
+instrument	strength	F=Zscore^2>=10 and NrSamples>=10000	Exclude weak or sparsely measured tools	Do not calculate F from outcome
+instrument	selection	Single lowest-P eligible sentinel per gene	SMR/Wald regime; avoids correlated multi-SNP pseudo-replication without LD	No favorable SNP choice
+harmonization	rule	Match rsID and alleles; align to eQTL assessed allele; drop incompatible alleles; drop A/T or C/G if MAF is 0.42-0.58	Conservative allele handling	No forward-strand assumption
+exposure_scaling	formula	seX=1/sqrt(2*EAF*(1-EAF)*(N+Z^2)); betaX=Z*seX	eQTLGen recommended reconstruction	No Z-as-beta shortcut
+primary_method	method	Single-instrument Wald ratio betaY/betaX with delta-method SE=abs(seY/betaX)	Valid SMR-style screen for one cis sentinel	Do not label as multi-instrument IVW
+multiple_testing	gene_screen	Benjamini-Hochberg across all evaluable frozen genes; FDR<0.05	Controls the frozen 27-gene screen	Nominal P cannot be called supported
+colocalization	window	Gene span plus/minus 500 kb on GRCh38	Regional shared-signal test	No lead-SNP-only coloc
+colocalization	minimum_overlap	At least 100 unique biallelic SNPs after exact REF/ALT or swapped-allele harmonization	Minimum regional information	No PP.H4 from sparse overlap
+colocalization	priors	p1=1e-4;p2=1e-4;p12=1e-5	Standard coloc.abf priors	No result-specific prior tuning
+colocalization	pass	PP.H4>=0.70 and PP.H4/(PP.H3+PP.H4)>=0.80	Shared-variant support required for causal upgrade	No MR-only causal claim
+claim	upgrade_rule	Wald BH<0.05 plus at least one untruncated tissue-sensitivity coloc pass with concordant direction	Triangulated exploratory genetic support	No causal or drug-efficacy language without coloc
+sensitivity	multi_method	MR-Egger requires at least 10 independent SNPs; weighted median/mode at least 3; MR-PRESSO at least 4; leave-one-out/funnel at least 3	Method-specific minimums	No invalid sensitivity plots for one SNP
+reverse_mr	eligibility	Not evaluable because outcome has zero genome-wide significant loci	Prevents weak-outcome instruments	No relaxed reverse instruments
+reporting	endpoint_boundary	Broad chondrosarcoma occurrence in FinnGen; not conventional central grade or progression	Phenotype fidelity	No G2/G3 causality claim

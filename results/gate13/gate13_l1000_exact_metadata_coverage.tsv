@@ -1,0 +1,7 @@
+phase	candidate	matched_pert_ids	n_pert_ids	n_signatures	n_cell_lines	has_6h	has_24h	vector_status
+Phase_I	Sepantronium bromide	BRD-K24681473;BRD-K76703230	2	73	54	TRUE	TRUE	METADATA_ONLY_VECTOR_NOT_DOWNLOADED
+Phase_I	Foretinib	BRD-K03449891	1	48	6	TRUE	TRUE	METADATA_ONLY_VECTOR_NOT_DOWNLOADED
+Phase_I	Sangivamycin		0	0	0	FALSE	FALSE	NOT_FOUND
+Phase_II	Sepantronium bromide	BRD-K76703230	1	42	7	NA	NA	METADATA_ONLY_VECTOR_NOT_DOWNLOADED
+Phase_II	Foretinib	BRD-K03449891	1	156	15	NA	NA	METADATA_ONLY_VECTOR_NOT_DOWNLOADED
+Phase_II	Sangivamycin		0	0	0	NA	NA	NOT_FOUND

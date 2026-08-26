@@ -1,0 +1,31 @@
+outer_split_id	context_id	selector	selected_feature_count	selected_features	warning_count	warning_messages	status	exception
+R10_F4	R10_F4	none	30	KIF18A;SNORD75;ZNF229;KIF20A;ASPM;KIF15;PARM1;CENPK;LOC389906;ARHGAP11A;ZNF714;CENPE;CENPI;TMTC1;NCAPG;DLGAP5;FOXF2;CENPF;TICRR;ACP5;PLK1;SKA3;HAS2;CCNA2;KIF11;TOP2A;SGO1;BRIP1;ATP8A1;ANLN	0		PASS	
+R10_F4	R10_F4	Lasso	8	SNORD75;ZNF714;ZNF229;ACP5;LOC389906;KIF18A;FOXF2;SGO1	0		PASS	
+R10_F4	R10_F4	RF	10	KIF18A;ZNF229;ZNF714;TICRR;ACP5;HAS2;KIF15;ASPM;SNORD75;SGO1	0		PASS	
+R10_F4	R10_F4	glmBoost	3	KIF18A;LOC389906;SNORD75	0		PASS	
+R10_F4	R10_F4	Stepglm (backward)	5	KIF18A;SNORD75;ZNF229;ZNF714;CENPE	3	RuntimeWarning: divide by zero encountered in log | RuntimeWarning: invalid value encountered in multiply | RuntimeWarning: overflow encountered in exp	PASS	
+R10_F4	R10_F4	Stepglm (both)	5	KIF18A;LOC389906;ASPM;SNORD75;ZNF714	3	RuntimeWarning: divide by zero encountered in log | RuntimeWarning: invalid value encountered in multiply | RuntimeWarning: overflow encountered in exp	PASS	
+R10_F4	R10_F4_I1	none	30	KIF18A;SNORD75;SNORD94;KIF20A;DPYSL4;STK38L;TYMS;KIF11;DOCK3;ZNF229;KIF15;SNORD55;ZNF732;ASPM;CENPK;LPAR3;DNAJA4;PRUNE2;DAAM2;DLGAP5;DPYSL3;SNORD28;SNORD4B;ZNF714;PDZRN3;CENPE;NCAPG;LOC103171574;H2AC15;CENPF	0		PASS	
+R10_F4	R10_F4_I1	Lasso	10	LPAR3;STK38L;ZNF714;SNORD75;DOCK3;SNORD55;DNAJA4;DPYSL4;ZNF229;SNORD94	0		PASS	
+R10_F4	R10_F4_I1	RF	10	ZNF732;KIF18A;ZNF714;ASPM;DNAJA4;ZNF229;SNORD28;LOC103171574;DAAM2;DPYSL4	0		PASS	
+R10_F4	R10_F4_I1	glmBoost	7	KIF18A;STK38L;ZNF732;SNORD75;SNORD55;LPAR3;SNORD94	0		PASS	
+R10_F4	R10_F4_I1	Stepglm (backward)	5	SNORD75;DPYSL4;STK38L;TYMS;KIF11	3	RuntimeWarning: divide by zero encountered in log | RuntimeWarning: invalid value encountered in multiply | RuntimeWarning: overflow encountered in exp	PASS	
+R10_F4	R10_F4_I1	Stepglm (both)	5	KIF18A;STK38L;ZNF229;SNORD55;KIF15	3	RuntimeWarning: divide by zero encountered in log | RuntimeWarning: invalid value encountered in multiply | RuntimeWarning: overflow encountered in exp	PASS	
+R10_F4	R10_F4_I2	none	30	KIF18A;SNORD75;SKA3;PARM1;CENPI;TYMS;STC2;ABTB2;KIF15;ASPM;SACK1D;FOXF2;CILP2;SPRY4;KIF20A;TICRR;CLEC3A;MELK;SGO1;KNL1;NCAPH;HLF;MIR365A;PRR11;CENPK;BRIP1;TK1;ZNF229;SNORD28;CDCA8	0		PASS	
+R10_F4	R10_F4_I2	Lasso	8	STC2;ZNF229;PARM1;CILP2;SPRY4;MIR365A;ABTB2;SNORD75	0		PASS	
+R10_F4	R10_F4_I2	RF	10	KIF18A;ZNF229;STC2;SNORD75;CENPI;SPRY4;SGO1;CLEC3A;ABTB2;TICRR	0		PASS	
+R10_F4	R10_F4_I2	glmBoost	6	KIF18A;STC2;SNORD75;ZNF229;ABTB2;SPRY4	0		PASS	
+R10_F4	R10_F4_I2	Stepglm (backward)	8	SKA3;PARM1;TYMS;STC2;ABTB2;KIF15;ASPM;SACK1D	3	RuntimeWarning: divide by zero encountered in log | RuntimeWarning: invalid value encountered in multiply | RuntimeWarning: overflow encountered in exp	PASS	
+R10_F4	R10_F4_I2	Stepglm (both)	4	KIF18A;STC2;KIF15;SKA3	3	RuntimeWarning: divide by zero encountered in log | RuntimeWarning: invalid value encountered in multiply | RuntimeWarning: overflow encountered in exp	PASS	
+R10_F4	R10_F4_I3	none	30	KIF18A;SNORD75;KIF20A;ASPM;CDCA8;CRYAB;ZNF229;ARHGAP11A;CENPF;SELP;DPYSL4;CENPE;NCAPG;DEPDC1;H2AC15;TICRR;GPX3;KIF15;CCNA2;SH3RF2;SLCO2A1;KIF11;FOXF2;ST6GALNAC2;PLK1;NEIL3;DLGAP5;TMTC1;SACK1D;NUSAP1	0		PASS	
+R10_F4	R10_F4_I3	Lasso	8	SH3RF2;ST6GALNAC2;SNORD75;SELP;ZNF229;KIF18A;TMTC1;DPYSL4	0		PASS	
+R10_F4	R10_F4_I3	RF	10	ZNF229;SH3RF2;KIF18A;SELP;DPYSL4;CENPE;CRYAB;TICRR;ST6GALNAC2;CDCA8	0		PASS	
+R10_F4	R10_F4_I3	glmBoost	5	KIF18A;SNORD75;CRYAB;ST6GALNAC2;SELP	0		PASS	
+R10_F4	R10_F4_I3	Stepglm (backward)	8	SNORD75;KIF20A;ASPM;CRYAB;ZNF229;ARHGAP11A;DPYSL4;CENPE	3	RuntimeWarning: divide by zero encountered in log | RuntimeWarning: invalid value encountered in multiply | RuntimeWarning: overflow encountered in exp	PASS	
+R10_F4	R10_F4_I3	Stepglm (both)	5	KIF18A;SNORD75;DPYSL4;ZNF229;CENPE	3	RuntimeWarning: divide by zero encountered in log | RuntimeWarning: invalid value encountered in multiply | RuntimeWarning: overflow encountered in exp	PASS	
+R10_F4	R10_F4_I4	none	30	ZNF229;KIF18A;HAS2;PARM1;TMTC1;ACP5;DIP2A-IT1;LOC389906;KIAA0040;ZBTB7C;SNORD75;CENPK;CTSK;LCTL;KIF20A;KIF15;ANLN;ARHGAP11A;SLCO2A1;DPP4;DEPDC1;TYMS;F5;FABP4;STIL;ANO5;GASK1B-AS1;CKB;ASPM;CENPE	0		PASS	
+R10_F4	R10_F4_I4	Lasso	6	ZNF229;ACP5;LCTL;LOC389906;DIP2A-IT1;HAS2	0		PASS	
+R10_F4	R10_F4_I4	RF	10	ZNF229;HAS2;TMTC1;PARM1;LCTL;LOC389906;ASPM;ANLN;KIF20A;CENPE	0		PASS	
+R10_F4	R10_F4_I4	glmBoost	6	KIF18A;ZNF229;PARM1;HAS2;CTSK;LOC389906	0		PASS	
+R10_F4	R10_F4_I4	Stepglm (backward)	6	ZNF229;HAS2;DIP2A-IT1;KIAA0040;ZBTB7C;SNORD75	3	RuntimeWarning: divide by zero encountered in log | RuntimeWarning: invalid value encountered in multiply | RuntimeWarning: overflow encountered in exp	PASS	
+R10_F4	R10_F4_I4	Stepglm (both)	3	HAS2;ZNF229;ACP5	3	RuntimeWarning: divide by zero encountered in log | RuntimeWarning: invalid value encountered in multiply | RuntimeWarning: overflow encountered in exp	PASS	

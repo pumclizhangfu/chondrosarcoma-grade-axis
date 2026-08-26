@@ -1,0 +1,10 @@
+figure_id	plot_type	primary_content	status_if_not_evaluable	prohibited_change
+G7_F01	standard UMAP feature plot	Frozen atlas UMAP colored by within-patient centered 30-gene localization score	Report not evaluable if UMAP missing	No new embedding optimized for the signature
+G7_F02	standard dot plot	Thirty frozen genes across frozen broad cell types using patient-balanced detection and mean expression	Report categories failing the 20-cell patient-category rule	No gene filtering by visual attractiveness
+G7_F03	box/strip plot	Patient malignant pseudobulk score by frozen grade group with every patient shown	Report descriptive only if fewer than two patients in a comparison group	No cell-level box plot for grade inference
+G7_F04	standard heatmap	Six patients by thirty genes using the locked pseudobulk gene z-scores	Report missing genes explicitly	No supervised clustering by grade
+G7_F05	standard enrichment dot plot	P1-P7 top-50 overlap count and -log10 FDR with program evidence labels	Show all seven programs including null results	No cherry-picking programs
+G7_F06	standard scatter plot	Patient pseudobulk signature score versus mean malignant P7 usage	Report all six patients and exact permutation result	No pooled-cell regression line or cell-level P value
+G7_F07	standard violin/strip plot	Within-patient centered localization score across frozen broad cell types, downsampled only for rendering with full-data summaries	Report patient-balanced medians	No inference from rendered cell counts
+G7_F08	spatial feature plot	Disease-matched chondrosarcoma spatial score if and only if an eligible cohort is available	NOT_EVALUABLE_NO_DISEASE_MATCHED_LOCAL_ASSET	No osteosarcoma substitution and no invented spatial panel
+G7_F03B	patient-level raw-dot group comparison	Patient malignant pseudobulk score by frozen source-grade label with every patient shown and labeled	Report descriptive only; low/intermediate/high source labels are not the bulk G2/G3 endpoint	Published patient-level pseudobulk raw-dot convention and exact frozen G7_F03 ordinal palette; no box summary at n=1-3

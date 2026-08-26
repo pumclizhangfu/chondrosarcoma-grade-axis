@@ -1,0 +1,2 @@
+candidate	pooled_any_locked_topN_fdr_lt_0.05	patient_top200_positive_support_n	required_patient_n	supportive_gate_pass
+FOXM1	TRUE	1	3	FALSE

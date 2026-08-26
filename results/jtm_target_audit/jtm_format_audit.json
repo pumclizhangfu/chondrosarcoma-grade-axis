@@ -1,0 +1,355 @@
+{
+  "target_journal": "Journal of Translational Medicine",
+  "audit_scope": "formal submission readiness; scientific competitiveness is adjudicated separately",
+  "release_status": "NOT_READY_FOR_JTM_SUBMISSION",
+  "counts": {
+    "PASS": 27,
+    "FAIL": 16
+  },
+  "checks": [
+    {
+      "check_id": "JTM-F01",
+      "category": "targeting",
+      "status": "PASS",
+      "requirement": "Manuscript front matter must target Journal of Translational Medicine.",
+      "observed": "No JBO targeting text detected.",
+      "required_action": "Replace journal identity and remove JBO-specific production wording."
+    },
+    {
+      "check_id": "JTM-F02",
+      "category": "abstract",
+      "status": "FAIL",
+      "requirement": "Structured abstract must use Background, Methods, Results and Conclusions.",
+      "observed": "Detected headings: Background, Objective, Methods, Results, Conclusions.",
+      "required_action": "Merge Objective into Background and retain exactly the four required headings."
+    },
+    {
+      "check_id": "JTM-F03",
+      "category": "abstract",
+      "status": "PASS",
+      "requirement": "Abstract must not exceed 350 words.",
+      "observed": "Abstract word count: 255.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-F04",
+      "category": "abstract",
+      "status": "PASS",
+      "requirement": "Provide 3–10 keywords.",
+      "observed": "Keyword count: 7.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-F05",
+      "category": "manuscript_structure",
+      "status": "FAIL",
+      "requirement": "Required top-level section: Background.",
+      "observed": "Present top-level sections: Abstract, Introduction, Methods, Results, Discussion, Declarations, References.",
+      "required_action": "Add or rename a top-level section to exactly 'Background'."
+    },
+    {
+      "check_id": "JTM-F06",
+      "category": "manuscript_structure",
+      "status": "PASS",
+      "requirement": "Required top-level section: Methods.",
+      "observed": "Present top-level sections: Abstract, Introduction, Methods, Results, Discussion, Declarations, References.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-F07",
+      "category": "manuscript_structure",
+      "status": "PASS",
+      "requirement": "Required top-level section: Results.",
+      "observed": "Present top-level sections: Abstract, Introduction, Methods, Results, Discussion, Declarations, References.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-F08",
+      "category": "manuscript_structure",
+      "status": "PASS",
+      "requirement": "Required top-level section: Discussion.",
+      "observed": "Present top-level sections: Abstract, Introduction, Methods, Results, Discussion, Declarations, References.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-F09",
+      "category": "manuscript_structure",
+      "status": "FAIL",
+      "requirement": "Required top-level section: Conclusions.",
+      "observed": "Present top-level sections: Abstract, Introduction, Methods, Results, Discussion, Declarations, References.",
+      "required_action": "Add or rename a top-level section to exactly 'Conclusions'."
+    },
+    {
+      "check_id": "JTM-F10",
+      "category": "manuscript_structure",
+      "status": "FAIL",
+      "requirement": "Required top-level section: List of abbreviations.",
+      "observed": "Present top-level sections: Abstract, Introduction, Methods, Results, Discussion, Declarations, References.",
+      "required_action": "Add or rename a top-level section to exactly 'List of abbreviations'."
+    },
+    {
+      "check_id": "JTM-F11",
+      "category": "manuscript_structure",
+      "status": "PASS",
+      "requirement": "Required top-level section: Declarations.",
+      "observed": "Present top-level sections: Abstract, Introduction, Methods, Results, Discussion, Declarations, References.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-F12",
+      "category": "declarations",
+      "status": "PASS",
+      "requirement": "Required declaration subheading: Ethics approval and consent to participate.",
+      "observed": "Detected declaration headings: Ethics approval and consent to participate, Consent for publication, Data availability, Code availability, Author contributions, Funding, Competing interests, Acknowledgments, Use of artificial intelligence.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-F13",
+      "category": "declarations",
+      "status": "PASS",
+      "requirement": "Required declaration subheading: Consent for publication.",
+      "observed": "Detected declaration headings: Ethics approval and consent to participate, Consent for publication, Data availability, Code availability, Author contributions, Funding, Competing interests, Acknowledgments, Use of artificial intelligence.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-F14",
+      "category": "declarations",
+      "status": "FAIL",
+      "requirement": "Required declaration subheading: Availability of data and materials.",
+      "observed": "Detected declaration headings: Ethics approval and consent to participate, Consent for publication, Data availability, Code availability, Author contributions, Funding, Competing interests, Acknowledgments, Use of artificial intelligence.",
+      "required_action": "Rename/add the exact heading 'Availability of data and materials' and use 'Not applicable' if irrelevant."
+    },
+    {
+      "check_id": "JTM-F15",
+      "category": "declarations",
+      "status": "PASS",
+      "requirement": "Required declaration subheading: Competing interests.",
+      "observed": "Detected declaration headings: Ethics approval and consent to participate, Consent for publication, Data availability, Code availability, Author contributions, Funding, Competing interests, Acknowledgments, Use of artificial intelligence.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-F16",
+      "category": "declarations",
+      "status": "PASS",
+      "requirement": "Required declaration subheading: Funding.",
+      "observed": "Detected declaration headings: Ethics approval and consent to participate, Consent for publication, Data availability, Code availability, Author contributions, Funding, Competing interests, Acknowledgments, Use of artificial intelligence.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-F17",
+      "category": "declarations",
+      "status": "FAIL",
+      "requirement": "Required declaration subheading: Authors' contributions.",
+      "observed": "Detected declaration headings: Ethics approval and consent to participate, Consent for publication, Data availability, Code availability, Author contributions, Funding, Competing interests, Acknowledgments, Use of artificial intelligence.",
+      "required_action": "Rename/add the exact heading 'Authors' contributions' and use 'Not applicable' if irrelevant."
+    },
+    {
+      "check_id": "JTM-F18",
+      "category": "declarations",
+      "status": "FAIL",
+      "requirement": "Required declaration subheading: Acknowledgements.",
+      "observed": "Detected declaration headings: Ethics approval and consent to participate, Consent for publication, Data availability, Code availability, Author contributions, Funding, Competing interests, Acknowledgments, Use of artificial intelligence.",
+      "required_action": "Rename/add the exact heading 'Acknowledgements' and use 'Not applicable' if irrelevant."
+    },
+    {
+      "check_id": "JTM-F19",
+      "category": "reporting",
+      "status": "FAIL",
+      "requirement": "LLM use must be documented in Methods or a suitable alternative section.",
+      "observed": "AI disclosure appears only in Declarations.",
+      "required_action": "Add a concise AI-use statement to Methods while retaining author accountability."
+    },
+    {
+      "check_id": "JTM-F20",
+      "category": "reproducibility",
+      "status": "FAIL",
+      "requirement": "Minimal analysis data and code must be publicly locatable; archived persistent identifiers are strongly expected.",
+      "observed": "Repository URL/DOI remains a placeholder.",
+      "required_action": "Publish the code, machine-readable result tables and environment lock; archive a release with a DOI."
+    },
+    {
+      "check_id": "JTM-F21",
+      "category": "submission_files",
+      "status": "FAIL",
+      "requirement": "A JTM-specific cover letter is required.",
+      "observed": "No JTM cover letter found.",
+      "required_action": "Prepare a cover letter explaining JTM fit, policy issues, competing interests, author approval and exclusivity."
+    },
+    {
+      "check_id": "JTM-F22",
+      "category": "submission_files",
+      "status": "FAIL",
+      "requirement": "Submit an editable DOC/DOCX/RTF/TeX manuscript with double spacing and line/page numbers.",
+      "observed": "No JTM editable manuscript file found.",
+      "required_action": "Generate a double-spaced editable manuscript with continuous line and page numbering."
+    },
+    {
+      "check_id": "JTM-FIG1-TITLE",
+      "category": "figures",
+      "status": "PASS",
+      "requirement": "Figure title must contain no more than 15 words.",
+      "observed": "Figure 1: 10 title words.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-FIG1-LEGEND",
+      "category": "figures",
+      "status": "PASS",
+      "requirement": "Figure legend must contain no more than 300 words.",
+      "observed": "Figure 1: 259 legend words.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-FIG1-FILE",
+      "category": "figures",
+      "status": "FAIL",
+      "requirement": "Full-width figure: 170 mm wide, at most 225 mm high including legend, under 10 MB.",
+      "observed": "Figure 1: 175.0 × 192.0 mm; 0.65 MB.",
+      "required_action": "Re-export on a 170-mm canvas at legible final-size type; retain registered plot grammar and palettes."
+    },
+    {
+      "check_id": "JTM-FIG2-TITLE",
+      "category": "figures",
+      "status": "PASS",
+      "requirement": "Figure title must contain no more than 15 words.",
+      "observed": "Figure 2: 10 title words.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-FIG2-LEGEND",
+      "category": "figures",
+      "status": "PASS",
+      "requirement": "Figure legend must contain no more than 300 words.",
+      "observed": "Figure 2: 193 legend words.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-FIG2-FILE",
+      "category": "figures",
+      "status": "FAIL",
+      "requirement": "Full-width figure: 170 mm wide, at most 225 mm high including legend, under 10 MB.",
+      "observed": "Figure 2: 175.0 × 169.0 mm; 0.53 MB.",
+      "required_action": "Re-export on a 170-mm canvas at legible final-size type; retain registered plot grammar and palettes."
+    },
+    {
+      "check_id": "JTM-FIG3-TITLE",
+      "category": "figures",
+      "status": "PASS",
+      "requirement": "Figure title must contain no more than 15 words.",
+      "observed": "Figure 3: 11 title words.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-FIG3-LEGEND",
+      "category": "figures",
+      "status": "PASS",
+      "requirement": "Figure legend must contain no more than 300 words.",
+      "observed": "Figure 3: 282 legend words.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-FIG3-FILE",
+      "category": "figures",
+      "status": "PASS",
+      "requirement": "Full-width figure: 170 mm wide, at most 225 mm high including legend, under 10 MB.",
+      "observed": "Figure 3: 170.0 × 205.0 mm; 0.55 MB.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-FIG4-TITLE",
+      "category": "figures",
+      "status": "PASS",
+      "requirement": "Figure title must contain no more than 15 words.",
+      "observed": "Figure 4: 6 title words.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-FIG4-LEGEND",
+      "category": "figures",
+      "status": "PASS",
+      "requirement": "Figure legend must contain no more than 300 words.",
+      "observed": "Figure 4: 186 legend words.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-FIG4-FILE",
+      "category": "figures",
+      "status": "FAIL",
+      "requirement": "Full-width figure: 170 mm wide, at most 225 mm high including legend, under 10 MB.",
+      "observed": "Figure 4: 175.0 × 145.0 mm; 0.54 MB.",
+      "required_action": "Re-export on a 170-mm canvas at legible final-size type; retain registered plot grammar and palettes."
+    },
+    {
+      "check_id": "JTM-FIG5-TITLE",
+      "category": "figures",
+      "status": "PASS",
+      "requirement": "Figure title must contain no more than 15 words.",
+      "observed": "Figure 5: 7 title words.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-FIG5-LEGEND",
+      "category": "figures",
+      "status": "PASS",
+      "requirement": "Figure legend must contain no more than 300 words.",
+      "observed": "Figure 5: 249 legend words.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-FIG5-FILE",
+      "category": "figures",
+      "status": "PASS",
+      "requirement": "Full-width figure: 170 mm wide, at most 225 mm high including legend, under 10 MB.",
+      "observed": "Figure 5: 169.7 × 224.7 mm; 0.04 MB.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-FIG6-TITLE",
+      "category": "figures",
+      "status": "PASS",
+      "requirement": "Figure title must contain no more than 15 words.",
+      "observed": "Figure 6: 5 title words.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-FIG6-LEGEND",
+      "category": "figures",
+      "status": "PASS",
+      "requirement": "Figure legend must contain no more than 300 words.",
+      "observed": "Figure 6: 210 legend words.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-FIG6-FILE",
+      "category": "figures",
+      "status": "FAIL",
+      "requirement": "Full-width figure: 170 mm wide, at most 225 mm high including legend, under 10 MB.",
+      "observed": "Figure 6: 175.0 × 141.0 mm; 0.56 MB.",
+      "required_action": "Re-export on a 170-mm canvas at legible final-size type; retain registered plot grammar and palettes."
+    },
+    {
+      "check_id": "JTM-FIG7-TITLE",
+      "category": "figures",
+      "status": "PASS",
+      "requirement": "Figure title must contain no more than 15 words.",
+      "observed": "Figure 7: 6 title words.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-FIG7-LEGEND",
+      "category": "figures",
+      "status": "PASS",
+      "requirement": "Figure legend must contain no more than 300 words.",
+      "observed": "Figure 7: 244 legend words.",
+      "required_action": "None."
+    },
+    {
+      "check_id": "JTM-FIG7-FILE",
+      "category": "figures",
+      "status": "FAIL",
+      "requirement": "Full-width figure: 170 mm wide, at most 225 mm high including legend, under 10 MB.",
+      "observed": "Figure 7: 175.0 × 203.0 mm; 0.61 MB.",
+      "required_action": "Re-export on a 170-mm canvas at legible final-size type; retain registered plot grammar and palettes."
+    }
+  ]
+}

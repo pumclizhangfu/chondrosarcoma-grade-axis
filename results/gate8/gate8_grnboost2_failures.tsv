@@ -1,0 +1,16 @@
+context	patient_id	seed	target	target_nonzero_n	target_variance
+patient	Low_L07	20260830	ASPM	0	0.0
+patient	Low_L07	20260830	KIF20A	0	0.0
+patient	Low_L07	20260830	SGO1	0	0.0
+patient	Low_L07	20260831	ASPM	0	0.0
+patient	Low_L07	20260831	KIF20A	0	0.0
+patient	Low_L07	20260831	SGO1	0	0.0
+patient	Low_L07	20260832	ASPM	0	0.0
+patient	Low_L07	20260832	KIF20A	0	0.0
+patient	Low_L07	20260832	SGO1	0	0.0
+patient	Low_L07	20260833	ASPM	0	0.0
+patient	Low_L07	20260833	KIF20A	0	0.0
+patient	Low_L07	20260833	SGO1	0	0.0
+patient	Low_L07	20260834	ASPM	0	0.0
+patient	Low_L07	20260834	KIF20A	0	0.0
+patient	Low_L07	20260834	SGO1	0	0.0

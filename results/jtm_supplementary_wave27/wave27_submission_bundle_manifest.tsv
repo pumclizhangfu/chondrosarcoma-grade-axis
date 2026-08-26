@@ -1,0 +1,4 @@
+bundle	first_figure	last_figure	figures	pages	file_path	file_size_MB	under_20_MB
+1	1	5	S1,S2,S3,S4,S5	14	results/jtm_supplementary_wave27/submission_bundles/Additional_file_01_Supplementary_Figures_S01-S05.pdf	16.046104431152344	True
+2	6	15	S6,S7,S8,S9,S10,S11,S12,S13,S14,S15	24	results/jtm_supplementary_wave27/submission_bundles/Additional_file_02_Supplementary_Figures_S06-S15.pdf	13.51484489440918	True
+3	16	22	S16,S17,S18,S19,S20,S21,S22	16	results/jtm_supplementary_wave27/submission_bundles/Additional_file_03_Supplementary_Figures_S16-S22.pdf	6.649631500244141	True

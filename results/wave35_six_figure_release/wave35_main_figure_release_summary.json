@@ -1,0 +1,45 @@
+{
+  "figure_count": 6,
+  "panel_count": 32,
+  "all_technical_checks_pass": true,
+  "contact_sheet": "figures/jtm_wave35_six_figure_overview/Wave35_six_main_figure_contact_sheet.png",
+  "figure2A_visual_prototype_status": "LITERAL_XU_FIG5A_113_ROW_HEATMAP_RESTORED",
+  "figures": [
+    {
+      "figure": 1,
+      "path": "figures/jtm_main_figure1_wave34/Figure_1_170x225mm_JTM_wave34_chronology_cellular_context_v1.pdf",
+      "sha256": "ee4e90c4965b00b3d6c68f5656ae12be1c284d13555898b4e2993f28a692fe10",
+      "overall": "PASS"
+    },
+    {
+      "figure": 2,
+      "path": "figures/jtm_main_figure2_wave10/Figure_2_170x225mm_JTM_wave10_113_workflow_candidate_v2.pdf",
+      "sha256": "7ba6fb68d6b715582ac329ebaf7713a63b6bdc168c451dbb483bf860081f17e9",
+      "overall": "PASS"
+    },
+    {
+      "figure": 3,
+      "path": "figures/jtm_main_figure3_wave34/Figure_3_170x225mm_JTM_wave34_external_transfer_heterogeneity_v1.pdf",
+      "sha256": "0f410b4dc28f184c322aca8cfcfaa7eba60bc9fd087fc1454699fdebc2eaa4a9",
+      "overall": "PASS"
+    },
+    {
+      "figure": 4,
+      "path": "figures/jtm_main_figure4_wave35/Figure_4_170x225mm_JTM_wave35_literature_locked_v2.pdf",
+      "sha256": "fdfc4eed4ffde0fb4afa70cb28431a0b02f68394e4262983eb5e4aef293d85e1",
+      "overall": "PASS"
+    },
+    {
+      "figure": 5,
+      "path": "figures/jtm_main_figure5_wave34/Figure_5_170x225mm_JTM_wave34_association_not_mechanism_v1.pdf",
+      "sha256": "1af82ddea556f37dd4a1d73cd8ef1b619da4425a9881d9782184a79019a78be3",
+      "overall": "PASS"
+    },
+    {
+      "figure": 6,
+      "path": "figures/jtm_main_figure6_wave34/Figure_6_170x225mm_JTM_wave34_spatial_translational_ceiling_v1.pdf",
+      "sha256": "f8f25bf33cf1eb01f403742d0dccce48b6f4e28d9905596b3ad437f6eaa78cab",
+      "overall": "PASS"
+    }
+  ]
+}

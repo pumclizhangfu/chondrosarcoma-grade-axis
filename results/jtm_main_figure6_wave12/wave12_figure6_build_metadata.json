@@ -1,0 +1,15 @@
+{
+  "candidate_only": true,
+  "registered_main_figure_replaced": false,
+  "width_mm": 170.0,
+  "height_mm": 225.0,
+  "panel_count": 6,
+  "vector_pdf": true,
+  "dpi_png": 300,
+  "dpi_tiff": 600,
+  "statistics_refit": false,
+  "synthetic_spatial_coordinates": false,
+  "pdf": "figures/jtm_main_figure6_wave12/Figure_6_170x225mm_JTM_wave12_six_panel_candidate_v19.pdf",
+  "png": "figures/jtm_main_figure6_wave12/Figure_6_170x225mm_JTM_wave12_six_panel_candidate_v19.png",
+  "tiff": "figures/jtm_main_figure6_wave12/Figure_6_170x225mm_JTM_wave12_six_panel_candidate_v19.tiff"
+}

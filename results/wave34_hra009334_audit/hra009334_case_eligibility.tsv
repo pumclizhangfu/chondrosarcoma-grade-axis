@@ -1,0 +1,12 @@
+sample_id	group	age_years	sex	tumor_type	histology	affected_location	tissue_type	wave34_disease_eligibility	wave34_grade_role	exclusion_reason
+NCHS1	NCHS	24	Male	Chondrosarcoma	Low grade/G1	Left humerus	Adjacent	INELIGIBLE_NON_TUMOR	NONE	Adjacent tissue; not a grade-labelled tumor specimen
+NCHS2	NCHS	48	Male	Chondrosarcoma	Low grade/G1	Pelvis	Adjacent	INELIGIBLE_NON_TUMOR	NONE	Adjacent tissue; not a grade-labelled tumor specimen
+ECH1	ECH	55	Female	Enchondroma	Benign	Right humerus	Tumor	INELIGIBLE_BENIGN	NONE	Enchondroma is outside the frozen conventional central chondrosarcoma tumor contrast
+ECH2	ECH	58	Female	Enchondroma	Benign	Left humerus	Tumor	INELIGIBLE_BENIGN	NONE	Enchondroma is outside the frozen conventional central chondrosarcoma tumor contrast
+LCHS1	LCHS	24	Male	Chondrosarcoma	Low grade/G1	Left humerus	Tumor	POTENTIALLY_ELIGIBLE_LOW_GRADE_CENTRAL_STATUS_UNVERIFIED	LOW	Conventional/central status is not explicitly stated in Table S1
+LCHS2	LCHS	58	Female	Chondrosarcoma	Low grade/G1	Left ilium	Tumor	POTENTIALLY_ELIGIBLE_LOW_GRADE_CENTRAL_STATUS_UNVERIFIED	LOW	Conventional/central status is not explicitly stated in Table S1
+LCHS3	LCHS	62	Male	Chondrosarcoma	Low grade/G2	Right femur	Tumor	POTENTIALLY_ELIGIBLE_LOW_GRADE_CENTRAL_STATUS_UNVERIFIED	LOW	Conventional/central status is not explicitly stated in Table S1
+HCHS1	HCHS	48	Male	Chondrosarcoma	High grade/mesenchymal	Pelvis	Tumor	INELIGIBLE_RARE_HISTOLOGY	NONE	Mesenchymal chondrosarcoma is outside the frozen conventional central cohort
+HCHS2	HCHS	21	Male	Chondrosarcoma	High grade/mesenchymal	Rib	Tumor	INELIGIBLE_RARE_HISTOLOGY	NONE	Mesenchymal chondrosarcoma is outside the frozen conventional central cohort
+HCHS3	HCHS	60	Female	Chondrosarcoma	High grade/dedifferentiated	Pelvis	Tumor	INELIGIBLE_RARE_HISTOLOGY	NONE	Dedifferentiated chondrosarcoma is outside the frozen conventional central cohort
+

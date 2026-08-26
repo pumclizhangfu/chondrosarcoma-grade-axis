@@ -1,0 +1,18 @@
+{
+  "accession": "GSE255460",
+  "status": "TECHNICALLY_UNRESOLVED_COUNT_VERSION",
+  "evaluable": false,
+  "failure_reason": "Pre-frozen count-version robustness gate failed; adult mapping is technically unresolved",
+  "n_samples": 19,
+  "n_cells": 135896,
+  "rank_universe_size": 34283,
+  "n_null_sets_per_target": 1000,
+  "score_columns": [
+    "core12_score",
+    "p7_top30_score",
+    "overlapfree_e2f_score",
+    "overlapfree_g2m_score",
+    "cartilage_context_score",
+    "model30_rank_score"
+  ]
+}

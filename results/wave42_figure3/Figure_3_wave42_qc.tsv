@@ -1,0 +1,19 @@
+check	pass	observed
+A_all_47_patients	True	47
+A_threshold_frozen	True	0.525304
+B_auc_frozen	True	0.6954022988505747
+B_bootstrap_envelope_preserved	True	201
+C_counts_frozen	True	[[26, 3], [13, 5]]
+C_operating_metrics_frozen	True	0.2777777777777778;0.896551724137931
+D_rank_auc_frozen	True	0.683908045977011
+D_complete_roc_source	True	49
+E_all_10_rows	True	10
+E_two_programs	True	2
+E_primary_context_pooled_retained	True	['context', 'pooled', 'study']
+all_panel_tags	True	ABCDE
+page_width_170mm	True	170.00000237358938
+page_height_225mm	True	225.00000440809458
+no_text_outside	True	0
+no_forbidden_markers	True	
+fonts_embedded	True	Arial Bold;GCWXDV+DejaVuSans-Oblique;GOFYPY+Arial-BoldMT;GOFYPY+ArialMT
+all_outputs_exist	True	19

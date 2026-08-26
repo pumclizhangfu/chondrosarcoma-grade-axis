@@ -1,0 +1,7 @@
+{
+  "release_status": "SCIENTIFIC_CONTENT_COMPLETE_PENDING_ADMINISTRATIVE_FIELDS",
+  "checks_passed": 40,
+  "checks_total": 40,
+  "administrative_placeholders_detected": 17,
+  "administrative_placeholder_policy": "Allowed by user for authors and funding; repository/ethics/journal-upload fields still require completion."
+}

@@ -1,0 +1,9 @@
+{
+  "anndata": "0.10.9",
+  "chronology": "POST_EXTERNAL_EXPLANATORY_WAVE34",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "python": "3.9.6",
+  "scipy": "1.13.1",
+  "script": "scripts/wave34/03_run_malignant_state_decomposition.py"
+}

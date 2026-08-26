@@ -1,0 +1,13 @@
+item	value
+gate_status	COMPLETE_NO_CORE_METHYLATION_EXPRESSION_CONVERGENCE
+frozen_g23_samples	56
+repository_truncated_pairs	1
+idat_pairs_loaded	55
+sample_qc_pass	55
+final_probes	455382
+core12_promoter_cpgs	145
+core12_grade_bh_lt_0.05	0
+core12_expression_correlation_bh_lt_0.05	0
+core12_convergent_genes	0
+idh_positive_control	POSITIVE_CONTROL_PASS
+cnv_core12_status	NOT_EVALUABLE_BY_CONTRACT

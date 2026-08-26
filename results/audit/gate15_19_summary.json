@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "gates": [
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "independent_checks": 131,
+  "figure_files": 34,
+  "unique_figure_ids": 17,
+  "evidence_ledger_rows": 5
+}

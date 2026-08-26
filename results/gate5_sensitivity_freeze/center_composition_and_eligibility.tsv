@@ -1,0 +1,8 @@
+center	G2	G3	total	auc_eligible	reason
+CN	10	4	14	True	both classes present
+LY	12	5	17	True	both classes present
+MA	2	0	2	False	held-out center has one class
+NT	0	1	1	False	held-out center has one class
+NY	2	0	2	False	held-out center has one class
+TE	4	5	9	True	both classes present
+TR	9	2	11	True	both classes present

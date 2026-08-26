@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-08-20 10:29:13 UTC",
+  "R": "R version 4.6.1 (2026-06-24)",
+  "platform": "aarch64-apple-darwin23",
+  "packages": {
+    "minfi": "1.58.0",
+    "IlluminaHumanMethylation450kmanifest": "0.4.0",
+    "IlluminaHumanMethylation450kanno.ilmn12.hg19": "0.6.1",
+    "limma": "3.68.4",
+    "ggplot2": "4.0.3",
+    "patchwork": "1.3.2"
+  },
+  "seed": 160019
+}

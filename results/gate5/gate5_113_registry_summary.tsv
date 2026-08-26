@@ -1,0 +1,21 @@
+summary_type	group	count
+workflow_type	selector_plus_classifier	91
+workflow_type	standalone	22
+selector	Lasso	11
+selector	RF	21
+selector	Stepglm (backward)	19
+selector	Stepglm (both)	19
+selector	glmBoost	21
+selector	none	22
+classifier_family	Enet	45
+classifier_family	GBM	6
+classifier_family	LDA	6
+classifier_family	Lasso	5
+classifier_family	NaiveBayes	6
+classifier_family	RandomForest	5
+classifier_family	Ridge	5
+classifier_family	SVM	6
+classifier_family	Stepglm	12
+classifier_family	XGBoost	6
+classifier_family	glmBoost	5
+classifier_family	plsRglm	6

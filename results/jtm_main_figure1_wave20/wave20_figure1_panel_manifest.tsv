@@ -1,0 +1,6 @@
+panel	source_pdf	source_sha256	published_prototype	analysis_values_changed	placement_mm
+A	figures/gate2/published_template_wave2/G2_F21_atlas_Su2024_Fig1a.pdf	c1f4feab8abc4979fdad6253a7ecf999e4ea1a3bbd131819d90040a0622ec4df	Su et al. Communications Biology 2024 Figure 1a	False	2.0,2.5,64.0,87.7
+B	figures/gate7/published_template_wave2/G7_F23_localization_Heming2025_Fig3b.pdf	b93dbfec10a92c9d99a3e1ee99cddf529597b61b370f6ea5dbd831b20195be81	Heming et al. Nature Communications 2025 Figure 3b	False	98.0,3.0,48.0,48.9
+C	figures/gate7/published_template_wave3/G7_F24_overlap_membership_heatmap_Kotliar2019_v1.pdf	dd53e620d1f86e3d422568001c6fbdfca9dd72d33fa3d8fe0a282b8f9ec717ee	Kotliar et al. eLife 2019 Figure 3d/e fixed-order membership heatmap; frozen Xu et al. overlap statistics	False	69.0,53.0,97.0,36.0
+D	figures/gate2/published_template_wave2/G2_F22_patient_split_Su2024_Fig1b.pdf	42884be1c857f5a775d8d00a45ceac3d0732f743cb2b31d1d90c06b773b81ee3	Su et al. Communications Biology 2024 Figure 1b	False	9.5,92.0,151.0,75.1
+E	figures/gate3/published_template_wave2/G3_F21_cNMF_Kotliar2019_Fig3de.pdf	87c3c8c5210ca8f5814ce7c7d3d3a023494e602025ccedd90c4cc73a0263db83	Kotliar et al. eLife 2019 Figure 3d/e	False	10.0,169.0,150.0,54.9

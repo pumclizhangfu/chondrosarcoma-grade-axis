@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "checks_passed": 21,
+  "checks_total": 21,
+  "release": "${PROJECT_ROOT}/release/wave81_stage5_journal_neutral_v4",
+  "zip": "${PROJECT_ROOT}/release/wave81_stage5_journal_neutral_v4.zip",
+  "zip_sha256": "c112723ed5f9be8c52d0b599776b8b6c2046c0bb352f96e577bfbcd9165ef221"
+}

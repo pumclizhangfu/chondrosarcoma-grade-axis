@@ -1,0 +1,36 @@
+selector	rank	gene_symbol	outer_split_id
+Lasso	1	THBS3	R01_F1
+Lasso	2	FABP4	R01_F1
+Lasso	3	ANO1	R01_F1
+Lasso	4	ZNF229	R01_F1
+Lasso	5	DNAJA4	R01_F1
+Lasso	6	STK38L	R01_F1
+Lasso	7	SEC11C	R01_F1
+Lasso	8	PARM1	R01_F1
+Lasso	9	KIF18A	R01_F1
+Lasso	10	SIX2	R01_F1
+RF	1	ZNF229	R01_F1
+RF	2	KIF18A	R01_F1
+RF	3	ZNF483	R01_F1
+RF	4	DAAM2	R01_F1
+RF	5	DEPDC1	R01_F1
+RF	6	PARM1	R01_F1
+RF	7	TMTC1	R01_F1
+RF	8	ANO1	R01_F1
+RF	9	PON3	R01_F1
+RF	10	NCAPG	R01_F1
+glmBoost	1	KIF18A	R01_F1
+glmBoost	2	PARM1	R01_F1
+glmBoost	3	DNAJA4	R01_F1
+glmBoost	4	ZNF229	R01_F1
+glmBoost	5	ANO1	R01_F1
+glmBoost	6	CD55	R01_F1
+glmBoost	7	THBS3	R01_F1
+glmBoost	8	TMTC1	R01_F1
+Stepglm (backward)	1	ZNF229	R01_F1
+Stepglm (backward)	2	PARM1	R01_F1
+Stepglm (backward)	3	ANO1	R01_F1
+Stepglm (backward)	4	TMTC1	R01_F1
+Stepglm (both)	1	ANO1	R01_F1
+Stepglm (both)	2	TMTC1	R01_F1
+Stepglm (both)	3	ZNF229	R01_F1

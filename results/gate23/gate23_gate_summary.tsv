@@ -1,0 +1,13 @@
+item	value
+gate_status	COMPLETE_PARTIAL_SUPPORT_ONLY
+development_n	56
+external_n	47
+ordinal_n	22
+candidate_TF_n	14
+candidate_TF_evaluable_all_primary_cohorts	13
+bulk_supported_TF_n	1
+bulk_supported_PROGENy_n	1
+bulk_supported_Hallmark_n	2
+cross_layer_closed_activity_n	0
+primary_preserved_module_n	2
+primary_max_Zsummary	8.07603481226753

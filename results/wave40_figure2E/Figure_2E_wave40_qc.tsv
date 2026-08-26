@@ -1,0 +1,13 @@
+check	pass	observed
+six_rows_retained	True	6
+three_analysis_groups_retained	True	3
+two_models_per_group	True	[2, 2, 2]
+patient_n_and_auc_values_frozen	True	9
+panels_A_to_D_pixel_identical	True	0
+page_width_170mm	True	170.00000237358938
+page_height_225mm	True	225.00000440809458
+panel_tags_A_to_E_present	True	ABCDE
+new_E_labels_present	True	three grouped analysis labels
+no_provisional_NE_or_cross_tokens	True	clean
+fonts_embedded	True	Arial Bold;GOFYPY+Arial-BoldMT;GOFYPY+ArialMT
+all_outputs_exist	True	7

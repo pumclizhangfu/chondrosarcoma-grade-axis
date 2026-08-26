@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "figure_role": "supplementary_candidate_not_activated",
+  "checks": 12,
+  "failures": 0,
+  "pdf_sha256": "19dbadb151c666ceddf511838ae81a34ce8042257167ceba13b93614d46c4dad",
+  "page_mm": [
+    170.00000237358938,
+    153.99999923706054
+  ],
+  "minimum_text_pt": 4.25,
+  "out_of_bounds_text_count": 0,
+  "unembedded_fonts": [],
+  "active_release_changed": false
+}

@@ -1,0 +1,6 @@
+resource	package_version	scope	rows	entities	sha256	access_note
+DoRothEA	dorothea 1.23.0	human confidence A/B/C; mor retained	13223	271 TFs	1b05ab7381b36debed2c209cbe396a892237aa55ab95b894baef32e07071165d	Bioconductor dorothea_hs versioned package object; used after decoupleR/OmniPath static-table parser failure before any cohort activity calculation
+PROGENy	progeny 1.34.0	human top 500 per pathway; signed continuous weight=mor*likelihood for decoupleR 2.17	7000	14 pathways	b17b86f6e5c4ff8fa051002a37cffdf8bc2c9a49a17c08265b0b8b4fda4b8879	Bioconductor getModel Human top=500 decoupleR=TRUE; separate likelihood is deprecated in decoupleR 2.17, so the unchanged model fields are multiplied before run_ulm
+decoupleR	2.17.0	run_ulm activity inference	NA	NA	NA	Bioconductor 3.23 temporary library
+WGCNA	1.74	modulePreservation signed bicor	NA	NA	NA	CRAN binary in temporary library
+R	4.6.1	analysis runtime	NA	NA	NA	Bioconductor 3.23

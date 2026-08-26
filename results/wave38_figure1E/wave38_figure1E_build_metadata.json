@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "width_170mm": true,
+    "height_225mm": true,
+    "A_to_D_reused": true,
+    "all_P1_to_P7_retained": true,
+    "P1_to_P6_zero": true,
+    "P7_count_12": true,
+    "complete_7_by_30_source": true,
+    "membership_total_12": true,
+    "D_byte_identical_reuse": true,
+    "zero_text_spans_outside": true,
+    "all_fonts_embedded": true,
+    "zero_forbidden_markers": true,
+    "prototype_lock_exists": true,
+    "wave37_not_overwritten": true
+  },
+  "outputs": [
+    "figures/jtm_main_figure1_wave38/Figure_1_170x225mm_JTM_wave38_E_upgrade_v3.pdf",
+    "figures/jtm_main_figure1_wave38/Figure_1_170x225mm_JTM_wave38_E_upgrade_v3.png",
+    "figures/jtm_main_figure1_wave38/Figure_1_170x225mm_JTM_wave38_E_upgrade_v3.tiff"
+  ]
+}

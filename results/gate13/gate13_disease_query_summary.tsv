@@ -1,0 +1,10 @@
+metric	value
+G2_n	39
+G3_n	17
+center_adjusted_design_rank	8
+center_adjusted_design_columns	8
+significant_G3_up	166
+significant_G3_down	26
+query_G3_up	150
+query_G3_down	26
+query_evaluable	1

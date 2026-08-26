@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-08-20 10:45:59 UTC",
+  "R": "R version 4.6.1 (2026-06-24)",
+  "packages": {
+    "MCPcounter": "1.2.0",
+    "xCell": "1.1.0",
+    "EPIC": "1.1.0",
+    "GSVA": "2.6.6"
+  },
+  "commits": {
+    "MCPcounter": "b6eac73e91c246fcff0bb1a5c68a816cd588fc48",
+    "xCell": "20e2919eefd37e15af35f29f4944e30697098a28",
+    "EPIC": "0d3e9421edbd85152b957829fb07bd96490e495b"
+  }
+}

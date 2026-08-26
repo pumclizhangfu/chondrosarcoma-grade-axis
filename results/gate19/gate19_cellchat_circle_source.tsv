@@ -1,0 +1,13 @@
+source	target	weight	n_interactions
+Malignant cycling-high	fibroblast_stromal	2.9738125075422053	31
+Malignant cycling-high	myeloid	6.395291593973603	53
+Malignant cycling-high	pericyte	3.261546727731642	33
+Malignant cycling-low	fibroblast_stromal	1.5491991289611062	17
+Malignant cycling-low	myeloid	2.1469026270763116	14
+Malignant cycling-low	pericyte	0.9858605582869359	12
+fibroblast_stromal	Malignant cycling-high	3.7138130337011392	39
+fibroblast_stromal	Malignant cycling-low	1.3341055931492378	13
+myeloid	Malignant cycling-high	2.1460523113796786	24
+myeloid	Malignant cycling-low	1.3468232010448804	16
+pericyte	Malignant cycling-high	1.58065873065344	28
+pericyte	Malignant cycling-low	0.2813269009113305	7

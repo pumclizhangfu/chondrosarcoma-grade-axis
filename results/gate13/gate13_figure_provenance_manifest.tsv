@@ -1,0 +1,9 @@
+figure_id	file_stem	published_prototype	palette_source	data_encoding	status
+G13_F01	G13_F01_DEG_Venn	Xu et al. 2026 Fig.8A	Xu Fig.8A sampled salmon and blue	Disease-significant versus drug-significant genes; seven locked panels	GENERATED_PDF_AND_PNG
+G13_F02	G13_F02_core12_heatmap	Xu et al. 2026 Fig.5A	Xu Fig.5A sampled blue-white-red	Drug log2 fold change for the frozen core-12 genes	GENERATED_PDF_AND_PNG
+G13_F03	G13_F03_reversal_dotplot	Xu et al. 2026 Fig.1C	Xu Fig.1C sampled purple-green-yellow	Color is NES and size is minus-log10 global BH for coverage-eligible arms	GENERATED_PDF_AND_PNG
+G13_F04	G13_F04_target_multivenn	Xu et al. 2026 Fig.8B	Colors sampled from Xu Fig.8B	Three independently populated Foretinib target sources	GENERATED_PDF_AND_PNG
+G13_F05	G13_F05_drug_gene_network	Xu et al. 2026 Fig.8C	Xu Fig.8C-E sampled yellow-orange-red and gray	Frozen drug-to-gene evidence edges in a center-and-ring layout	GENERATED_PDF_AND_PNG
+G13_F06	G13_F06_STRING_PPI	Xu et al. 2026 Fig.8D-E	Xu Fig.8C-E sampled yellow-orange-red and gray	STRING score at least 0.700; node size and color encode degree	GENERATED_PDF_AND_PNG
+G13_F07	G13_F07_enrichment_bubble	Xu et al. 2026 Fig.3C-F	Xu Fig.3C-F sampled blue-gray-red	Gene ratio, term count and minus-log10 g:SCS adjusted P	GENERATED_PDF_AND_PNG
+G13_F08	G13_F08_functional_coexpression_network	Xu et al. 2026 Fig.8F	Colors sampled from Xu Fig.8F	Returned STRING coexpression relations and significant frozen functions	GENERATED_PDF_AND_PNG

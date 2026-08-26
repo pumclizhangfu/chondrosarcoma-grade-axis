@@ -1,0 +1,3 @@
+candidate	imputed_min	imputed_median	imputed_max_primary_oe	imputed_1_5x_max_sensitivity	documented_2x_max_ceiling	value_computed_before_delta_X
+FOXM1	0.0	0.0	0.3367977751062272	0.5051966626593408	0.6735955502124544	True
+MYC	0.10231924733371597	0.5809992086802815	2.5170577307964908	3.775586596194736	5.0341154615929815	True

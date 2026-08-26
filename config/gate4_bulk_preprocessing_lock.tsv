@@ -1,0 +1,25 @@
+parameter	locked_value	rationale	applies_to
+gate_name	Gate 4: E-MTAB-7264 bulk mRNA reconstruction and label-blind QC	Separates preprocessing/QC from later model selection	all Gate 4 outputs
+raw_dataset	E-MTAB-7264	Primary bulk mRNA cohort with raw CEL files	all arrays
+platform	Affymetrix Human Gene 2.0 ST Array (A-GEOD-14663 / GPL16686)	Platform-specific preprocessing and annotation are required	all arrays
+normalization_cohort	102 Source Names present in E-MTAB-7264, E-MTAB-7263, E-MTAB-7265, and E-MTAB-8213	Four-modality membership is fixed without inspecting expression or grade outcome	RMA
+normalization_inclusion	All recorded four-modality histologies/grades: benign, G1, G2, G3, dedifferentiated, and N/A	Avoids outcome-driven selection of the RMA cohort	RMA
+development_endpoint	G2 versus G3	Primary grade discrimination endpoint fixed at Gate 0	later modelling only
+development_counts	G2=39; G3=17; total=56	Must be recovered exactly before modelling	later modelling only
+biological_row	One unique E-MTAB-7264 Source Name / CEL file	All 102 core CEL files and all 56 G2/G3 CEL files are unique	matrix columns
+compound_patient_rule	Comma-delimited patientid values remain one indivisible composite biospecimen; tokens are never split into pseudo-patients	Eight development specimens carry composite patient identifiers	all resampling and reporting
+resampling_group	Normalized full patientid token set; all overlapping token sets must be assigned to the same fold	Prevents patient leakage if overlap is discovered	later nested CV
+external_seal	GSE299759 expression matrix and labels remain unread until the complete pipeline is frozen	Preserves a genuinely locked external test	all Gate 4 work
+normalization	RMA: background correction, quantile normalization, median-polish summarization; target=core	Canonical preprocessing for Human Gene ST arrays	102 core arrays
+probe_definition	pd.hugene.2.0.st version 3.14.1	Platform design package	RMA
+annotation	hugene20sttranscriptcluster.db version 8.8.0	Transcript-cluster annotation matched to core summarization	gene mapping
+gene_mapping	Retain transcript clusters mapping to exactly one non-empty HGNC SYMBOL; aggregate multiple retained clusters per SYMBOL by sample-wise median	Prevents ambiguous gene assignment and fixes aggregation before expression inspection	gene matrix
+feature_filtering	No supervised or outcome-aware filtering in Gate 4; retain the unfiltered unambiguous gene matrix	Feature selection belongs inside later training folds	gene matrix
+qc_feature_set	Top 2000 genes by variance across the 102-sample normalization cohort, selected without labels	Standard label-blind visualization set	PCA and correlation QC
+qc_outlier_metrics	raw sampled log2 median robust z; raw sampled log2 IQR robust z; median inter-sample correlation robust z; 10-PC standardized squared distance	Uses complementary intensity and multivariate metrics	sample QC
+qc_metric_thresholds	absolute robust z >3.5 for intensity metrics; low-correlation robust z <-3.5; PC distance > chi-square(df=10,p=0.999)	Pre-specified conservative QC thresholds	sample QC
+qc_failure_rule	Flag a sample only when at least two independent QC metrics fail; do not remove automatically	Avoids outcome-driven or single-metric exclusion	sample QC
+batch_variables	Source-name prefix (collection center) and assay metadata	Audits known technical/collection structure without correcting against outcome	PCA and contingency audit
+batch_correction	None in Gate 4	Any correction strategy must be trained within later resampling folds and must not erase grade signal	Gate 4 matrix
+figures	Raw/post-RMA boxplots, density plot, PCA score plots, sample-correlation heatmap, and standard QC metric heatmap	Uses conventional published microarray QC figure types only	Gate 4 report
+random_seed	20260818	Reproducible label-blind sampling and PCA	all stochastic Gate 4 steps
