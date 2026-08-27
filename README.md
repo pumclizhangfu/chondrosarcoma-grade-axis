@@ -70,5 +70,4 @@ Until the article and archival DOI are available, cite this repository using [`C
 
 ## License
 
-No reuse license has yet been selected by the authors. Public visibility does not by itself grant permission to reuse the code. A software license will be added before the archival DOI release.
-
+This repository is distributed under the [MIT License](LICENSE).

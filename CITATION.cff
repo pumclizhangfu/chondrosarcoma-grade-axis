@@ -4,6 +4,7 @@ title: "Chondrosarcoma grade axis: multi-omic analysis and reproducibility code"
 type: software
 version: 1.0.0
 date-released: 2026-08-27
+license: MIT
 repository-code: "https://github.com/pumclizhangfu/chondrosarcoma-grade-axis"
 authors:
   - given-names: Zhangfu
