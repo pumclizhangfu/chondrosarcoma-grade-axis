@@ -1,5 +1,7 @@
 # Chondrosarcoma grade axis
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22119540.svg)](https://doi.org/10.5281/zenodo.22119540)
+
 Reproducibility repository for **“Cross-Platform Multi-Omics Maps a Proliferation-Dominant Grade Axis to Cycling Malignant Cells in Conventional Central Chondrosarcoma.”**
 
 The study integrates patient-aware single-cell analysis, a nested benchmark of 113 machine-learning workflows, a locked external RNA evaluation, paired RNA–methylation analysis, cross-platform module preservation, virtual perturbation, spatial profiling, pharmacogenomics and human-genetic boundary analyses.
@@ -66,7 +68,7 @@ The complete registry is in [`reproducibility/analysis_entrypoints.tsv`](reprodu
 
 ## Citation
 
-Until the article and archival DOI are available, cite this repository using [`CITATION.cff`](CITATION.cff). The version intended for the first archival release is `v1.0.0`.
+For exact reproducibility, cite the archived `v1.0.0` release using the version DOI [10.5281/zenodo.22119541](https://doi.org/10.5281/zenodo.22119541). The concept DOI [10.5281/zenodo.22119540](https://doi.org/10.5281/zenodo.22119540) resolves to the latest archived version. Machine-readable citation metadata are provided in [`CITATION.cff`](CITATION.cff).
 
 ## License
 

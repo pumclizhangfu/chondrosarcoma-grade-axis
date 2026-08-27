@@ -5,7 +5,9 @@ type: software
 version: 1.0.0
 date-released: 2026-08-27
 license: MIT
+doi: 10.5281/zenodo.22119541
 repository-code: "https://github.com/pumclizhangfu/chondrosarcoma-grade-axis"
+repository-artifact: "https://doi.org/10.5281/zenodo.22119541"
 authors:
   - given-names: Zhangfu
     family-names: Li
